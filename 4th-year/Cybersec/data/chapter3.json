@@ -1,0 +1,281 @@
+[
+  {
+    "q": "What is a key principle of securing data in the cloud?",
+    "type": "mc",
+    "opts": [
+      "Implementing strong physical security measures",
+      "Encrypting data at rest and in transit",
+      "Using complex passwords for all cloud users",
+      "Limiting access to the cloud from specific IP addresses"
+    ],
+    "a": "Encrypting data at rest and in transit"
+  },
+  {
+    "q": "Which of the following is the most secure and recommended method for storing sensitive user data in a database?",
+    "type": "mc",
+    "opts": [
+      "Storing the data in plain text",
+      "Using symmetric encryption",
+      "Using hashing algorithms",
+      "Using asymmetric encryption"
+    ],
+    "a": "Using symmetric encryption"
+  },
+  {
+    "q": "Which of the following is a principle of data security?",
+    "type": "mc",
+    "opts": [
+      "Encryption",
+      "Firewall",
+      "Intrusion Detection System",
+      "Data Masking"
+    ],
+    "a": "Encryption"
+  },
+  {
+    "q": "Which of the following is a data protection technique that involves the transformation of data into a format that is unreadable to unauthorized users?",
+    "type": "mc",
+    "opts": [
+      "Authentication",
+      "Encryption",
+      "Firewall",
+      "Intrusion Detection System"
+    ],
+    "a": "Encryption"
+  },
+  {
+    "q": "Which of the following encryption algorithms is considered strong?",
+    "type": "mc",
+    "opts": [
+      "RSA",
+      "MD5",
+      "ROT13",
+      "DES"
+    ],
+    "a": "RSA"
+  },
+  {
+    "q": "Which encryption method is used to secure data while it is being actively used and processed by an application?",
+    "type": "mc",
+    "opts": [
+      "Asymmetric encryption",
+      "Homomorphic encryption",
+      "Secure Sockets Layer (SSL)",
+      "Hash encryption"
+    ],
+    "a": "Homomorphic encryption"
+  },
+  {
+    "q": "What type of encryption is used to secure data that is stored on a hard drive or other storage media?",
+    "type": "mc",
+    "opts": [
+      "File-based encryption",
+      "Hash encryption",
+      "Symmetric encryption",
+      "Public Key Infrastructure (PKI)"
+    ],
+    "a": "Symmetric encryption"
+  },
+  {
+    "q": "Which of the following is a characteristic of weak encryption algorithms?",
+    "type": "mc",
+    "opts": [
+      "They support secure communication protocols.",
+      "They are susceptible to cryptanalysis attacks.",
+      "They are resistant to brute force attacks.",
+      "They provide encryption keys with longer bit lengths."
+    ],
+    "a": "They are susceptible to cryptanalysis attacks."
+  },
+  {
+    "q": "What is the purpose of encryption in network security?",
+    "type": "mc",
+    "opts": [
+      "To monitor and detect network attacks",
+      "To authenticate and authorize users",
+      "To protect the confidentiality and integrity of data during transmission",
+      "To prevent unauthorized physical access to network devices"
+    ],
+    "a": "To protect the confidentiality and integrity of data during transmission"
+  },
+  {
+    "q": "Which cryptographic technique is used to ensure the integrity of data without the ability to reverse the process?",
+    "type": "mc",
+    "opts": [
+      "Hashing algorithm",
+      "Digital signature",
+      "Asymmetric encryption",
+      "Symmetric encryption"
+    ],
+    "a": "Hashing algorithm"
+  },
+  {
+    "q": "What is encryption?",
+    "type": "mc",
+    "opts": [
+      "A process of converting plaintext into binary code to enhance data accessibility",
+      "A process of converting binary code into plaintext to improve data reliability",
+      "A process of converting plaintext into ciphertext to protect data confidentiality",
+      "A process of converting ciphertext into plaintext to secure data integrity"
+    ],
+    "a": "A process of converting plaintext into ciphertext to protect data confidentiality"
+  },
+  {
+    "q": "What is a digital certificate used for in the context of cybersecurity?",
+    "type": "mc",
+    "opts": [
+      "Encrypting data",
+      "Verifying the identity of an entity",
+      "Creating a secure tunnel",
+      "Decrypting data"
+    ],
+    "a": "Verifying the identity of an entity"
+  },
+  {
+    "q": "Which technology is responsible for managing cryptographic keys, digital certificates, and providing other security-related services?",
+    "type": "mc",
+    "opts": [
+      "Intrusion Detection System (IDS)",
+      "Virtual Private Network (VPN)",
+      "Public Key Infrastructure (PKI)",
+      "Firewall"
+    ],
+    "a": "Public Key Infrastructure (PKI)"
+  },
+  {
+    "q": "Which encryption method uses a single key to both encrypt and decrypt data?",
+    "type": "mc",
+    "opts": [
+      "SSL/TLS",
+      "Symmetric encryption",
+      "Hashing",
+      "Asymmetric encryption"
+    ],
+    "a": "Symmetric encryption"
+  },
+  {
+    "q": "Which of the following is an integral part of the CIA triad in cybersecurity?",
+    "type": "mc",
+    "opts": [
+      "Data loss prevention (DLP)",
+      "Two-factor authentication (2FA)",
+      "Intrusion Detection System (IDS)",
+      "Firewall",
+      "None of the above"
+    ],
+    "a": "None of the above"
+  },
+  {
+    "q": "Which of the following best describes the concept of data integrity in cybersecurity?",
+    "type": "mc",
+    "opts": [
+      "Ensuring data is available for authorized users when needed",
+      "Encrypting data to prevent unauthorized modifications",
+      "Protecting data from unauthorized access or disclosure",
+      "Ensuring data is accurate, consistent, and trustworthy"
+    ],
+    "a": "Ensuring data is accurate, consistent, and trustworthy"
+  },
+  {
+    "q": "Which type of encryption protects data while it is being transmitted over a network?",
+    "type": "mc",
+    "opts": [
+      "Transport Layer Security (TLS)",
+      "Asymmetric encryption",
+      "Symmetric encryption",
+      "Hash encryption"
+    ],
+    "a": "Transport Layer Security (TLS)"
+  },
+  {
+    "q": "Which macOS security feature encrypts the entire macOS volume?",
+    "type": "mc",
+    "opts": [
+      "Gatekeeper",
+      "FileVault",
+      "XProtect",
+      "System Integrity Protection (SIP)"
+    ],
+    "a": "FileVault"
+  },
+  {
+    "q": "Which data type is protected through hard disk encryption?",
+    "type": "mc",
+    "opts": [
+      "Data in use",
+      "Data in transit",
+      "Data at rest",
+      "Data in process"
+    ],
+    "a": "Data at rest"
+  },
+  {
+    "q": "Move each definition from the list on the left to the correct CIA Triad term on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Confidentiality",
+        "match": "Data should be accessed and read only by authorized users."
+      },
+      {
+        "term": "Integrity",
+        "match": "Data should never be altered or compromised."
+      },
+      {
+        "term": "Availability",
+        "match": "Legitimate requests should have access to data at all times."
+      }
+    ]
+  },
+  {
+    "q": "The company web server collects information through a form. The form is accessed by using port 80. The form content is transferred to an encrypted database for storage. You are investigating a complaint that the form content has been compromised. What is the cause of the security breach?",
+    "type": "mc",
+    "opts": [
+      "The data was transferred to the database using a nonsecure protocol.",
+      "The web browser used to access the site was not updated to the latest version.",
+      "The website was accessed using HTTP, which is an unencrypted protocol.",
+      "The database was compromised"
+    ],
+    "a": "The website was accessed using HTTP, which is an unencrypted protocol."
+  },
+  {
+    "q": "Move each definition from the list on the left to the correct CIA Triad term on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Confidentiality",
+        "match": "Data should be accessed and read by authorized users only."
+      },
+      {
+        "term": "Integrity",
+        "match": "Data should never be altered or compromised."
+      },
+      {
+        "term": "Availability",
+        "match": "Legitimate requests should have access to data at all times"
+      }
+    ]
+  },
+  {
+    "q": "Which data type is protected through hard disk encryption?",
+    "type": "mc",
+    "opts": [
+      "Data in process",
+      "Data at rest",
+      "Data in transit",
+      "Data in use"
+    ],
+    "a": "Data at rest"
+  },
+  {
+    "q": "What does hashing provide for the communication?",
+    "type": "mc",
+    "opts": [
+      "Data integrity",
+      "Data encryption",
+      "Data non-repudiation",
+      "Origin authentication"
+    ],
+    "a": "Data integrity"
+  }
+]

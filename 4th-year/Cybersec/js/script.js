@@ -20,15 +20,18 @@ let matchingUserPairs = {};
 // type must be: 'formative' | 'summative' | 'final'
 // To add/remove assessments, just edit this array. The UI builds itself.
 const ASSESSMENTS = [
-    { key: 'f1', label: 'Formative 1', file: 'data/formative1.json', icon: '📝', type: 'formative' },
-    { key: 'f2', label: 'Formative 2', file: 'data/formative2.json', icon: '📝', type: 'formative' },
-    { key: 'f3', label: 'Formative 3', file: 'data/formative3.json', icon: '📝', type: 'formative' },
-   { key: 'f4', label: 'Formative 4', file: 'data/formative4.json', icon: '📝', type: 'formative' },
-    { key: 'mt', label: 'Midterm Exam', file: 'data/midterm.json', icon: '📄', type: 'midterm' },
+    { key: 'c1', label: 'Chapter 1: Network Defense & Wireless Security', file: 'data/chapter1.json', icon: '🔐', type: 'chapter' },
+    { key: 'c2', label: 'Chapter 2: Identity, Access & Professional Practice', file: 'data/chapter2.json', icon: '🔐', type: 'chapter' },
+    { key: 'c3', label: 'Chapter 3: Cryptography & Information Protection', file: 'data/chapter3.json', icon: '🔐', type: 'chapter' },
+    { key: 'c4', label: 'Chapter 4: Threats, Attacks & Adversaries', file: 'data/chapter4.json', icon: '🔐', type: 'chapter' },
+    { key: 'c5', label: 'Chapter 5: Endpoint Tools & Troubleshooting', file: 'data/chapter5.json', icon: '🔐', type: 'chapter' },
+    { key: 'c6', label: 'Chapter 6: Vulnerability Assessment & Risk', file: 'data/chapter6.json', icon: '🔐', type: 'chapter' },
+    { key: 'c7', label: 'Chapter 7: Incident Response & Recovery', file: 'data/chapter7.json', icon: '🔐', type: 'chapter' },
 ];
 
 // Section definitions — order and labels for the menu
 const SECTIONS = [
+    { type: 'chapter',   label: 'CCST Cybersecurity Chapters', subtitle: 'Practice questions grouped by chapter' },
     { type: 'formative', label: 'Formative Assessments', subtitle: 'Practice quizzes to check your understanding' },
     { type: 'seatwork',  label: 'Seatwork',              subtitle: 'In-class practice exercises'                   },
     { type: 'summative', label: 'Summative Assessments', subtitle: 'Graded assessments to measure your learning' },

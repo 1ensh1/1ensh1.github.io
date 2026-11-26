@@ -1,0 +1,170 @@
+[
+  {
+    "q": "How does sandboxing help with the analysis of malware?",
+    "type": "mc",
+    "opts": [
+      "It allows suspicious application to run in a safe and isolated testing environment",
+      "It specifies the applications that are authorized for use on the network",
+      "It restricts traffic from passing from one network to another",
+      "It defines the suspicious or malicious applications that should be blocked"
+    ],
+    "a": "It allows suspicious application to run in a safe and isolated testing environment"
+  },
+  {
+    "q": "Why is it necessary to update firmware to the latest version?",
+    "type": "mc",
+    "opts": [
+      "To patch firmware in the kernel of the operating system",
+      "To support the latest operating systems and applications",
+      "To correct security holes and weaknesses",
+      "To explore new hardware features"
+    ],
+    "a": "To correct security holes and weaknesses"
+  },
+  {
+    "q": "Which Windows app is a command line interface that includes a sophisticated scripting language used to automate Windows tasks?",
+    "type": "mc",
+    "opts": [
+      "PowerShell",
+      "Vim",
+      "Microsoft Management Console",
+      "MS-DOS"
+    ],
+    "a": "PowerShell"
+  },
+  {
+    "q": "A contractor is building a new home for a client. The client decides to install several IoT devices. What should the client do to ensure that the smart home is less vulnerable to attacks?",
+    "type": "mc",
+    "opts": [
+      "Buy IoT devices with the highest radio frequency for connecting to WiFi.",
+      "Enable the SSID broadcast feature on the wireless router.",
+      "Connect the IoT devices to different wireless APs.",
+      "Update the firmware on the IoT devices regularly"
+    ],
+    "a": "Update the firmware on the IoT devices regularly"
+  },
+  {
+    "q": "You are using a Linux workstation to gather information that will assist in uncovering vulnerabilities on the local LAN. Match each command to its function.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "tcpdump",
+        "match": "Captures IP packets in a .pcap file for later analysis"
+      },
+      {
+        "term": "nmap",
+        "match": "Scans a domain or network to identify devices and open ports"
+      },
+      {
+        "term": "netstat -a",
+        "match": "Lists all current TCP and UDP connections on the local system"
+      },
+      {
+        "term": "nslookup",
+        "match": "Provides DNS information including IP address to domain name mapping"
+      }
+    ]
+  },
+  {
+    "q": "You are reviewing the Application log on a Windows computer. You see an event with an error-level message. What can you determine about the application that generated the event message?",
+    "type": "mc",
+    "opts": [
+      "The application experienced a significant problem that caused it to fail.",
+      "The application recovered from an event without loss of functionality.",
+      "The application is currently running much slower than expected",
+      "The application loaded and ran successfully without issues"
+    ],
+    "a": "The application experienced a significant problem that caused it to fail."
+  },
+  {
+    "q": "A system on your network is experiencing slower than usual response times. In order to gather information about the status of the system, you issue the netstat -l command to display all of the TCP ports that are in the listening state. What does the Listening state indicate about these ports?",
+    "type": "mc",
+    "opts": [
+      "The state of the connection on the ports is unknown.",
+      "The remote end disconnected and the ports are closing.",
+      "The ports are open on the system and are waiting for connections.",
+      "The ports are actively connected to another system or process."
+    ],
+    "a": "The ports are open on the system and are waiting for connections."
+  },
+  {
+    "q": "What enables the network security team to keep track of the operating system version, security updates, and patches on end user's devices?",
+    "type": "mc",
+    "opts": [
+      "Business continuity planning",
+      "Asset management",
+      "Incident management",
+      "Security policies and procedures"
+    ],
+    "a": "Asset management"
+  },
+  {
+    "q": "You are a security technician. You just completed a full scan of a Windows 10 PC. Where should you go to view the scan result?",
+    "type": "mc",
+    "opts": [
+      "Windows Task Manager",
+      "Windows System Logs",
+      "Windows Application Logs",
+      "Windows Security"
+    ],
+    "a": "Windows Security"
+  },
+  {
+    "q": "Several staff members are experiencing unexplained computer crashes and many unwanted pop-up messages. Which two actions should you take immediately to address the problem without impacting data? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "Reinstall Windows on the affected workstations",
+      "Deploy a policy to install and automatically update antivirus and anti-malware software.",
+      "Scan affected workstations and remove malware.",
+      "Configure the network firewall to block malware from entering the internal network."
+    ],
+    "a": [
+      "Deploy a policy to install and automatically update antivirus and anti-malware software.",
+      "Scan affected workstations and remove malware."
+    ]
+  },
+  {
+    "q": "A cybersecurity analyst is investigating an unknown executable file discovered on a Linux desktop computer. The analyst enters the following command in the terminal: ls -l. What is the purpose of this command?",
+    "type": "mc",
+    "opts": [
+      "To display the content of a text file",
+      "To open a text editor",
+      "To display the file permission and ownership of the executable file",
+      "To navigate to the folder that is passed as an argument to the command."
+    ],
+    "a": "To display the file permission and ownership of the executable file"
+  },
+  {
+    "q": "After an administrator installs an operating system update on a laptop, the laptop user can no longer print to their wireless printer. What should solve the issue?",
+    "type": "mc",
+    "opts": [
+      "Check for patches for wireless printers.",
+      "Reinstall the same service pack.",
+      "Install a new device driver for the wireless printer",
+      "Update the firmware on the laptop"
+    ],
+    "a": "Install a new device driver for the wireless printer"
+  },
+  {
+    "q": "Move each Windows host log type from the list on the left to the correct description on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Application logs",
+        "match": "Contain events that are received from programs running on the device"
+      },
+      {
+        "term": "Setup logs",
+        "match": "Record information about software installation and operating system updates"
+      },
+      {
+        "term": "System logs",
+        "match": "List events generated by the operation of hardware, drivers, and processes"
+      },
+      {
+        "term": "Security logs",
+        "match": "Record the success or failure of audit policy events"
+      }
+    ]
+  }
+]

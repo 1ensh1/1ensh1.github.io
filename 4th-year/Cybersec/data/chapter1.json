@@ -1,0 +1,410 @@
+[
+  {
+    "q": "Which of the following services or protocols can be used to ensure the security and compliance of an organization's network?",
+    "type": "mc",
+    "opts": [
+      "NTP (Network Time Protocol)",
+      "SNMP (Simple Network Management Protocol)",
+      "DHCP (Dynamic Host Configuration Protocol)",
+      "DNS (Domain Name System)"
+    ],
+    "a": "SNMP (Simple Network Management Protocol)"
+  },
+  {
+    "q": "Which network security feature helps protect against unauthorized data access and ensures confidentiality of sensitive information?",
+    "type": "mc",
+    "opts": [
+      "Firewall",
+      "VPN",
+      "Intrusion Detection System",
+      "Antivirus"
+    ],
+    "a": "VPN"
+  },
+  {
+    "q": "What is the purpose of a firewall in a network security system?",
+    "type": "mc",
+    "opts": [
+      "To prevent unauthorized access to or from private networks",
+      "To scan and filter network traffic for potential threats",
+      "To encrypt data transmitted over the network",
+      "To provide secure remote access to the network"
+    ],
+    "a": "To prevent unauthorized access to or from private networks"
+  },
+  {
+    "q": "Which of the following is a characteristic of a network-based firewall?",
+    "type": "mc",
+    "opts": [
+      "Inspects and filters traffic at the application layer",
+      "Operates at the data link layer",
+      "Provides protection against external threats only",
+      "Requires software installed on client devices"
+    ],
+    "a": "Inspects and filters traffic at the application layer"
+  },
+  {
+    "q": "Which of the following features of the Cisco Identity Services Engine (ISE) allows network administrators to define policies for controlling access to network resources based on user identities and user or group attributes?",
+    "type": "mc",
+    "opts": [
+      "Network Access Profiles",
+      "Identity Firewall",
+      "Profiling",
+      "TrustSec"
+    ],
+    "a": "TrustSec"
+  },
+  {
+    "q": "Which security feature provides network segmentation by creating virtual networks?",
+    "type": "mc",
+    "opts": [
+      "VLANs",
+      "Intrusion Prevention System (IPS)",
+      "Virtual Private Network (VPN)"
+    ],
+    "a": "VLANs"
+  },
+  {
+    "q": "Which of the following is a network security device that operates at the session layer of the OSI model?",
+    "type": "mc",
+    "opts": [
+      "Firewall",
+      "Intrusion Detection System (IDS)",
+      "Intrusion Prevention System (IPS)",
+      "SSL/TLS"
+    ],
+    "a": "Firewall"
+  },
+  {
+    "q": "Which of the following is true regarding secure web gateways (SWG)?",
+    "type": "mc",
+    "opts": [
+      "SWGs provide protection against malware and advanced threats",
+      "SWGs are primarily used to secure internal web applications.",
+      "SWGs are no longer necessary with the advent of cloud-based applications.",
+      "SWGs can only be deployed on-premises"
+    ],
+    "a": "SWGs provide protection against malware and advanced threats"
+  },
+  {
+    "q": "Which of the following protocols can be used to securely transfer files over a network?",
+    "type": "mc",
+    "opts": [
+      "HTTP",
+      "FTP",
+      "SMTP",
+      "DNS",
+      "None of the above"
+    ],
+    "a": "None of the above"
+  },
+  {
+    "q": "Which of the following describes the purpose of a VPN (Virtual Private Network)?",
+    "type": "mc",
+    "opts": [
+      "To improve network performance and reduce latency",
+      "To segment a network into multiple smaller networks",
+      "To provide secure remote access to a private network over the internet",
+      "To control and filter network traffic based on predefined policies"
+    ],
+    "a": "To provide secure remote access to a private network over the internet"
+  },
+  {
+    "q": "What is the primary purpose of a VPN (Virtual Private Network)?",
+    "type": "mc",
+    "opts": [
+      "To encrypt email communications",
+      "To secure wireless network connections",
+      "To establish a secure remote connection over a public network",
+      "To protect against malware attacks"
+    ],
+    "a": "To establish a secure remote connection over a public network"
+  },
+  {
+    "q": "What is the purpose of implementing a firewall in a network?",
+    "type": "mc",
+    "opts": [
+      "To scan and remove malware from network traffic",
+      "To prevent unauthorized physical access to network devices",
+      "To control and filter network traffic based on predetermined security policies",
+      "To monitor network performance and troubleshoot issues"
+    ],
+    "a": "To control and filter network traffic based on predetermined security policies"
+  },
+  {
+    "q": "Which of the following is a common authentication protocol used in wireless networks?",
+    "type": "mc",
+    "opts": [
+      "FTP",
+      "WPA",
+      "SSH",
+      "SMTP"
+    ],
+    "a": "WPA"
+  },
+  {
+    "q": "Which encryption method provides the highest level of security for a wireless SoHo network?",
+    "type": "mc",
+    "opts": [
+      "WPA2",
+      "WEP",
+      "WPA",
+      "TKIP"
+    ],
+    "a": "WPA2"
+  },
+  {
+    "q": "Which of the following features help to secure a wireless SoHo network from unauthorized access?",
+    "type": "mc",
+    "opts": [
+      "Default admin credentials",
+      "Weak encryption",
+      "MAC filtering",
+      "SSID broadcast"
+    ],
+    "a": "MAC filtering"
+  },
+  {
+    "q": "Which technology is responsible for monitoring network traffic and identifying potential threats?",
+    "type": "mc",
+    "opts": [
+      "IDS",
+      "Firewall",
+      "Server",
+      "IPS"
+    ],
+    "a": "IDS"
+  },
+  {
+    "q": "Which protocol uses encryption for secure remote access to network resources?",
+    "type": "multi",
+    "opts": [
+      "Point-to-Point Protocol (PPP)",
+      "Wireless Equivalent Privacy (WEP)",
+      "Internet Protocol Security (IPSec)",
+      "Secure Shell (SSH)"
+    ],
+    "a": [
+      "Internet Protocol Security (IPSec)",
+      "Secure Shell (SSH)"
+    ]
+  },
+  {
+    "q": "What is the purpose of using an application firewall in a cybersecurity setup?",
+    "type": "mc",
+    "opts": [
+      "To encrypt network traffic between applications",
+      "To perform vulnerability scanning of applications",
+      "To increase the speed and performance of applications",
+      "To block malicious incoming requests and attacks aimed at the application"
+    ],
+    "a": "To block malicious incoming requests and attacks aimed at the application"
+  },
+  {
+    "q": "You are planning to work from home. Your company requires that you connect to the company network through a VPN. Which three critical functions do VPNs provide to remote workers? (Choose 3)",
+    "type": "multi",
+    "opts": [
+      "Confidentiality of information",
+      "Authentication of users",
+      "WAN management",
+      "Integrity of data",
+      "Authorization of users",
+      "Password management"
+    ],
+    "a": [
+      "Confidentiality of information",
+      "Authentication of users",
+      "Integrity of data"
+    ]
+  },
+  {
+    "q": "You need to transfer configuration files to a router across an unsecured network. Which protocol should you use to encrypt the files in transit?",
+    "type": "mc",
+    "opts": [
+      "HTTPS",
+      "SSH",
+      "TELNET",
+      "TFTP"
+    ],
+    "a": "SSH"
+  },
+  {
+    "q": "Your home network seems to have slowed down considerably. You look at the home router GUI and notice that an unknown host is attached to the network. What should you do to prevent this specific host from attaching to the network again?",
+    "type": "mc",
+    "opts": [
+      "Implement Mac address filtering",
+      "Create an IP access control list",
+      "Block the host IP address",
+      "Change the network SSID"
+    ],
+    "a": "Implement Mac address filtering"
+  },
+  {
+    "q": "Which encryption type is commonly used to secure wi-fi networks?",
+    "type": "mc",
+    "opts": [
+      "Advanced Encryption Algorithm (AES)",
+      "Triple Data Encryption Algorithm (Triple DES)",
+      "RSA (Rivest-Shamir-Adleman)",
+      "Data Encryption Standard (DES)"
+    ],
+    "a": "Advanced Encryption Algorithm (AES)"
+  },
+  {
+    "q": "How does a honeypot enhance network security?",
+    "type": "mc",
+    "opts": [
+      "It detects and prevents identified threats through real-time packet inspection.",
+      "It acts as decoy and diverts malicious traffic away from important systems.",
+      "It isolates external-facing services from the Internet and protects them from attack.",
+      "It monitors network traffic and sends alerts when potential threats are detected."
+    ],
+    "a": "It acts as decoy and diverts malicious traffic away from important systems."
+  },
+  {
+    "q": "What should you create to prevent spoofing of the internal network?",
+    "type": "mc",
+    "opts": [
+      "A DNS record",
+      "An ACL",
+      "A record in the host file",
+      "A NAT rule"
+    ],
+    "a": "An ACL"
+  },
+  {
+    "q": "A threat actor sets up a rogue access point (AP) at a local café. The rogue AP captures traffic and then forwards the traffic to the café AP. Which type of attack does this scenario describe?",
+    "type": "mc",
+    "opts": [
+      "Man-in-the-middle",
+      "Ransomware",
+      "DDoS",
+      "Reconnaissance"
+    ],
+    "a": "Man-in-the-middle"
+  },
+  {
+    "q": "Which network security technology passively monitors network traffic and compares the captured packet stream with known malicious signatures?",
+    "type": "mc",
+    "opts": [
+      "Proxy Server",
+      "Honeypot",
+      "IPS",
+      "IDS"
+    ],
+    "a": "IDS"
+  },
+  {
+    "q": "A remote worker is visiting a branch office to attend face-to-face meetings. The worker tries to associate their company laptop with the branch wireless access point (WAP) but is unable to do so. What is a possible cause?",
+    "type": "mc",
+    "opts": [
+      "The SSID is not broadcasting",
+      "The WAP is configured for MAC address filtering",
+      "The WAP is using open authentication.",
+      "The IP address of the laptop is not correct."
+    ],
+    "a": "The WAP is configured for MAC address filtering"
+  },
+  {
+    "q": "A restaurant installs a second wireless router that only employees can use. Which statement describes how to securely configure the new router?",
+    "type": "mc",
+    "opts": [
+      "Configure the SSID with the same SSID used by the customer router.",
+      "Configure the new router to filter IP addresses",
+      "Configure a higher signal strength to allow coverage in the parking lot",
+      "Configure the SSID with broadcast disabled"
+    ],
+    "a": "Configure the SSID with broadcast disabled"
+  },
+  {
+    "q": "What should you create to prevent spoofing of the internal network?",
+    "type": "mc",
+    "opts": [
+      "A DNS record.",
+      "A NAT rule",
+      "A record in the host file",
+      "An ACL"
+    ],
+    "a": "An ACL"
+  },
+  {
+    "q": "Your home network seems to have slowed down considerably. You look at the home router GUI and notice that an unknown host is attached to the network. What should you do to prevent this specific host from attaching to the network again?",
+    "type": "mc",
+    "opts": [
+      "Implement MAC address filtering.",
+      "Create an IP access control list",
+      "Change the network SSID.",
+      "Block the host IP address."
+    ],
+    "a": "Implement MAC address filtering."
+  },
+  {
+    "q": "You need to allow employees to access your company's secure network from their homes. Which type of security should you implement?",
+    "type": "mc",
+    "opts": [
+      "SNMP",
+      "VPN",
+      "BYOD",
+      "IDS"
+    ],
+    "a": "VPN"
+  },
+  {
+    "q": "You need to transfer configuration files to a router across an unsecured network. Which protocol should you use to encrypt the files in transit?",
+    "type": "mc",
+    "opts": [
+      "TFTP",
+      "HTTP",
+      "SSH",
+      "Telnet"
+    ],
+    "a": "SSH"
+  },
+  {
+    "q": "You need to filter the websites that are available to employees on the company network. Which type of device should you deploy?",
+    "type": "mc",
+    "opts": [
+      "IPS",
+      "Proxy server",
+      "IDS",
+      "Honeypot"
+    ],
+    "a": "Proxy server"
+  },
+  {
+    "q": "Which wireless encryption technology required AES to secure home wireless network?",
+    "type": "mc",
+    "opts": [
+      "WEP",
+      "WPA",
+      "WPA2",
+      "TKIP"
+    ],
+    "a": "WPA2"
+  },
+  {
+    "q": "You are reviewing company remote access procedures and notice that telnet is being used to connect to the corporate database server to check on inventory levels. Which two actions should you take immediately? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "Force users to implement secure telnet passwords.",
+      "Disable telnet access on the server",
+      "Implement SSH access on the server",
+      "Reconfigure the server to only accept HTTPS connection"
+    ],
+    "a": [
+      "Disable telnet access on the server",
+      "Implement SSH access on the server"
+    ]
+  },
+  {
+    "q": "A hospital needs to implement a system to secure remote access for employees using VPNs. The solution must generate logs for accounting and provide centralized authentication using Active Directory. Which solution will meet the requirements?",
+    "type": "mc",
+    "opts": [
+      "MFA",
+      "SSL VPN",
+      "RADIUS",
+      "NAT"
+    ],
+    "a": "RADIUS"
+  }
+]

@@ -1,0 +1,261 @@
+[
+  {
+    "q": "What is the primary purpose of running a vulnerability scan on your network?",
+    "type": "mc",
+    "opts": [
+      "To automatically prioritize security weaknesses for immediate remediation",
+      "To correlate event logs on multiple servers in order to generate intrusion alerts.",
+      "To identify and document the locations of customer and financial databases",
+      "To determine whether systems are subject to CVEs that could be exploited by adversaries"
+    ],
+    "a": "To determine whether systems are subject to CVEs that could be exploited by adversaries"
+  },
+  {
+    "q": "You are collecting data after a suspected intrusion on the local LAN. You need to capture incoming IP packets to a file for an investigator to analyze. Which two tools should you use? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "Nmap",
+      "Wireshark",
+      "netstat",
+      "tcpdump"
+    ],
+    "a": [
+      "Wireshark",
+      "tcpdump"
+    ]
+  },
+  {
+    "q": "You are going to perform a penetration test on a company LAN. As part of your preparation, you access the company's websites, view webpage source code, and run internet searches to uncover domain information. You also use social media to gather details about the company and its employees. Which type of reconnaissance is this?",
+    "type": "mc",
+    "opts": [
+      "Offline",
+      "Active",
+      "Invasive",
+      "Passive"
+    ],
+    "a": "Passive"
+  },
+  {
+    "q": "Which two basic metrics should be taken into consideration when assessing a severity to a vulnerability during an assessment? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "The age of the hardware running the software that contains the vulnerability",
+      "The likelihood that an adversary can and will exploit the vulnerability",
+      "The time involved in choosing replacement software to replace older systems",
+      "The impacts that an exploit of the vulnerability will have on the organization"
+    ],
+    "a": [
+      "The likelihood that an adversary can and will exploit the vulnerability",
+      "The impacts that an exploit of the vulnerability will have on the organization"
+    ]
+  },
+  {
+    "q": "You need to manage security risks at your company. Match each step to its correct order in the process.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Step 1",
+        "match": "Identify the risks"
+      },
+      {
+        "term": "Step 2",
+        "match": "Prioritize the risks"
+      },
+      {
+        "term": "Step 3",
+        "match": "Implement a response"
+      },
+      {
+        "term": "Step 4",
+        "match": "Monitor results"
+      }
+    ]
+  },
+  {
+    "q": "Your manager asks you to review the output of some vulnerability scans and report anything that may require escalation. Which two findings should you report for further investigation as potential security vulnerabilities? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "Encrypted passwords",
+      "Disabled firewalls",
+      "Open ports",
+      "SSH packets"
+    ],
+    "a": [
+      "Disabled firewalls",
+      "Open ports"
+    ]
+  },
+  {
+    "q": "You notice that a new CVE has been shared to an email group that you belong to. What should you do first with the CVE?",
+    "type": "mc",
+    "opts": [
+      "Record the CVE as part of the disaster recovery plan.",
+      "Research measures to prevent the CVE from attacking the network.",
+      "Add the CVE to the firewall rules for your organization.",
+      "Look up details of the vulnerability to determine whether it applies to your network"
+    ],
+    "a": "Look up details of the vulnerability to determine whether it applies to your network"
+  },
+  {
+    "q": "Your supervisor suspects that someone is attempting to gain access to a Windows computer by guessing user account IDs and passwords. The supervisor asks you to use the Windows Event Viewer security logs to verify the attempts. Which two audit policy events provide information to determine whether someone is using invalid credentials to attempt to log in to the computer? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "Object access failure",
+      "Account lockout success",
+      "Account logon failure",
+      "Account logoff success"
+    ],
+    "a": [
+      "Account lockout success",
+      "Account logon failure"
+    ]
+  },
+  {
+    "q": "Your supervisor tells you that you will participate in a CVSS assessment. What will you be doing?",
+    "type": "mc",
+    "opts": [
+      "Performing penetration tests on internal network devices and end system",
+      "Interviewing users to determine their level of cybersecurity awareness",
+      "Evaluating end system security and scoring software vulnerabilities",
+      "Analyzing host logs to identify abnormal activities"
+    ],
+    "a": "Evaluating end system security and scoring software vulnerabilities"
+  },
+  {
+    "q": "While conducting a risk evaluation at your company, you identify risks that are related to the web server located in the office. The risks include hardware and software failure as well as web service interruption caused by cyber attacks. You recommend purchasing insurance and hiring another organization to maintain the web server to help mitigate the risks. Which risk response is this?",
+    "type": "mc",
+    "opts": [
+      "Risk reduction",
+      "Risk avoidance",
+      "Risk acceptance",
+      "Risk transfer"
+    ],
+    "a": "Risk transfer"
+  },
+  {
+    "q": "You are working with the senior administration team to identify potential risks. Which phase of risk management are you in?",
+    "type": "mc",
+    "opts": [
+      "Choosing risk strategies",
+      "Measuring residual risk",
+      "Mitigating risks",
+      "Determining a risk profile"
+    ],
+    "a": "Determining a risk profile"
+  },
+  {
+    "q": "Move each cybersecurity tool from the list on the left to the correct location on the Vulnerability Management Process diagram on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Discover",
+        "match": "Nmap; Nessus Scanner"
+      },
+      {
+        "term": "Prioritize",
+        "match": "CVSS"
+      },
+      {
+        "term": "Remediate",
+        "match": "Windows Auto Update; Patch Management Software"
+      }
+    ]
+  },
+  {
+    "q": "Your organization's SIEM system alerts you that users are connecting to an unusual URL. You need to determine whether the URL is malicious and what type of threat it represents. What should you do?",
+    "type": "mc",
+    "opts": [
+      "Submit the URL to a threat intelligence portal for analysis",
+      "Ask users why they visited the website.",
+      "Visit the URL to determine whether the website is legitimate",
+      "Block the URL by placing it on the network block list."
+    ],
+    "a": "Submit the URL to a threat intelligence portal for analysis"
+  },
+  {
+    "q": "Move each cybersecurity term from the list on the left to the correct description on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Asset",
+        "match": "People, property, or data"
+      },
+      {
+        "term": "Threat",
+        "match": "An action that causes a negative impact"
+      },
+      {
+        "term": "Risk",
+        "match": "The potential for loss, damage, or destruction"
+      },
+      {
+        "term": "Vulnerability",
+        "match": "A weakness that potentially exposes organizations to cyber attacks"
+      }
+    ]
+  },
+  {
+    "q": "Which activity is an example of active reconnaissance performed during a penetration test?",
+    "type": "mc",
+    "opts": [
+      "Using a browser to view the HTTP source code of company webpages",
+      "Gathering employee information from available web directories and social media",
+      "Performing an Nmap port scan on the LAN to determine types of connected devices and open ports",
+      "Searching the WHOIS database for the owner and technical contact information for a domain."
+    ],
+    "a": "Performing an Nmap port scan on the LAN to determine types of connected devices and open ports"
+  },
+  {
+    "q": "Which two basic metrics should be taken into consideration when assigning a severity to a vulnerability during an assessment? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "The likelihood that an adversary can and will exploit the vulnerability",
+      "The impacts that an exploit of the vulnerability will have on the organization",
+      "The time involved in choosing replacement software to replace older systems",
+      "The age of the hardware running the software that contains the vulnerability"
+    ],
+    "a": [
+      "The likelihood that an adversary can and will exploit the vulnerability",
+      "The impacts that an exploit of the vulnerability will have on the organization"
+    ]
+  },
+  {
+    "q": "What are two disadvantages of public vulnerability databases? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "Threat actors can access the databases to learn how to vary their threats to avoid detection.",
+      "Publicly available databases are incompatible with most security platforms",
+      "It can take a long time for reported vulnerabilities to be investigated and approved for addition to the databases",
+      "It is costly for intelligence analysts to document and submit newly discovered vulnerabilities."
+    ],
+    "a": [
+      "Threat actors can access the databases to learn how to vary their threats to avoid detection.",
+      "It can take a long time for reported vulnerabilities to be investigated and approved for addition to the databases"
+    ]
+  },
+  {
+    "q": "Which command displays both the configured DNS server information and the IP address resolution for a URL?",
+    "type": "mc",
+    "opts": [
+      "Ping",
+      "Nslookup",
+      "Traceroute",
+      "Nmap"
+    ],
+    "a": "Nslookup"
+  },
+  {
+    "q": "Your manager asks you to review the output of some vulnerability scans and report anything that might require escalation. Which two findings should you report for further investigation as potential security vulnerabilities? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "Missing application patches",
+      "SSH packets",
+      "DNS packets with common domain names",
+      "Open ports"
+    ],
+    "a": [
+      "Missing application patches",
+      "Open ports"
+    ]
+  }
+]

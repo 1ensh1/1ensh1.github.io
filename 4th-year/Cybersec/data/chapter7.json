@@ -1,0 +1,217 @@
+[
+  {
+    "q": "Which of the following is true regarding the incident response process?",
+    "type": "mc",
+    "opts": [
+      "It is a reactive process that is only initiated after an incident has occurred.",
+      "It is a proactive process that focuses on preventing incidents from occurring.",
+      "It is an iterative process that involves continuous improvement based on lessons learned.",
+      "It is a one-time process that is only performed when an organization first establishes its security program."
+    ],
+    "a": "It is an iterative process that involves continuous improvement based on lessons learned."
+  },
+  {
+    "q": "You need a software solution that performs the following tasks: compiles network data; logs information from many sources; provides orchestration in the form of case management; automates incident response workflows. What product should you use?",
+    "type": "mc",
+    "opts": [
+      "Snort",
+      "NextGen IPS",
+      "SIEM",
+      "SOAR"
+    ],
+    "a": "SOAR"
+  },
+  {
+    "q": "Move each worm mitigation step from the list on the left to the correct description on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Step 1, Containment",
+        "match": "Contain the spread of the worm into your network and within your network. Compartmentalize uninfected parts of your network."
+      },
+      {
+        "term": "Step 2, Inoculation",
+        "match": "Start patching all systems and, if possible, scanning for vulnerable systems."
+      },
+      {
+        "term": "Step 3, Quarantine",
+        "match": "Track down each infected machine in your network. Disconnect, remove, or block infected machines from the network."
+      },
+      {
+        "term": "Step 4, Treatment",
+        "match": "Clean and patch each infected system. Some worms may require complete core system reinstallations to clean the system."
+      }
+    ]
+  },
+  {
+    "q": "You are reviewing your company's disaster recovery plan. Which two daily data backup actions should the plan include? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "Back up the data by using RAID on a local external hard drive with a secondary power source.",
+      "Back up the data to removable media and store it off-site.",
+      "Back up the data by using cloud services.",
+      "Back up each department's data to a separate local server."
+    ],
+    "a": [
+      "Back up the data to removable media and store it off-site.",
+      "Back up the data by using cloud services."
+    ]
+  },
+  {
+    "q": "Move each NIST Incident Response Lifecycle phase from the list on the left to the correct description on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Containment, Eradication, and Recovery",
+        "match": "Mitigates the impact of the incident"
+      },
+      {
+        "term": "Detection and Analysis",
+        "match": "Evaluates incident indicators to determine whether they are legitimate attacks and alerts the organization of the incidents."
+      },
+      {
+        "term": "Post-incident Activity",
+        "match": "Reports the cause and cost of the incident and the steps to prevent future incidents."
+      },
+      {
+        "term": "Preparation",
+        "match": "Establishes an incident response capability to ensure that organizational assets are sufficiently secure."
+      }
+    ]
+  },
+  {
+    "q": "What is the main purpose of a disaster recovery plan as compared to a business continuity plan?",
+    "type": "mc",
+    "opts": [
+      "Limiting operational downtime",
+      "Allowing staff to continue to serve customers throughout a disaster",
+      "Keeping the business open in some capacity during a disaster",
+      "Restoring data access and an IT infrastructure as quickly as possible"
+    ],
+    "a": "Restoring data access and an IT infrastructure as quickly as possible"
+  },
+  {
+    "q": "Is the following a common motivation to commit cyber attacks? A person becomes disgruntled at work.",
+    "type": "tf",
+    "a": "True"
+  },
+  {
+    "q": "Is the following a common motivation to commit cyber attacks? A person wants to protect personal data.",
+    "type": "tf",
+    "a": "False"
+  },
+  {
+    "q": "Is the following a common motivation to commit cyber attacks? A person wants to advance a social agenda.",
+    "type": "tf",
+    "a": "True"
+  },
+  {
+    "q": "Move each NIST Incident Response Lifecycle phase from the list on the left to the correct description on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Containment, Eradication, and Recovery",
+        "match": "Mitigates the impact of the incident"
+      },
+      {
+        "term": "Detection and Analysis",
+        "match": "Evaluates incident indicators to determine whether they are legitimate attacks and alerts the organization of the incidents."
+      },
+      {
+        "term": "Post-incident Activity",
+        "match": "Reports the cause and cost of the incident and the steps to prevent future incidents."
+      },
+      {
+        "term": "Preparation",
+        "match": "Establishes an incident response capability to ensure that organizational assets are sufficiently secure."
+      }
+    ]
+  },
+  {
+    "q": "You are monitoring the syslog server and observe that the DNS server is sending messages with a Warning severity. What do these messages indicate about the operation of the DNS server?",
+    "type": "mc",
+    "opts": [
+      "The DNS server is unusable due to a severe malfunction and is shutting down",
+      "The server has a hardware error that does not require immediate attention",
+      "A condition exists that will cause errors in the future if the issue is not fixed.",
+      "An error condition is occurring that must be addressed immediately"
+    ],
+    "a": "A condition exists that will cause errors in the future if the issue is not fixed."
+  },
+  {
+    "q": "Move each worm mitigation step from the list on the left to the correct description on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Treatment",
+        "match": "Clean and patch infected system"
+      },
+      {
+        "term": "Quarantine",
+        "match": "Remove or block infected system from the network"
+      },
+      {
+        "term": "Inoculation",
+        "match": "Patch uninfected systems to deprive the worm of more available targets"
+      },
+      {
+        "term": "Containment",
+        "match": "Compartmentalize and segment the network to limit the spread of the worm to areas already infected"
+      }
+    ]
+  },
+  {
+    "q": "Move the appropriate control measures from the list on the left to the correct descriptions on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Detective measures",
+        "match": "Discover unwanted event"
+      },
+      {
+        "term": "Preventive measures",
+        "match": "Avert the occurrence of an event"
+      },
+      {
+        "term": "Corrective measures",
+        "match": "Restore a system after an event"
+      }
+    ]
+  },
+  {
+    "q": "What are two natural disasters that would cause a company to implement a disaster recovery plan? (Choose 2)",
+    "type": "multi",
+    "opts": [
+      "Hazardous material spills",
+      "Floods",
+      "Nuclear contamination",
+      "Volcanic eruptions"
+    ],
+    "a": [
+      "Floods",
+      "Volcanic eruptions"
+    ]
+  },
+  {
+    "q": "You are a security analyst. You are reviewing output from the SIEM. You notice an alert concerning malicious files detected by the IDS. After reviewing the user, device and posture information you determine that it is a valid alert. What should you do next?",
+    "type": "mc",
+    "opts": [
+      "Escalate the situation immediately",
+      "Log the alert and watch for a second occurrence",
+      "Prepare notes to present at the weekly cybersecurity team meeting",
+      "Update the documentation to include the new alert information"
+    ],
+    "a": "Escalate the situation immediately"
+  },
+  {
+    "q": "Review the following log.\n\n2025-08-29 09:15:02 [INFO] Server startup initiated. OS: Ubuntu 22.04 LTS, Kernel: 5.15.0-78\n2025-08-29 09:15:05 [INFO] Database connection established to db-prod-01 (192.168.10.15:5432)\n2025-08-29 09:15:06 [WARN] High memory usage detected: 78% used\n2025-08-29 09:15:08 [INFO] Web service listening on port 8080\n2025-08-29 09:16:12 [ERROR] Failed login attempt for user 'admin' from IP 203.0.113.45\n2025-08-29 09:16:14 [ERROR] Failed login attempt for user 'admin' from IP 203.0.113.45\n2025-08-29 09:16:16 [ERROR] Failed login attempt for user 'admin' from IP 203.0.113.45\n2025-08-29 09:16:20 [CRITICAL] Multiple failed login attempts detected - possible brute force attack\n2025-08-29 09:16:25 [INFO] Security rule triggered: Blocking IP 203.0.113.45\n2025-08-29 09:17:02 [WARN] Disk space usage at 92% on /var\n2025-08-29 09:18:45 [ERROR] Database query timeout on db-prod-01 - query exceeded 30s\n2025-08-29 09:18:47 [INFO] Automatic database failover to db-backup-01 (192.168.10.16:5432)\n2025-08-29 09:19:10 [INFO] System health check: CPU 45%, Memory 82%, Disk 92%\n\nWhich description of events explains the unusual anomalies and their potential consequences?",
+    "type": "mc",
+    "opts": [
+      "The system could not start because of low memory, then blocked an IP address for unrelated reasons, and finally shut down due to disk failure.",
+      "The system experienced normal startup, then a scheduled security scan blocked an IP, and later a planned database migration caused a failover.",
+      "The system experienced and blocked a brute force login attempt, then encountered a high disk usage and a database slowdown which ultimately triggered a failover event.",
+      "The database server crashed first, resulting in login failures and high disk usage, which led to a brute force detection and IP block."
+    ],
+    "a": "The system experienced and blocked a brute force login attempt, then encountered a high disk usage and a database slowdown which ultimately triggered a failover event."
+  }
+]

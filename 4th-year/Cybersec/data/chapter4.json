@@ -1,0 +1,489 @@
+[
+  {
+    "q": "What is a common security threat in which an attacker attempts to overwhelm a targeted system by flooding it with Internet traffic?",
+    "type": "mc",
+    "opts": [
+      "Ransomware",
+      "Distributed Denial of Service (DDoS) attack",
+      "Phishing",
+      "SQL injection"
+    ],
+    "a": "Distributed Denial of Service (DDoS) attack"
+  },
+  {
+    "q": "What is the purpose of Security Information and Event Management (SIEM) systems?",
+    "type": "mc",
+    "opts": [
+      "To analyze network traffic and detect potential security threats.",
+      "To centrally collect, store, and analyze logs from various systems to detect and respond to security incidents.",
+      "To encrypt sensitive data to protect it from unauthorized access.",
+      "To authenticate and authorize users to access network resources."
+    ],
+    "a": "To centrally collect, store, and analyze logs from various systems to detect and respond to security incidents."
+  },
+  {
+    "q": "What is a common vulnerability in cloud-based systems?",
+    "type": "mc",
+    "opts": [
+      "Inadequate access controls",
+      "Outdated antivirus software",
+      "Weak passwords",
+      "Lack of network segmentation"
+    ],
+    "a": "Inadequate access controls"
+  },
+  {
+    "q": "Which security technology uses an agent-based approach to protect endpoints and is designed to detect and prevent malicious activities?",
+    "type": "mc",
+    "opts": [
+      "Firewall",
+      "Intrusion Prevention System (IPS)",
+      "Data Loss Prevention (DLP)",
+      "Advanced Malware Protection (AMP)"
+    ],
+    "a": "Advanced Malware Protection (AMP)"
+  },
+  {
+    "q": "Which of the following is a common security threat that targets web applications?",
+    "type": "mc",
+    "opts": [
+      "SQL injection",
+      "DNS poisoning",
+      "Man-in-the-middle attack",
+      "Distributed Denial of Service (DDoS)"
+    ],
+    "a": "SQL injection"
+  },
+  {
+    "q": "What is malware?",
+    "type": "mc",
+    "opts": [
+      "A form of cyber attack that attempts to gain unauthorized access to a network.",
+      "A software program that is designed to damage, disrupt, or gain unauthorized access to a computer system.",
+      "A technique used by attackers to obtain sensitive information through deception.",
+      "A network of compromised computers used to carry out coordinated attacks."
+    ],
+    "a": "A software program that is designed to damage, disrupt, or gain unauthorized access to a computer system."
+  },
+  {
+    "q": "What does hardening mean in the context of cybersecurity?",
+    "type": "mc",
+    "opts": [
+      "Removing all vulnerabilities from a system or network",
+      "Implementing cybersecurity policies and regulations",
+      "Creating a backup of critical data and configurations",
+      "Making a system more resistant to threats and attacks"
+    ],
+    "a": "Making a system more resistant to threats and attacks"
+  },
+  {
+    "q": "Which of the following best describes network security?",
+    "type": "mc",
+    "opts": [
+      "Ensuring high availability and performance of the network",
+      "Securing physical access to network devices",
+      "Protecting data from unauthorized access or modifications",
+      "Preventing network configuration errors"
+    ],
+    "a": "Protecting data from unauthorized access or modifications"
+  },
+  {
+    "q": "What is spear phishing?",
+    "type": "mc",
+    "opts": [
+      "A physical attack where an unauthorized person gains entry to a restricted area by following closely behind an authorized person.",
+      "A form of social engineering attack that uses SMS or text messages to trick victims into revealing sensitive information.",
+      "A cyber attack where an attacker manipulates and deceives an individual to reveal sensitive information.",
+      "A type of phishing attack that targets specific individuals or organizations."
+    ],
+    "a": "A type of phishing attack that targets specific individuals or organizations."
+  },
+  {
+    "q": "What type of security technique involves setting up a decoy system or network to lure and trap potential attackers?",
+    "type": "mc",
+    "opts": [
+      "Honeypot",
+      "Virtualization",
+      "DMZ",
+      "Proxy"
+    ],
+    "a": "Honeypot"
+  },
+  {
+    "q": "Which of the following is an example of a web application vulnerability that can be exploited by an attacker?",
+    "type": "mc",
+    "opts": [
+      "Network latency",
+      "Disk fragmentation",
+      "Buffer overflow",
+      "Cross-site scripting (XSS)"
+    ],
+    "a": "Cross-site scripting (XSS)"
+  },
+  {
+    "q": "What are botnets?",
+    "type": "mc",
+    "opts": [
+      "An attack that manipulates individuals into revealing sensitive information or performing certain actions.",
+      "A network of compromised computers controlled by a central entity to carry out malicious activities.",
+      "A form of cyber attack that attempts to gain unauthorized access to a network.",
+      "A software program that is designed to damage, disrupt, or gain unauthorized access to a computer system."
+    ],
+    "a": "A network of compromised computers controlled by a central entity to carry out malicious activities."
+  },
+  {
+    "q": "Which of the following is a common threat to cybersecurity?",
+    "type": "mc",
+    "opts": [
+      "Software updates",
+      "Data encryption",
+      "User authentication",
+      "Phishing attacks"
+    ],
+    "a": "Phishing attacks"
+  },
+  {
+    "q": "What is a denial of service (DoS) attack?",
+    "type": "mc",
+    "opts": [
+      "A technique used by attackers to obtain sensitive information through deception.",
+      "A software program that is designed to damage, disrupt, or gain unauthorized access to a computer system.",
+      "A form of cyber attack that attempts to gain unauthorized access to a network.",
+      "An attack that overwhelms a target system with a flood of traffic or requests, rendering it inaccessible to legitimate users."
+    ],
+    "a": "An attack that overwhelms a target system with a flood of traffic or requests, rendering it inaccessible to legitimate users."
+  },
+  {
+    "q": "What is an attack vector in cybersecurity? (Select all that apply)",
+    "type": "multi",
+    "opts": [
+      "The method used by an attacker to gain unauthorized access",
+      "A vulnerability in a system that can be exploited",
+      "The path or means through which an attacker can exploit vulnerabilities",
+      "The likelihood of a cyber attack taking place"
+    ],
+    "a": [
+      "The method used by an attacker to gain unauthorized access",
+      "The path or means through which an attacker can exploit vulnerabilities"
+    ]
+  },
+  {
+    "q": "Which of the following is an example of a network vulnerability?",
+    "type": "mc",
+    "opts": [
+      "Encrypting sensitive data",
+      "Running outdated and unpatched software",
+      "Using a strong password",
+      "Implementing a firewall"
+    ],
+    "a": "Running outdated and unpatched software"
+  },
+  {
+    "q": "Which of the following is NOT an essential security principle?",
+    "type": "mc",
+    "opts": [
+      "Complexity",
+      "Confidentiality",
+      "Availability",
+      "Integrity"
+    ],
+    "a": "Complexity"
+  },
+  {
+    "q": "Which of the following best describes the concept of defense in depth in cybersecurity?",
+    "type": "mc",
+    "opts": [
+      "Utilizing multiple layers of security controls to protect against different types of threats",
+      "Running regular vulnerability scans to maintain the integrity of the system",
+      "Implementing access controls to ensure availability of critical resources",
+      "Encrypting sensitive data to maintain confidentiality"
+    ],
+    "a": "Utilizing multiple layers of security controls to protect against different types of threats"
+  },
+  {
+    "q": "What is the general motivation behind an Advanced Persistent Threat (APT)?",
+    "type": "mc",
+    "opts": [
+      "Publicity",
+      "Random disruption",
+      "Financial gain",
+      "Revenge"
+    ],
+    "a": "Financial gain"
+  },
+  {
+    "q": "What is a vulnerability in the context of cybersecurity?",
+    "type": "mc",
+    "opts": [
+      "An advanced encryption algorithm",
+      "A software bug that causes system crashes",
+      "A weakness in a system that can be exploited by threats",
+      "A security measure that prevents unauthorized access"
+    ],
+    "a": "A weakness in a system that can be exploited by threats"
+  },
+  {
+    "q": "What is an Advanced Persistent Threat (APT)?",
+    "type": "mc",
+    "opts": [
+      "A vulnerability in network communication protocols.",
+      "A cyberattack that compromises multiple devices simultaneously.",
+      "A sophisticated and targeted attack that aims to gain unauthorized access and maintain persistence over a long period.",
+      "A type of malware that spreads rapidly through a network."
+    ],
+    "a": "A sophisticated and targeted attack that aims to gain unauthorized access and maintain persistence over a long period."
+  },
+  {
+    "q": "What is an insider threat?",
+    "type": "mc",
+    "opts": [
+      "A threat posed by an individual with authorized access to an organization's systems and data.",
+      "A vulnerability in an organization's network infrastructure.",
+      "The accidental disclosure of sensitive information.",
+      "A security breach caused by an external attacker."
+    ],
+    "a": "A threat posed by an individual with authorized access to an organization's systems and data."
+  },
+  {
+    "q": "What is tailgating in the context of cybersecurity?",
+    "type": "mc",
+    "opts": [
+      "A type of phishing attack that targets specific individuals or organizations.",
+      "A physical attack where an unauthorized person gains entry to a restricted area by following closely behind an authorized person.",
+      "A form of social engineering attack that uses SMS or text messages to trick victims into revealing sensitive information.",
+      "A cyber attack where an attacker manipulates and deceives an individual to reveal sensitive information."
+    ],
+    "a": "A physical attack where an unauthorized person gains entry to a restricted area by following closely behind an authorized person."
+  },
+  {
+    "q": "What is the primary characteristic of an Advanced Persistent Threat (APT) compared to traditional attacks?",
+    "type": "mc",
+    "opts": [
+      "APTs are easily detectable by conventional security measures",
+      "APTs involve persistent and prolonged attacks on specific targets",
+      "APTs are random and indiscriminate in their targets",
+      "APTs are primarily aimed at causing immediate damage to systems"
+    ],
+    "a": "APTs involve persistent and prolonged attacks on specific targets"
+  },
+  {
+    "q": "What is smishing?",
+    "type": "mc",
+    "opts": [
+      "A form of social engineering attack that uses SMS or text messages to trick victims into revealing sensitive information.",
+      "A physical attack where an unauthorized person gains entry to a restricted area by following closely behind an authorized person.",
+      "A type of phishing attack that targets specific individuals or organizations.",
+      "A cyber attack where an attacker manipulates and deceives an individual to reveal sensitive information."
+    ],
+    "a": "A form of social engineering attack that uses SMS or text messages to trick victims into revealing sensitive information."
+  },
+  {
+    "q": "Which of the following best describes social engineering?",
+    "type": "mc",
+    "opts": [
+      "A method of manipulating individuals to disclose sensitive information",
+      "A type of malware attack",
+      "A physical security control",
+      "A network security protocol"
+    ],
+    "a": "A method of manipulating individuals to disclose sensitive information"
+  },
+  {
+    "q": "Which malicious activity is NOT typically associated with cyber attacks?",
+    "type": "mc",
+    "opts": [
+      "Phishing",
+      "Malware",
+      "Data encryption",
+      "Denial of Service (DoS)"
+    ],
+    "a": "Data encryption"
+  },
+  {
+    "q": "What is a man-in-the-middle attack?",
+    "type": "mc",
+    "opts": [
+      "An attack that intercepts and manipulates communication between two parties.",
+      "An attack that exploits vulnerabilities in a device's software.",
+      "An attack that targets Internet of Things devices.",
+      "An attack where an insider intentionally releases sensitive information."
+    ],
+    "a": "An attack that intercepts and manipulates communication between two parties."
+  },
+  {
+    "q": "Which of the following best describes an Advanced Persistent Threat (APT)?",
+    "type": "mc",
+    "opts": [
+      "An unintentional and harmless interaction with a computer system",
+      "A security incident caused by human error or negligence",
+      "A targeted cyber attack that aims to gain unauthorized access to sensitive information",
+      "A type of malware designed to disrupt computer networks"
+    ],
+    "a": "A targeted cyber attack that aims to gain unauthorized access to sensitive information"
+  },
+  {
+    "q": "You need to diagram an intrusion event by using the Diamond Model. Move each event detail from the list on the left to the correct location in the diagram on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Adversary",
+        "match": "Ransomware Group"
+      },
+      {
+        "term": "Infrastructure",
+        "match": "Email Server, Domain Name"
+      },
+      {
+        "term": "Capability",
+        "match": "Phishing Email, Malware"
+      },
+      {
+        "term": "Victim",
+        "match": "Customer and Product Databases"
+      }
+    ]
+  },
+  {
+    "q": "How do threat actors launch ransomware attacks on organizations?",
+    "type": "mc",
+    "opts": [
+      "They deface an organization's public-facing website.",
+      "They lock data and deny access to the data until they receive money.",
+      "They implant malware to collect data from the corporation's financial system.",
+      "They secretly spy on employees and collect employees' personal information."
+    ],
+    "a": "They lock data and deny access to the data until they receive money."
+  },
+  {
+    "q": "Move each scenario from the list on the left to the correct type of attacker on the right.",
+    "type": "matching",
+    "pairs": [
+      {
+        "term": "Cyber criminal",
+        "match": "Tries to profit from personal data gained by spamming companies or individuals"
+      },
+      {
+        "term": "State-sponsored attacker",
+        "match": "Works in conjunction with a government to promote its agenda"
+      },
+      {
+        "term": "Insider threat",
+        "match": "Works as a company contractor who installs malware on a server"
+      },
+      {
+        "term": "Hacktivist",
+        "match": "Interferes in a government election to promote a self-defined sense of justice"
+      }
+    ]
+  },
+  {
+    "q": "An employee accidentally sends an email containing sensitive corporate information to an external email address. Which type of threat does this scenario describe?",
+    "type": "mc",
+    "opts": [
+      "Insider",
+      "Logic bomb",
+      "Malware",
+      "Phishing"
+    ],
+    "a": "Insider"
+  },
+  {
+    "q": "A client cannot connect to the corporate web server. You discover a large number of half-open TCP connections to the server. What should you do?",
+    "type": "mc",
+    "opts": [
+      "Take action to stop the TCP SYN flood attack.",
+      "Ignore the half-open connections because this is a normal part of the TCP three-way handshake",
+      "Flush the DNS cache information.",
+      "Change the connection protocol from HTTP to HTTPS."
+    ],
+    "a": "Take action to stop the TCP SYN flood attack."
+  },
+  {
+    "q": "The employees in the accounting department of a company receive an email about the latest federal regulations. The email contains a hyperlink to register for a webinar that provides the latest updates on financial security. The webinar is hosted by a government agency. As a security officer, you notice that the hyperlink points to an unknown party. Which type of cybersecurity threat should you investigate?",
+    "type": "mc",
+    "opts": [
+      "Spear phishing",
+      "Smishing",
+      "Ransomware",
+      "Vishing"
+    ],
+    "a": "Spear phishing"
+  },
+  {
+    "q": "Which classification of security alert is the greatest threat to an organization because it represents undetected exploits?",
+    "type": "mc",
+    "opts": [
+      "False negative",
+      "False positive",
+      "True negative",
+      "True positive"
+    ],
+    "a": "False negative"
+  },
+  {
+    "q": "A corporation hires a group of experienced cyber criminals to create a prolonged and in-depth presence on the network of a competitor. This presence will allow the corporation to steal or sabotage. Which type of attack does this scenario describe?",
+    "type": "mc",
+    "opts": [
+      "Ransomware",
+      "Man-in-the-middle",
+      "APT",
+      "DDoS"
+    ],
+    "a": "APT"
+  },
+  {
+    "q": "Several employees complain that the company intranet site is no longer accepting their login information. You attempt to connect by using the URL and notice some misspellings on the site. When you connect by using IP address the site functions normally. What should you do?",
+    "type": "mc",
+    "opts": [
+      "Verify the accuracy of the entry for the site in the local DNS server.",
+      "Take the company web portal offline immediately",
+      "Update the web server software to the latest version",
+      "Restore a backup copy of the authentication database."
+    ],
+    "a": "Verify the accuracy of the entry for the site in the local DNS server."
+  },
+  {
+    "q": "A security analyst discovers that a hacker was able to gain root access to an enterprise Linux server. The hacker accessed the server as a guest, used a program to bypass the root password and then killed essential processes as the root user. Which type of endpoint attack is this?",
+    "type": "mc",
+    "opts": [
+      "Buffer overflow",
+      "DDoS",
+      "Privilege escalation",
+      "Brute force"
+    ],
+    "a": "Privilege escalation"
+  },
+  {
+    "q": "Which activity by an adversary is an example of an exploit that is attempting to gain credentials?",
+    "type": "mc",
+    "opts": [
+      "Installing a backdoor in order to enable two-way communication with the device",
+      "Sending an email with a link to a fictitious web portal login page",
+      "Obtaining a directory listing of files located on the web database server",
+      "Executing a remote port scan of all of the enterprise-registered IP addresses"
+    ],
+    "a": "Sending an email with a link to a fictitious web portal login page"
+  },
+  {
+    "q": "Customers of an online shopping store are complaining that they cannot visit the website. As an IT technician, you restart the website. After 30 minutes, the website crashes again. You suspect that the website is experiencing an attack. Which type of cybersecurity threat should you investigate?",
+    "type": "mc",
+    "opts": [
+      "Spear phishing",
+      "Ransomware",
+      "Denial of service",
+      "Social engineering"
+    ],
+    "a": "Denial of service"
+  },
+  {
+    "q": "A security administrator is implementing defense-in-depth. Which set of solutions applies protections across each layer of the defense-in-depth approach?",
+    "type": "mc",
+    "opts": [
+      "Strong passwords, access controls, MFA, Identity and access management (IAM)",
+      "Identity and access management (IAM), encryption, IPS/IDS, and endpoint detection and response (EDR) solutions",
+      "IPS/IDS, endpoint detection and response (EDR) solutions, strong passwords, firewall",
+      "IPS/IDS, antivirus/anti-malware, firewall, and endpoint detection and response (EDR) solutions"
+    ],
+    "a": "Identity and access management (IAM), encryption, IPS/IDS, and endpoint detection and response (EDR) solutions"
+  }
+]
