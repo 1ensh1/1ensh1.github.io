@@ -1,0 +1,409 @@
+[
+  {
+    "q": "The five stages of the risk management process are identification, assessment, prioritization, response, and:",
+    "type": "mc",
+    "opts": [
+      "Closure by the sponsor",
+      "Documentation",
+      "Monitoring",
+      "Escalation"
+    ],
+    "a": "Monitoring"
+  },
+  {
+    "q": "A setting rather than a defect exposes data across an integration boundary. This is:",
+    "type": "mc",
+    "opts": [
+      "A versioning failure",
+      "A coding defect",
+      "A capacity problem",
+      "Cloud misconfiguration"
+    ],
+    "a": "Cloud misconfiguration"
+  },
+  {
+    "q": "A fix requires a decision from a team with different priorities. This is:",
+    "type": "mc",
+    "opts": [
+      "An organizational dependency risk",
+      "A product risk only",
+      "A schedule estimate risk",
+      "A technical risk"
+    ],
+    "a": "An organizational dependency risk"
+  },
+  {
+    "q": "A risk breakdown structure is valuable because it:",
+    "type": "mc",
+    "opts": [
+      "Removes the need for scoring",
+      "Assigns owners automatically",
+      "Reduces the number of risks",
+      "Makes identification systematic rather than dependent on what someone happens to recall"
+    ],
+    "a": "Makes identification systematic rather than dependent on what someone happens to recall"
+  },
+  {
+    "q": "Which is a category in a risk breakdown structure for an integration project?",
+    "type": "mc",
+    "opts": [
+      "Compiler version",
+      "Indentation style",
+      "Meeting cadence",
+      "External dependency"
+    ],
+    "a": "External dependency"
+  },
+  {
+    "q": "Priority in a risk register is typically computed as:",
+    "type": "mc",
+    "opts": [
+      "Impact minus likelihood",
+      "Likelihood multiplied by impact",
+      "The cost of mitigation",
+      "The number of affected components"
+    ],
+    "a": "Likelihood multiplied by impact"
+  },
+  {
+    "q": "A trigger threshold must be:",
+    "type": "mc",
+    "opts": [
+      "Expressed as a currency amount",
+      "Set by the customer",
+      "Reviewed only after the risk materialises",
+      "Observable and measurable before the event"
+    ],
+    "a": "Observable and measurable before the event"
+  },
+  {
+    "q": "Removing the risk source entirely, for example by changing the dependency, is which strategy?",
+    "type": "mc",
+    "opts": [
+      "Mitigate",
+      "Accept",
+      "Transfer",
+      "Avoid"
+    ],
+    "a": "Avoid"
+  },
+  {
+    "q": "Which stage is most often omitted in practice?",
+    "type": "mc",
+    "opts": [
+      "Monitoring",
+      "Assessment",
+      "Response",
+      "Identification"
+    ],
+    "a": "Monitoring"
+  },
+  {
+    "q": "Reducing the likelihood or impact without removing the risk is:",
+    "type": "mc",
+    "opts": [
+      "Transfer",
+      "Accept",
+      "Mitigate",
+      "Avoid"
+    ],
+    "a": "Mitigate"
+  },
+  {
+    "q": "Acceptance becomes a failure when it:",
+    "type": "mc",
+    "opts": [
+      "Is applied to a low-impact risk",
+      "Happens by default rather than by decision",
+      "Is documented in the register",
+      "Includes a contingency plan"
+    ],
+    "a": "Happens by default rather than by decision"
+  },
+  {
+    "q": "In an RMMM plan, each mitigation action must carry:",
+    "type": "mc",
+    "opts": [
+      "A cost estimate only",
+      "An owner and a date",
+      "A sponsor's signature",
+      "A reference to a standard"
+    ],
+    "a": "An owner and a date"
+  },
+  {
+    "q": "A monitoring indicator must be something that:",
+    "type": "mc",
+    "opts": [
+      "Measures the cost of the mitigation",
+      "Confirms the risk occurred",
+      "Records who identified the risk",
+      "Signals that the risk is materialising, before it does"
+    ],
+    "a": "Signals that the risk is materialising, before it does"
+  },
+  {
+    "q": "Under the course AI-use matrix, an AI tool may suggest candidate risk categories but may not:",
+    "type": "mc",
+    "opts": [
+      "Be disclosed in the submission",
+      "Produce generic mitigation strategies",
+      "Assign the likelihood, impact, or priority for your actual project",
+      "Be used at any stage of the plan"
+    ],
+    "a": "Assign the likelihood, impact, or priority for your actual project"
+  },
+  {
+    "q": "Monitoring is the stage of risk management most often omitted.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "A single event can belong to more than one risk category.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Which of the following belong in an RMMM entry for a high-priority risk?",
+    "type": "multi",
+    "opts": [
+      "The vendor's marketing literature",
+      "The contingency plan if the risk materialises anyway",
+      "Specific mitigation actions with owner and date",
+      "The monitoring indicator and its trigger threshold",
+      "The response strategy chosen"
+    ],
+    "a": [
+      "The contingency plan if the risk materialises anyway",
+      "Specific mitigation actions with owner and date",
+      "The monitoring indicator and its trigger threshold",
+      "The response strategy chosen"
+    ]
+  },
+  {
+    "q": "A provider is acquired and deprecates the service you depend on. This is principally:",
+    "type": "mc",
+    "opts": [
+      "Product risk only",
+      "Not a risk, since it is outside your control",
+      "Business risk, though it carries project and product consequences",
+      "Project risk only"
+    ],
+    "a": "Business risk, though it carries project and product consequences"
+  },
+  {
+    "q": "The only engineer who understands a legacy interface resigns. This event is:",
+    "type": "mc",
+    "opts": [
+      "Product risk only",
+      "An operational incident rather than a risk",
+      "Project risk only",
+      "Project, product, and potentially business risk simultaneously"
+    ],
+    "a": "Project, product, and potentially business risk simultaneously"
+  },
+  {
+    "q": "Which risk is distinctive to integration rather than software projects generally?",
+    "type": "mc",
+    "opts": [
+      "The budget is reduced",
+      "A developer leaves the team",
+      "An estimate proves optimistic",
+      "A dependency's uptime is outside your control"
+    ],
+    "a": "A dependency's uptime is outside your control"
+  },
+  {
+    "q": "Your partner commits to 99% availability but you have promised your users 99.9%. This is:",
+    "type": "mc",
+    "opts": [
+      "Semantic drift",
+      "Organizational dependency",
+      "Contract change",
+      "SLA mismatch"
+    ],
+    "a": "SLA mismatch"
+  },
+  {
+    "q": "Likelihood and impact should be assigned on:",
+    "type": "mc",
+    "opts": [
+      "The sponsor's preference",
+      "A defined scale, justified by project-specific evidence",
+      "An informal sense of concern",
+      "The category average across the industry"
+    ],
+    "a": "A defined scale, justified by project-specific evidence"
+  },
+  {
+    "q": "Which scoring justification is credible?",
+    "type": "mc",
+    "opts": [
+      "\"This partner missed two of the last three release dates\"",
+      "\"Integration risks are usually medium\"",
+      "\"The team feels uneasy about it\"",
+      "\"Similar projects often have this problem\""
+    ],
+    "a": "\"This partner missed two of the last three release dates\""
+  },
+  {
+    "q": "Moving the consequence to another party by contract or insurance is:",
+    "type": "mc",
+    "opts": [
+      "Transfer",
+      "Mitigate",
+      "Accept",
+      "Avoid"
+    ],
+    "a": "Transfer"
+  },
+  {
+    "q": "A risk register written once and never revisited is best described as:",
+    "type": "mc",
+    "opts": [
+      "An acceptable minimum standard",
+      "Evidence of low project risk",
+      "A document rather than a process",
+      "A completed control"
+    ],
+    "a": "A document rather than a process"
+  },
+  {
+    "q": "A risk that affects schedule and resources is classified as:",
+    "type": "mc",
+    "opts": [
+      "Technical debt",
+      "Product risk",
+      "Business risk",
+      "Project risk"
+    ],
+    "a": "Project risk"
+  },
+  {
+    "q": "A risk that affects the quality or performance of the delivered software is:",
+    "type": "mc",
+    "opts": [
+      "Project risk",
+      "Business risk",
+      "Schedule risk",
+      "Product risk"
+    ],
+    "a": "Product risk"
+  },
+  {
+    "q": "\"The data means something different from what the documentation says\" is which integration risk?",
+    "type": "mc",
+    "opts": [
+      "Contract change",
+      "SLA mismatch",
+      "Semantic drift",
+      "Cloud misconfiguration"
+    ],
+    "a": "Semantic drift"
+  },
+  {
+    "q": "Acceptance is a legitimate strategy when it is:",
+    "type": "mc",
+    "opts": [
+      "Chosen because no one had time to plan",
+      "Recorded only verbally",
+      "Documented, with a contingency prepared",
+      "Applied to all high-priority risks"
+    ],
+    "a": "Documented, with a contingency prepared"
+  },
+  {
+    "q": "\"We will monitor this closely\" fails as a monitoring indicator because it is:",
+    "type": "mc",
+    "opts": [
+      "Not approved by the board",
+      "Too pessimistic",
+      "Not assigned to a category",
+      "Not observable or measurable"
+    ],
+    "a": "Not observable or measurable"
+  },
+  {
+    "q": "Which justification for a risk score do you expect is strongest?",
+    "type": "mc",
+    "opts": [
+      "\"Integration risks are usually medium\"",
+      "\"This partner has missed two of their last three release dates\"",
+      "\"The team is uneasy about this one\"",
+      "\"Similar projects often hit this problem\""
+    ],
+    "a": "\"This partner has missed two of their last three release dates\""
+  },
+  {
+    "q": "Accepting a risk is a legitimate choice when it is:",
+    "type": "mc",
+    "opts": [
+      "Chosen because nobody had time to plan",
+      "A deliberate decision, documented, with a fallback prepared",
+      "Applied to every high-priority risk",
+      "Agreed verbally in a meeting"
+    ],
+    "a": "A deliberate decision, documented, with a fallback prepared"
+  },
+  {
+    "q": "Your partner commits to 99% availability. You have promised your users 99.9%. What do you expect?",
+    "type": "mc",
+    "opts": [
+      "Your figure is achievable, since you control your own system",
+      "You cannot meet your promise while depending on theirs",
+      "They will raise their commitment on request",
+      "The two figures are unrelated"
+    ],
+    "a": "You cannot meet your promise while depending on theirs"
+  },
+  {
+    "q": "A cloud setting, rather than a code defect, exposes data across a boundary. What do you expect this shows?",
+    "type": "mc",
+    "opts": [
+      "Cloud platforms are inherently insecure",
+      "Configuration is as capable of causing harm as code, and needs the same care",
+      "The provider is responsible for the exposure",
+      "The risk is unavoidable"
+    ],
+    "a": "Configuration is as capable of causing harm as code, and needs the same care"
+  },
+  {
+    "q": "Before we study it, what do you expect \"risk management\" on a software project involves?",
+    "type": "mc",
+    "opts": [
+      "Buying insurance against project failure",
+      "Identifying what could go wrong, judging how likely and serious it is, and deciding what to do",
+      "Testing the system thoroughly",
+      "Assigning blame when something goes wrong"
+    ],
+    "a": "Identifying what could go wrong, judging how likely and serious it is, and deciding what to do"
+  },
+  {
+    "q": "Before we study it, how do you expect the likelihood of a risk should be judged?",
+    "type": "mc",
+    "opts": [
+      "By how worried the team feels",
+      "By evidence from this specific project and these specific partners",
+      "By what usually happens on projects of this type",
+      "By the project sponsor's opinion"
+    ],
+    "a": "By evidence from this specific project and these specific partners"
+  },
+  {
+    "q": "You expect that a risk which has not yet happened does not need a plan.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  }
+]

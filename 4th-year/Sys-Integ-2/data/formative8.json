@@ -1,0 +1,462 @@
+[
+  {
+    "q": "Release and deployment management covers everything between:",
+    "type": "mc",
+    "opts": [
+      "Contract signature and project kickoff",
+      "Requirements and design",
+      "\"The code is written\" and \"the users are served\"",
+      "Testing and retirement"
+    ],
+    "a": "\"The code is written\" and \"the users are served\""
+  },
+  {
+    "q": "Blue-green deployment principally trades:",
+    "type": "mc",
+    "opts": [
+      "Doubled infrastructure cost for instant rollback",
+      "Availability for consistency",
+      "Blast radius for detection speed",
+      "Deployment speed for test coverage"
+    ],
+    "a": "Doubled infrastructure cost for instant rollback"
+  },
+  {
+    "q": "Canary deployment principally offers:",
+    "type": "mc",
+    "opts": [
+      "The smallest blast radius, provided you have metrics good enough to judge",
+      "Elimination of the need for verification",
+      "The lowest infrastructure cost",
+      "Instant rollback with no extra capacity"
+    ],
+    "a": "The smallest blast radius, provided you have metrics good enough to judge"
+  },
+  {
+    "q": "Which deployment strategy requires two versions to be compatible simultaneously?",
+    "type": "mc",
+    "opts": [
+      "Blue-green with instant switch",
+      "None of them",
+      "Big bang",
+      "Rolling"
+    ],
+    "a": "Rolling"
+  },
+  {
+    "q": "DevOps and continuous delivery reduce change failure rate principally because:",
+    "type": "mc",
+    "opts": [
+      "Testing is skipped in favour of monitoring",
+      "Releases become smaller, so each is cheaper to reverse and less likely to fail",
+      "Deployment frequency is itself the cause",
+      "Teams work longer hours"
+    ],
+    "a": "Releases become smaller, so each is cheaper to reverse and less likely to fail"
+  },
+  {
+    "q": "Which is a PROCESS quality metric?",
+    "type": "mc",
+    "opts": [
+      "Cyclomatic complexity",
+      "Change failure rate",
+      "Defect density",
+      "Coupling between modules"
+    ],
+    "a": "Change failure rate"
+  },
+  {
+    "q": "Which risk is distinctive to deploying in an integrated environment?",
+    "type": "mc",
+    "opts": [
+      "The build may fail",
+      "Documentation may be incomplete",
+      "Deploying one side of an integration can break the other",
+      "The test suite may be slow"
+    ],
+    "a": "Deploying one side of an integration can break the other"
+  },
+  {
+    "q": "Which is a PRODUCT quality metric?",
+    "type": "mc",
+    "opts": [
+      "Defect density",
+      "Mean time to recovery of the pipeline",
+      "Deployment frequency",
+      "Lead time"
+    ],
+    "a": "Defect density"
+  },
+  {
+    "q": "Which item belongs on a pre-release checklist for an integrated system?",
+    "type": "mc",
+    "opts": [
+      "The number of story points completed",
+      "The number of code reviews performed",
+      "The team's velocity for the sprint",
+      "Contract tests passing on both sides of every integration point"
+    ],
+    "a": "Contract tests passing on both sides of every integration point"
+  },
+  {
+    "q": "Testing a database migration \"forward and backward\" means verifying:",
+    "type": "mc",
+    "opts": [
+      "That it can be applied and also reversed",
+      "That it is idempotent",
+      "That it completes within a time limit",
+      "That it runs on two database engines"
+    ],
+    "a": "That it can be applied and also reversed"
+  },
+  {
+    "q": "A rollback procedure that is written but never rehearsed is:",
+    "type": "mc",
+    "opts": [
+      "A violation of the release standard",
+      "Untrustworthy, since its first execution will be during an incident",
+      "Equivalent to a rehearsed one",
+      "Adequate, provided it is detailed"
+    ],
+    "a": "Untrustworthy, since its first execution will be during an incident"
+  },
+  {
+    "q": "Reporting a metric honestly requires stating its value, its target, and:",
+    "type": "mc",
+    "opts": [
+      "The name of the person who measured it",
+      "The date of the next measurement",
+      "How it was measured",
+      "The industry benchmark"
+    ],
+    "a": "How it was measured"
+  },
+  {
+    "q": "Which metric is easiest to game and therefore weakest as evidence?",
+    "type": "mc",
+    "opts": [
+      "Mean time to recovery",
+      "Change failure rate",
+      "Test coverage without assertion quality",
+      "Defect escape rate"
+    ],
+    "a": "Test coverage without assertion quality"
+  },
+  {
+    "q": "Monitoring and alerting should be in place before traffic reaches a new release.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Rollback is harder in an integrated environment principally because:",
+    "type": "mc",
+    "opts": [
+      "Partners must approve every rollback",
+      "Data written under the new version may not be readable by the old one",
+      "Rollback scripts cannot be automated",
+      "Networks are slower during rollback"
+    ],
+    "a": "Data written under the new version may not be readable by the old one"
+  },
+  {
+    "q": "Which of the following are stages of the release and deployment life cycle?",
+    "type": "multi",
+    "opts": [
+      "Verify with real health checks",
+      "Archive the requirements specification",
+      "Plan the release scope and window",
+      "Deploy in a sequence that protects consumers",
+      "Build and package a versioned release unit"
+    ],
+    "a": [
+      "Verify with real health checks",
+      "Plan the release scope and window",
+      "Deploy in a sequence that protects consumers",
+      "Build and package a versioned release unit"
+    ]
+  },
+  {
+    "q": "A deployment plan with no rollback path is best described as:",
+    "type": "mc",
+    "opts": [
+      "An acceptable simplification for small releases",
+      "A one-way door the team has chosen not to notice",
+      "A requirement of blue-green deployment",
+      "Standard practice under continuous delivery"
+    ],
+    "a": "A one-way door the team has chosen not to notice"
+  },
+  {
+    "q": "Why must the release package include deployment instructions?",
+    "type": "mc",
+    "opts": [
+      "To justify the release schedule",
+      "To document the developers' working hours",
+      "To satisfy audit requirements only",
+      "So the deployment is reproducible without tribal knowledge"
+    ],
+    "a": "So the deployment is reproducible without tribal knowledge"
+  },
+  {
+    "q": "Release notes for an integrated system must state:",
+    "type": "mc",
+    "opts": [
+      "Every contract change and its impact on consumers",
+      "The total test execution time",
+      "The number of commits included",
+      "The names of all reviewers"
+    ],
+    "a": "Every contract change and its impact on consumers"
+  },
+  {
+    "q": "When CONTRACTING an interface, the correct deployment order is:",
+    "type": "mc",
+    "opts": [
+      "Provider first, then consumer",
+      "Consumer first, then provider",
+      "Both simultaneously",
+      "Provider only; consumers adapt automatically"
+    ],
+    "a": "Consumer first, then provider"
+  },
+  {
+    "q": "Getting the deployment order wrong results in:",
+    "type": "mc",
+    "opts": [
+      "A slower deployment",
+      "A failed build",
+      "Callers stranded on an interface that no longer exists",
+      "A licensing violation"
+    ],
+    "a": "Callers stranded on an interface that no longer exists"
+  },
+  {
+    "q": "Big bang deployment is characterised by:",
+    "type": "mc",
+    "opts": [
+      "Replacing everything at once, affecting every user if the release is bad",
+      "Routing a small share of traffic to the new version",
+      "Replacing instances gradually",
+      "Maintaining two full environments"
+    ],
+    "a": "Replacing everything at once, affecting every user if the release is bad"
+  },
+  {
+    "q": "Rolling deployment is characterised by:",
+    "type": "mc",
+    "opts": [
+      "Instant rollback by switching traffic",
+      "Replacing everything simultaneously",
+      "Deploying only to internal users",
+      "Replacing instances gradually, with two versions live at once"
+    ],
+    "a": "Replacing instances gradually, with two versions live at once"
+  },
+  {
+    "q": "The prerequisite for safe continuous delivery is:",
+    "type": "mc",
+    "opts": [
+      "A monthly release cadence",
+      "A large operations team",
+      "Manual approval at each stage",
+      "An automated test suite the team actually trusts"
+    ],
+    "a": "An automated test suite the team actually trusts"
+  },
+  {
+    "q": "A team has excellent process metrics but users report frequent defects. This shows that:",
+    "type": "mc",
+    "opts": [
+      "Good process quality does not guarantee good product quality",
+      "The users are mistaken",
+      "Product metrics are unnecessary",
+      "The process metrics must be wrong"
+    ],
+    "a": "Good process quality does not guarantee good product quality"
+  },
+  {
+    "q": "A pre-release quality checklist converts metrics from:",
+    "type": "mc",
+    "opts": [
+      "Team concerns into customer concerns",
+      "Qualitative judgements into numbers",
+      "Things measured afterwards into gates passed beforehand",
+      "Product measures into process measures"
+    ],
+    "a": "Things measured afterwards into gates passed beforehand"
+  },
+  {
+    "q": "When EXPANDING an interface, the correct deployment order is:",
+    "type": "mc",
+    "opts": [
+      "Consumer first, then provider",
+      "Both simultaneously",
+      "Provider first, then consumer",
+      "Order is irrelevant when expanding"
+    ],
+    "a": "Provider first, then consumer"
+  },
+  {
+    "q": "Without a trusted test suite, faster delivery produces:",
+    "type": "mc",
+    "opts": [
+      "Higher quality automatically",
+      "No measurable change",
+      "Faster defects",
+      "Longer lead times"
+    ],
+    "a": "Faster defects"
+  },
+  {
+    "q": "Deployment frequency itself causes lower change failure rates.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Which is NOT part of a complete release package?",
+    "type": "mc",
+    "opts": [
+      "The team's sprint retrospective notes",
+      "Database migration scripts and their reverse",
+      "Configuration for each target environment",
+      "A dependency manifest listing external services and versions"
+    ],
+    "a": "The team's sprint retrospective notes"
+  },
+  {
+    "q": "You deploy your side of an integration before the partner deploys theirs. What do you expect could happen?",
+    "type": "mc",
+    "opts": [
+      "Nothing; systems wait for each other",
+      "Callers may be left using something that no longer exists, or calling something not yet there",
+      "The deployment tool will prevent it",
+      "The partner adapts automatically"
+    ],
+    "a": "Callers may be left using something that no longer exists, or calling something not yet there"
+  },
+  {
+    "q": "A team has excellent delivery statistics but users report frequent defects. What do you expect this shows?",
+    "type": "mc",
+    "opts": [
+      "The statistics must be wrong",
+      "A good process does not guarantee a good product",
+      "The users are mistaken",
+      "Product measures are unnecessary"
+    ],
+    "a": "A good process does not guarantee a good product"
+  },
+  {
+    "q": "Before we study it, what do you expect a pre-release checklist is for?",
+    "type": "mc",
+    "opts": [
+      "Satisfying an audit requirement",
+      "Turning things you would otherwise measure afterwards into conditions you pass beforehand",
+      "Recording who approved the release",
+      "Listing the features included"
+    ],
+    "a": "Turning things you would otherwise measure afterwards into conditions you pass beforehand"
+  },
+  {
+    "q": "A team reports \"our test coverage is 92%\". What do you expect this does not tell you?",
+    "type": "mc",
+    "opts": [
+      "How much of the code the tests execute",
+      "Whether the tests actually check that results are correct",
+      "Whether the tests run automatically",
+      "How long the tests take"
+    ],
+    "a": "Whether the tests actually check that results are correct"
+  },
+  {
+    "q": "Which measure do you expect is easiest to make look good without improving anything?",
+    "type": "mc",
+    "opts": [
+      "Time to recover from an incident",
+      "Proportion of releases that fail",
+      "Test coverage percentage",
+      "Defects reported by users"
+    ],
+    "a": "Test coverage percentage"
+  },
+  {
+    "q": "Before we study it, what do you expect happens between \"the code is finished\" and \"users are using it\"?",
+    "type": "mc",
+    "opts": [
+      "Very little; the code is copied to a server",
+      "Planning, packaging, sequencing, verifying, and preparing a way back",
+      "Only testing",
+      "Only approval from management"
+    ],
+    "a": "Planning, packaging, sequencing, verifying, and preparing a way back"
+  },
+  {
+    "q": "Before we study it, which do you expect is safer: one large release every quarter, or small releases every week?",
+    "type": "mc",
+    "opts": [
+      "The quarterly release, since it is tested more thoroughly",
+      "The weekly releases, since each contains less and is easier to reverse",
+      "They carry the same risk",
+      "It depends only on team size"
+    ],
+    "a": "The weekly releases, since each contains less and is easier to reverse"
+  },
+  {
+    "q": "If a team releases frequently without a test suite they trust, what do you expect?",
+    "type": "mc",
+    "opts": [
+      "Quality improves through practice",
+      "They deliver defects faster",
+      "Nothing changes measurably",
+      "Releases become slower"
+    ],
+    "a": "They deliver defects faster"
+  },
+  {
+    "q": "Before we study it, what do you expect the difference is between \"how we build software\" and \"the software we built\"?",
+    "type": "mc",
+    "opts": [
+      "There is no meaningful difference",
+      "One describes the process and the other the product, and they are measured differently",
+      "One is technical and the other managerial",
+      "One matters to developers, the other to users"
+    ],
+    "a": "One describes the process and the other the product, and they are measured differently"
+  },
+  {
+    "q": "Which item do you expect belongs on a release checklist for an integrated system?",
+    "type": "mc",
+    "opts": [
+      "The number of story points completed",
+      "Evidence that both sides of every interface still agree",
+      "The team's velocity for the sprint",
+      "The number of code reviews held"
+    ],
+    "a": "Evidence that both sides of every interface still agree"
+  },
+  {
+    "q": "You expect that releasing more frequently is inherently riskier than releasing rarely.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "You expect that a rollback plan is sufficient once it has been written down.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  }
+]

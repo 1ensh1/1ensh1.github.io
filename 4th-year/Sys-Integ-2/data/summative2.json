@@ -1,0 +1,770 @@
+[
+  {
+    "q": "Construction for integration differs from construction for a standalone module because:",
+    "type": "mc",
+    "opts": [
+      "Different languages must be used",
+      "The interface is a contract with a party you do not control",
+      "Testing becomes optional",
+      "Coding standards no longer apply"
+    ],
+    "a": "The interface is a contract with a party you do not control"
+  },
+  {
+    "q": "Once published and consumed, a change to a contract should be treated as:",
+    "type": "mc",
+    "opts": [
+      "A routine internal refactoring",
+      "A breaking change until proved otherwise",
+      "A documentation-only update",
+      "A change requiring no notice"
+    ],
+    "a": "A breaking change until proved otherwise"
+  },
+  {
+    "q": "In the expand-then-contract sequence, the first step is to:",
+    "type": "mc",
+    "opts": [
+      "Add the new field or operation alongside the old",
+      "Remove the old field immediately",
+      "Notify consumers after deployment",
+      "Increment the major version"
+    ],
+    "a": "Add the new field or operation alongside the old"
+  },
+  {
+    "q": "The old field may be removed only after:",
+    "type": "mc",
+    "opts": [
+      "A fixed thirty-day period regardless of usage",
+      "Verifying that no traffic remains on the old form",
+      "The partner requests it",
+      "The next major release"
+    ],
+    "a": "Verifying that no traffic remains on the old form"
+  },
+  {
+    "q": "A unit test verifies:",
+    "type": "mc",
+    "opts": [
+      "That a component is internally correct in isolation",
+      "That two systems work together end to end",
+      "That one side honours the published contract",
+      "That the network is reliable"
+    ],
+    "a": "That a component is internally correct in isolation"
+  },
+  {
+    "q": "Which test can run without the partner system available?",
+    "type": "mc",
+    "opts": [
+      "An integration test",
+      "A contract test",
+      "A system test",
+      "An acceptance test"
+    ],
+    "a": "A contract test"
+  },
+  {
+    "q": "Which failure cases must an integration suite cover?",
+    "type": "mc",
+    "opts": [
+      "Only the successful exchange",
+      "Timeout, error response, malformed data, unavailability, and duplicate delivery",
+      "Only authentication failures",
+      "Only performance under load"
+    ],
+    "a": "Timeout, error response, malformed data, unavailability, and duplicate delivery"
+  },
+  {
+    "q": "Storing malformed partner data unchecked produces:",
+    "type": "mc",
+    "opts": [
+      "Slower response times only",
+      "Corrupted state that may persist long after the incident",
+      "A licensing violation",
+      "A failed unit test"
+    ],
+    "a": "Corrupted state that may persist long after the incident"
+  },
+  {
+    "q": "In an integration team, the definition of done should include:",
+    "type": "mc",
+    "opts": [
+      "Code committed to the main branch",
+      "Interface tests passing, so \"done\" cannot mean \"works on my side\"",
+      "A completed timesheet",
+      "Finance approval"
+    ],
+    "a": "Interface tests passing, so \"done\" cannot mean \"works on my side\""
+  },
+  {
+    "q": "Short iterations that integrate continuously reduce risk because:",
+    "type": "mc",
+    "opts": [
+      "They reduce the total amount of work",
+      "They keep each integration surprise small rather than deferring one large one",
+      "They remove the need for contract tests",
+      "They eliminate partner dependencies"
+    ],
+    "a": "They keep each integration surprise small rather than deferring one large one"
+  },
+  {
+    "q": "Systems integration management frames integration as:",
+    "type": "mc",
+    "opts": [
+      "A phase after coding completes",
+      "A concern running through the entire life cycle",
+      "A procurement activity",
+      "An operations responsibility"
+    ],
+    "a": "A concern running through the entire life cycle"
+  },
+  {
+    "q": "Service-Oriented Architecture organises capability into:",
+    "type": "mc",
+    "opts": [
+      "Many small independently deployable services owning their own data",
+      "Coarse-grained reusable services, often mediated by a bus",
+      "A single monolithic executable",
+      "Client-side scripts"
+    ],
+    "a": "Coarse-grained reusable services, often mediated by a bus"
+  },
+  {
+    "q": "The ESB is simultaneously a governance benefit and:",
+    "type": "mc",
+    "opts": [
+      "A performance optimisation",
+      "A single point of failure and an organisational bottleneck",
+      "A security guarantee",
+      "A substitute for contracts"
+    ],
+    "a": "A single point of failure and an organisational bottleneck"
+  },
+  {
+    "q": "UDDI provides:",
+    "type": "mc",
+    "opts": [
+      "The message envelope format",
+      "The interface definition language",
+      "A registry where services are published and discovered",
+      "A security token service"
+    ],
+    "a": "A registry where services are published and discovered"
+  },
+  {
+    "q": "SOAP is:",
+    "type": "mc",
+    "opts": [
+      "An interface definition language",
+      "An XML-based messaging protocol, independent of transport",
+      "A service registry",
+      "A REST constraint"
+    ],
+    "a": "An XML-based messaging protocol, independent of transport"
+  },
+  {
+    "q": "Which approach provides the strongest formal contract by default?",
+    "type": "mc",
+    "opts": [
+      "REST without schema discipline",
+      "Web services defined by WSDL",
+      "Message queues",
+      "Shared database access"
+    ],
+    "a": "Web services defined by WSDL"
+  },
+  {
+    "q": "The REST uniform interface constraint means:",
+    "type": "mc",
+    "opts": [
+      "All services look identical to users",
+      "Resources are identified by URI and standard verbs carry standard meanings",
+      "All responses share one schema",
+      "Only GET may be used"
+    ],
+    "a": "Resources are identified by URI and standard verbs carry standard meanings"
+  },
+  {
+    "q": "A best practice for web service composition is to design the contract:",
+    "type": "mc",
+    "opts": [
+      "After implementation, by documenting what was built",
+      "First, then generate or implement from it",
+      "When a second consumer appears",
+      "At deployment time"
+    ],
+    "a": "First, then generate or implement from it"
+  },
+  {
+    "q": "Versioning should begin from day one because:",
+    "type": "mc",
+    "opts": [
+      "It improves performance",
+      "A contract with no version is one you cannot change safely",
+      "HTTP requires it",
+      "It reduces payload size"
+    ],
+    "a": "A contract with no version is one you cannot change safely"
+  },
+  {
+    "q": "\"Absent\", \"empty\", and \"zero\" must be treated as:",
+    "type": "mc",
+    "opts": [
+      "Equivalent for simplicity",
+      "Three distinct states, each explicitly specified",
+      "Errors in every case",
+      "Interchangeable in JSON"
+    ],
+    "a": "Three distinct states, each explicitly specified"
+  },
+  {
+    "q": "A legacy system offering only nightly batch access when you need near-real-time data is:",
+    "type": "mc",
+    "opts": [
+      "A defect in the legacy system",
+      "An integration constraint that must be designed around",
+      "A licensing issue",
+      "A performance tuning problem"
+    ],
+    "a": "An integration constraint that must be designed around"
+  },
+  {
+    "q": "Mediating eight systems through a hub requires approximately:",
+    "type": "mc",
+    "opts": [
+      "8 connections",
+      "28 connections",
+      "56 connections",
+      "64 connections"
+    ],
+    "a": "8 connections"
+  },
+  {
+    "q": "A contract test can be executed without the partner system running.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "An anti-corruption layer prevents a partner's internal model from leaking into your design.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "WSDL provides a stronger machine-checkable contract than unconstrained REST.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Which failure paths must an integration test suite cover?",
+    "type": "multi",
+    "opts": [
+      "The partner times out",
+      "The partner returns an error response",
+      "The partner returns malformed data",
+      "A duplicate message arrives",
+      "The partner's source fails to compile"
+    ],
+    "a": [
+      "The partner times out",
+      "The partner returns an error response",
+      "The partner returns malformed data",
+      "A duplicate message arrives"
+    ]
+  },
+  {
+    "q": "An operation is idempotent when:",
+    "type": "mc",
+    "opts": [
+      "It always returns the same value",
+      "Repeating it produces no second side effect",
+      "It cannot fail",
+      "It runs in constant time"
+    ],
+    "a": "Repeating it produces no second side effect"
+  },
+  {
+    "q": "Which are characteristics of classic web service architecture?",
+    "type": "multi",
+    "opts": [
+      "SOAP as the messaging protocol",
+      "WSDL as the interface definition",
+      "UDDI as the discovery registry",
+      "Statelessness as a mandatory constraint"
+    ],
+    "a": [
+      "SOAP as the messaging protocol",
+      "WSDL as the interface definition",
+      "UDDI as the discovery registry"
+    ]
+  },
+  {
+    "q": "Which are REST design constraints?",
+    "type": "multi",
+    "opts": [
+      "Stateless requests",
+      "Uniform interface",
+      "Cacheability declared by responses",
+      "Layered system",
+      "Mandatory XML payloads"
+    ],
+    "a": [
+      "Stateless requests",
+      "Uniform interface",
+      "Cacheability declared by responses",
+      "Layered system"
+    ]
+  },
+  {
+    "q": "Which are best practices for web service composition?",
+    "type": "multi",
+    "opts": [
+      "Design the contract before implementing",
+      "Version from day one",
+      "Return structured, documented errors",
+      "Set explicit timeouts and use circuit breakers",
+      "Return full stack traces so consumers can debug"
+    ],
+    "a": [
+      "Design the contract before implementing",
+      "Version from day one",
+      "Return structured, documented errors",
+      "Set explicit timeouts and use circuit breakers"
+    ]
+  },
+  {
+    "q": "Which constraints does a legacy system typically impose?",
+    "type": "multi",
+    "opts": [
+      "It cannot be modified",
+      "It may offer batch-only interfaces",
+      "Its data semantics may be undocumented",
+      "Its availability windows may not match the new system",
+      "It always uses modern authentication"
+    ],
+    "a": [
+      "It cannot be modified",
+      "It may offer batch-only interfaces",
+      "Its data semantics may be undocumented",
+      "Its availability windows may not match the new system"
+    ]
+  },
+  {
+    "q": "Which are common integration pitfalls?",
+    "type": "multi",
+    "opts": [
+      "Assuming shared data semantics",
+      "Designing and testing only the happy path",
+      "Coupling to another system's internal model",
+      "Neglecting versioning",
+      "Publishing an interface definition before implementation"
+    ],
+    "a": [
+      "Assuming shared data semantics",
+      "Designing and testing only the happy path",
+      "Coupling to another system's internal model",
+      "Neglecting versioning"
+    ]
+  },
+  {
+    "q": "Which are true of the ESB trade-off?",
+    "type": "multi",
+    "opts": [
+      "It centralises routing, transformation, and policy",
+      "It provides consistent governance in one place",
+      "It becomes a single point of failure",
+      "It can become an organisational bottleneck",
+      "It removes the need for interface contracts"
+    ],
+    "a": [
+      "It centralises routing, transformation, and policy",
+      "It provides consistent governance in one place",
+      "It becomes a single point of failure",
+      "It can become an organisational bottleneck"
+    ]
+  },
+  {
+    "q": "Which are true of Agile Scrum applied to integration teams?",
+    "type": "multi",
+    "opts": [
+      "The definition of done should include interface tests",
+      "Cross-functional teams reduce handover delay",
+      "Short iterations shrink the integration surprise",
+      "Daily stand-ups remove partner dependencies"
+    ],
+    "a": [
+      "The definition of done should include interface tests",
+      "Cross-functional teams reduce handover delay",
+      "Short iterations shrink the integration surprise"
+    ]
+  },
+  {
+    "q": "A correlation ID in structured logging allows you to:",
+    "type": "mc",
+    "opts": [
+      "Identify the developer who wrote the code",
+      "Trace one request across every participating system",
+      "Encrypt sensitive fields",
+      "Compress the log"
+    ],
+    "a": "Trace one request across every participating system"
+  },
+  {
+    "q": "A partner responds slowly and your retries stack up. The result is:",
+    "type": "mc",
+    "opts": [
+      "A data corruption defect",
+      "Load amplification against an already struggling partner",
+      "An authentication failure",
+      "A versioning conflict"
+    ],
+    "a": "Load amplification against an already struggling partner"
+  },
+  {
+    "q": "A circuit breaker is used to:",
+    "type": "mc",
+    "opts": [
+      "Encrypt traffic",
+      "Stop calling a failing dependency so the failure does not cascade",
+      "Guarantee message ordering",
+      "Compress large payloads"
+    ],
+    "a": "Stop calling a failing dependency so the failure does not cascade"
+  },
+  {
+    "q": "Why do consistent error semantics matter at a boundary?",
+    "type": "mc",
+    "opts": [
+      "They reduce log file size",
+      "The same condition must always produce the same code and shape for consumers to handle it",
+      "They are mandated by HTTP",
+      "They remove the need for retries"
+    ],
+    "a": "The same condition must always produce the same code and shape for consumers to handle it"
+  },
+  {
+    "q": "A team treating integration as \"the bit after coding\" has:",
+    "type": "mc",
+    "opts": [
+      "Made it cheaper",
+      "Already lost the ability to influence the decisions that constrain it",
+      "Simplified their testing",
+      "Removed the need for contracts"
+    ],
+    "a": "Already lost the ability to influence the decisions that constrain it"
+  },
+  {
+    "q": "Which is a REST design constraint?",
+    "type": "mc",
+    "opts": [
+      "Sessions held on the server between calls",
+      "Statelessness: each request carries what is needed to process it",
+      "Responses must never be cached",
+      "Clients must know the server's internal structure"
+    ],
+    "a": "Statelessness: each request carries what is needed to process it"
+  },
+  {
+    "q": "An anti-corruption layer is used to:",
+    "type": "mc",
+    "opts": [
+      "Encrypt data at rest",
+      "Translate between the legacy model and your own so theirs does not leak into your design",
+      "Authenticate external users",
+      "Compress batch files"
+    ],
+    "a": "Translate between the legacy model and your own so theirs does not leak into your design"
+  },
+  {
+    "q": "Which pitfall does an anti-corruption layer specifically guard against?",
+    "type": "mc",
+    "opts": [
+      "Neglecting versioning",
+      "Coupling to another system's internal model",
+      "Ignoring failure paths",
+      "Point-to-point sprawl"
+    ],
+    "a": "Coupling to another system's internal model"
+  },
+  {
+    "q": "Point-to-point integration grows as n(n-1)/2 while mediated integration grows linearly.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Expand and contract may safely occur in the same release if consumers are notified.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Micro-services eliminate the need to reason about data consistency.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Integrating both sides at the end of a project is more efficient than integrating continuously.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "An ESB removes the single-point-of-failure concern by centralising traffic.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Which belong in a useful interface contract?",
+    "type": "multi",
+    "opts": [
+      "The operations and their signatures",
+      "The meaning of every field, not just its type",
+      "The complete set of error responses",
+      "The rules by which the contract may change",
+      "The provider's internal database schema"
+    ],
+    "a": [
+      "The operations and their signatures",
+      "The meaning of every field, not just its type",
+      "The complete set of error responses",
+      "The rules by which the contract may change"
+    ]
+  },
+  {
+    "q": "Which are consequences of point-to-point integration at scale?",
+    "type": "multi",
+    "opts": [
+      "The connection count grows quadratically",
+      "Each new system multiplies the maintenance burden",
+      "Governance becomes centralised automatically",
+      "Changing one system's interface affects many direct partners"
+    ],
+    "a": [
+      "The connection count grows quadratically",
+      "Each new system multiplies the maintenance burden",
+      "Changing one system's interface affects many direct partners"
+    ]
+  },
+  {
+    "q": "A contract test verifies:",
+    "type": "mc",
+    "opts": [
+      "The internal logic of a private method",
+      "That one side honours the published contract, independently of the other party",
+      "The whole system's performance target",
+      "The rendering of the user interface"
+    ],
+    "a": "That one side honours the published contract, independently of the other party"
+  },
+  {
+    "q": "What does an integration test catch that a contract test does not?",
+    "type": "mc",
+    "opts": [
+      "A violation of the published contract",
+      "Problems the contract never anticipated, arising when both sides actually run",
+      "A syntax error in the provider",
+      "An unformatted log message"
+    ],
+    "a": "Problems the contract never anticipated, arising when both sides actually run"
+  },
+  {
+    "q": "An Enterprise Service Bus centralises:",
+    "type": "mc",
+    "opts": [
+      "Application business logic",
+      "Routing, transformation, protocol bridging, and policy",
+      "User authentication only",
+      "Database storage"
+    ],
+    "a": "Routing, transformation, protocol bridging, and policy"
+  },
+  {
+    "q": "In classic web service architecture, WSDL provides:",
+    "type": "mc",
+    "opts": [
+      "The transport protocol",
+      "A machine-readable interface definition forming a strong formal contract",
+      "The service registry",
+      "The encryption layer"
+    ],
+    "a": "A machine-readable interface definition forming a strong formal contract"
+  },
+  {
+    "q": "Which criterion most favours micro-services over an ESB?",
+    "type": "mc",
+    "opts": [
+      "A need for centralised policy enforcement",
+      "A need to deploy and scale services independently",
+      "A small team with limited operations capability",
+      "Heavy reliance on legacy protocol bridging"
+    ],
+    "a": "A need to deploy and scale services independently"
+  },
+  {
+    "q": "Returning a stack trace across a boundary is poor practice because it:",
+    "type": "mc",
+    "opts": [
+      "Increases response size only",
+      "Leaks internal detail and gives the consumer nothing structured to handle",
+      "Violates the REST specification",
+      "Prevents caching"
+    ],
+    "a": "Leaks internal detail and gives the consumer nothing structured to handle"
+  },
+  {
+    "q": "Eight systems connected point to point require approximately:",
+    "type": "mc",
+    "opts": [
+      "8 connections",
+      "16 connections",
+      "28 connections",
+      "64 connections"
+    ],
+    "a": "28 connections"
+  },
+  {
+    "q": "Data from a partner organisation can be trusted because a contract exists.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Idempotency makes it safe to retry an operation after an uncertain outcome.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Which are true about validating data at an organisational boundary?",
+    "type": "multi",
+    "opts": [
+      "It should occur regardless of any contract in place",
+      "Malformed data admitted unchecked can corrupt persistent state",
+      "It is a security control as well as a correctness control",
+      "It is unnecessary when both sides use the same schema library"
+    ],
+    "a": [
+      "It should occur regardless of any contract in place",
+      "Malformed data admitted unchecked can corrupt persistent state",
+      "It is a security control as well as a correctness control"
+    ]
+  },
+  {
+    "q": "A service returns the same error code for \"invalid input\" and \"database unavailable\". The consumer cannot:",
+    "type": "mc",
+    "opts": [
+      "Log the failure",
+      "Decide whether retrying would help",
+      "Display a message to the user",
+      "Record the timestamp"
+    ],
+    "a": "Decide whether retrying would help"
+  },
+  {
+    "q": "Timezone and encoding must be specified explicitly because:",
+    "type": "mc",
+    "opts": [
+      "They affect storage size",
+      "The partner may not share your platform defaults",
+      "They are required for authentication",
+      "They determine retry intervals"
+    ],
+    "a": "The partner may not share your platform defaults"
+  },
+  {
+    "q": "Why does idempotency matter across an integration?",
+    "type": "mc",
+    "opts": [
+      "It reduces payload size",
+      "Retries and duplicate deliveries must not create duplicate records or charges",
+      "It removes the need for authentication",
+      "It guarantees message ordering"
+    ],
+    "a": "Retries and duplicate deliveries must not create duplicate records or charges"
+  },
+  {
+    "q": "Inside your own module a sloppy convention costs readability. At a boundary it costs:",
+    "type": "mc",
+    "opts": [
+      "Nothing measurable",
+      "A production incident",
+      "Compilation time",
+      "Documentation effort only"
+    ],
+    "a": "A production incident"
+  },
+  {
+    "q": "Building both sides separately and integrating late is:",
+    "type": "mc",
+    "opts": [
+      "The recommended approach for large teams",
+      "The classic and expensive failure pattern",
+      "Efficient, since teams work undisturbed",
+      "Required by fixed-price contracts"
+    ],
+    "a": "The classic and expensive failure pattern"
+  },
+  {
+    "q": "Which are true of contract tests compared with integration tests?",
+    "type": "multi",
+    "opts": [
+      "Contract tests run without the other party available",
+      "Contract tests are faster and more deterministic",
+      "Integration tests catch problems the contract did not anticipate",
+      "Contract tests replace the need for unit tests"
+    ],
+    "a": [
+      "Contract tests run without the other party available",
+      "Contract tests are faster and more deterministic",
+      "Integration tests catch problems the contract did not anticipate"
+    ]
+  },
+  {
+    "q": "A layered system constraint in REST means:",
+    "type": "mc",
+    "opts": [
+      "The application must have three tiers",
+      "A client cannot tell whether it is talking to the origin server or a proxy",
+      "Every request passes through every layer",
+      "Layers must be physically separate machines"
+    ],
+    "a": "A client cannot tell whether it is talking to the origin server or a proxy"
+  }
+]

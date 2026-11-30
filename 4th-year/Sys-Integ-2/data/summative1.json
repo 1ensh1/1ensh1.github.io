@@ -1,0 +1,745 @@
+[
+  {
+    "q": "Which is claimed to matter more than individual expertise in integration teams?",
+    "type": "mc",
+    "opts": [
+      "Years of experience",
+      "Shared understanding across the participants",
+      "Certification held",
+      "Preferred development environment"
+    ],
+    "a": "Shared understanding across the participants"
+  },
+  {
+    "q": "McCall's quality model groups factors under which three perspectives?",
+    "type": "mc",
+    "opts": [
+      "Design, build, deploy",
+      "Product operation, product revision, product transition",
+      "Cost, schedule, scope",
+      "Functional, non-functional, domain"
+    ],
+    "a": "Product operation, product revision, product transition"
+  },
+  {
+    "q": "Which factors belong to McCall's product revision group?",
+    "type": "mc",
+    "opts": [
+      "Correctness, reliability, efficiency",
+      "Maintainability, flexibility, testability",
+      "Portability, reusability, interoperability",
+      "Usability and integrity"
+    ],
+    "a": "Maintainability, flexibility, testability"
+  },
+  {
+    "q": "Eight services are chained at 99% each. End-to-end availability is approximately:",
+    "type": "mc",
+    "opts": [
+      "99%",
+      "96%",
+      "92%",
+      "88%"
+    ],
+    "a": "92%"
+  },
+  {
+    "q": "Nobody documented what happens when a partner call times out. This is:",
+    "type": "mc",
+    "opts": [
+      "Semantic drift",
+      "Unspecified failure behaviour",
+      "Availability mismatch",
+      "Organisational distance"
+    ],
+    "a": "Unspecified failure behaviour"
+  },
+  {
+    "q": "In a standalone system you choose the data model. In an integrated system you:",
+    "type": "mc",
+    "opts": [
+      "Have no data model",
+      "Must map to and from models designed by others",
+      "Always adopt the partner's model wholesale",
+      "Store data only in memory"
+    ],
+    "a": "Must map to and from models designed by others"
+  },
+  {
+    "q": "Deployment in an integrated environment must be sequenced so that:",
+    "type": "mc",
+    "opts": [
+      "Deployments occur only at night",
+      "No consumer is left calling an interface that no longer exists",
+      "The partner deploys first in every case",
+      "All partners upgrade simultaneously"
+    ],
+    "a": "No consumer is left calling an interface that no longer exists"
+  },
+  {
+    "q": "Which is NOT one of the seven elements of a complete integration point specification?",
+    "type": "mc",
+    "opts": [
+      "Data format and field semantics",
+      "Retry policy",
+      "The vendor's commercial pricing model",
+      "Versioning strategy"
+    ],
+    "a": "The vendor's commercial pricing model"
+  },
+  {
+    "q": "\"The system sends customer data to the partner\" is inadequate as a specification because it omits:",
+    "type": "mc",
+    "opts": [
+      "The name of the partner",
+      "Format, semantics, synchronicity, error handling, retry, and versioning",
+      "The responsible developer",
+      "The deployment date"
+    ],
+    "a": "Format, semantics, synchronicity, error handling, retry, and versioning"
+  },
+  {
+    "q": "Why must data semantics be specified, not just data types?",
+    "type": "mc",
+    "opts": [
+      "Types are unreliable across languages",
+      "Two systems can agree a field is a string and still disagree on what it means",
+      "Semantics determine the encryption algorithm",
+      "Types are optional in JSON"
+    ],
+    "a": "Two systems can agree a field is a string and still disagree on what it means"
+  },
+  {
+    "q": "Modelling a system as a human actor is problematic because it hides:",
+    "type": "mc",
+    "opts": [
+      "The diagram's layout",
+      "That a machine is calling, with machine retry and volume behaviour",
+      "The class attributes",
+      "The deployment topology"
+    ],
+    "a": "That a machine is calling, with machine retry and volume behaviour"
+  },
+  {
+    "q": "Which diagram most directly exposes timeout, retry, and idempotency requirements?",
+    "type": "mc",
+    "opts": [
+      "Class diagram",
+      "Sequence diagram",
+      "Context diagram",
+      "Deployment diagram"
+    ],
+    "a": "Sequence diagram"
+  },
+  {
+    "q": "A synchronous call is appropriate when:",
+    "type": "mc",
+    "opts": [
+      "The answer is required immediately and the operation is fast",
+      "The operation takes several minutes",
+      "The partner is frequently unavailable",
+      "The volume is high and bursty"
+    ],
+    "a": "The answer is required immediately and the operation is fast"
+  },
+  {
+    "q": "Asynchronous design requires which capabilities that synchronous design does not?",
+    "type": "mc",
+    "opts": [
+      "A faster network",
+      "Correlation of replies, ordering, and duplicate handling",
+      "A larger database",
+      "Fewer integration tests"
+    ],
+    "a": "Correlation of replies, ordering, and duplicate handling"
+  },
+  {
+    "q": "A compensating action is required because:",
+    "type": "mc",
+    "opts": [
+      "Networks are slow",
+      "A distributed process that fails partway cannot be rolled back atomically",
+      "Partners charge per transaction",
+      "Audit logs must be written"
+    ],
+    "a": "A distributed process that fails partway cannot be rolled back atomically"
+  },
+  {
+    "q": "Which best describes the relationship between IT0023 principles and IT0129?",
+    "type": "mc",
+    "opts": [
+      "They are replaced by integration-specific principles",
+      "They still hold; what changes is that you no longer own both sides of every interface",
+      "They apply only to the standalone parts of a system",
+      "They are relevant only in the foundation review modules"
+    ],
+    "a": "They still hold; what changes is that you no longer own both sides of every interface"
+  },
+  {
+    "q": "In an integrated system, each integration point is a separate trust boundary.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "The methods layer under integration expands to include:",
+    "type": "mc",
+    "opts": [
+      "Variable naming conventions only",
+      "Contract design and interface versioning",
+      "Sorting algorithms",
+      "Compiler optimisation settings"
+    ],
+    "a": "Contract design and interface versioning"
+  },
+  {
+    "q": "A distributed process that fails halfway can be rolled back atomically like a database transaction.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "An availability figure written in your own design document constitutes an agreement with the partner.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Waterfall can still work in an integration setting when:",
+    "type": "mc",
+    "opts": [
+      "Interfaces are fixed by contract before work begins",
+      "The partner changes their API frequently",
+      "No specification exists",
+      "The team is co-located"
+    ],
+    "a": "Interfaces are fixed by contract before work begins"
+  },
+  {
+    "q": "Incremental development breaks down in an integration setting when:",
+    "type": "mc",
+    "opts": [
+      "Increments are small",
+      "The partner system is only available at the very end",
+      "Each increment can be tested end to end",
+      "The customer is available weekly"
+    ],
+    "a": "The partner system is only available at the very end"
+  },
+  {
+    "q": "Which McCall perspective contains interoperability?",
+    "type": "mc",
+    "opts": [
+      "Product operation",
+      "Product revision",
+      "Product transition",
+      "Interoperability is not a McCall factor"
+    ],
+    "a": "Product transition"
+  },
+  {
+    "q": "Which factors belong to McCall's product transition group?",
+    "type": "mc",
+    "opts": [
+      "Correctness, reliability, efficiency",
+      "Maintainability, flexibility, testability",
+      "Portability, reusability, interoperability",
+      "Integrity, usability, correctness"
+    ],
+    "a": "Portability, reusability, interoperability"
+  },
+  {
+    "q": "In an integrated system, your effective quality attributes are:",
+    "type": "mc",
+    "opts": [
+      "The average of your components",
+      "Bounded by the weakest of your dependencies",
+      "The best of your components",
+      "Independent of your dependencies"
+    ],
+    "a": "Bounded by the weakest of your dependencies"
+  },
+  {
+    "q": "Two systems use a field named \"status\" with different meanings. This is:",
+    "type": "mc",
+    "opts": [
+      "A performance defect",
+      "Assumed data semantics",
+      "A licensing problem",
+      "A merge conflict"
+    ],
+    "a": "Assumed data semantics"
+  },
+  {
+    "q": "A standalone architecture asks what structure is best. An integrated architecture asks:",
+    "type": "mc",
+    "opts": [
+      "Which language the team prefers",
+      "What structure is best given what the system must talk to",
+      "How many developers are available",
+      "Which vendor is cheapest"
+    ],
+    "a": "What structure is best given what the system must talk to"
+  },
+  {
+    "q": "Which constraint on an integrated architecture is typically NOT negotiable?",
+    "type": "mc",
+    "opts": [
+      "Your own module decomposition",
+      "The partner's authentication scheme and availability window",
+      "Your test framework",
+      "Your naming conventions"
+    ],
+    "a": "The partner's authentication scheme and availability window"
+  },
+  {
+    "q": "An external system appearing in a use case diagram should be modelled as:",
+    "type": "mc",
+    "opts": [
+      "A subsystem inside the boundary",
+      "An actor outside the boundary",
+      "A data store",
+      "A use case"
+    ],
+    "a": "An actor outside the boundary"
+  },
+  {
+    "q": "An asynchronous boundary is appropriate when:",
+    "type": "mc",
+    "opts": [
+      "The caller needs an immediate answer",
+      "The work is slow or bulk, or the partner is unreliable",
+      "The two systems share a database",
+      "Debugging simplicity is the priority"
+    ],
+    "a": "The work is slow or bulk, or the partner is unreliable"
+  },
+  {
+    "q": "An integration point register records interface, format, synchronicity, error handling, and:",
+    "type": "mc",
+    "opts": [
+      "The developer's contact details",
+      "The availability expectation placed on the external system",
+      "The estimated lines of code",
+      "The test coverage percentage"
+    ],
+    "a": "The availability expectation placed on the external system"
+  },
+  {
+    "q": "Which error do AI-generated integration models make most reliably?",
+    "type": "mc",
+    "opts": [
+      "Incorrect diagram file formats",
+      "Omitting failure paths and modelling systems as human actors",
+      "Misspelling class names",
+      "Using the wrong UML version"
+    ],
+    "a": "Omitting failure paths and modelling systems as human actors"
+  },
+  {
+    "q": "Which architecture decision differs most between standalone and integrated versions of a system?",
+    "type": "mc",
+    "opts": [
+      "The unit test framework",
+      "The transaction boundary and its failure semantics",
+      "The indentation style",
+      "The branching model"
+    ],
+    "a": "The transaction boundary and its failure semantics"
+  },
+  {
+    "q": "Most integration failures are caused by compiler and language defects.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Integration projects most often fail on:",
+    "type": "mc",
+    "opts": [
+      "Coding velocity",
+      "Dependency on things the team does not control",
+      "Choice of programming language",
+      "Number of developers assigned"
+    ],
+    "a": "Dependency on things the team does not control"
+  },
+  {
+    "q": "Why does psychological safety matter particularly in integration work?",
+    "type": "mc",
+    "opts": [
+      "It removes the need for testing",
+      "It determines whether problems surface before an interface is published and consumed",
+      "It replaces contractual agreements",
+      "It shortens the critical path"
+    ],
+    "a": "It determines whether problems surface before an interface is published and consumed"
+  },
+  {
+    "q": "Which factors belong to McCall's product operation group?",
+    "type": "mc",
+    "opts": [
+      "Maintainability, flexibility, testability",
+      "Correctness, reliability, efficiency, integrity, usability",
+      "Portability, reusability, interoperability",
+      "Cost, schedule, risk"
+    ],
+    "a": "Correctness, reliability, efficiency, integrity, usability"
+  },
+  {
+    "q": "Under integration, the tools layer typically expands to include:",
+    "type": "mc",
+    "opts": [
+      "Text editors and debuggers only",
+      "Middleware, message brokers, API gateways, and CI/CD pipelines",
+      "Requirements templates",
+      "Project accounting systems"
+    ],
+    "a": "Middleware, message brokers, API gateways, and CI/CD pipelines"
+  },
+  {
+    "q": "An [AI-INTEGRATED] submission must include:",
+    "type": "mc",
+    "opts": [
+      "Only the corrected diagrams",
+      "The original AI artifact, a marked error list, the corrected version, and a written defence",
+      "A statement that AI was not used",
+      "A screenshot of the prompt"
+    ],
+    "a": "The original AI artifact, a marked error list, the corrected version, and a written defence"
+  },
+  {
+    "q": "Every principle from IT0023 continues to apply in an integration context.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Interoperability belongs to McCall's product transition group.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Specifying a field's data type is sufficient; its semantics can be inferred.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Sequence diagrams help expose retry and idempotency requirements.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Which process model risk is highest when a sprint depends on a partner release?",
+    "type": "mc",
+    "opts": [
+      "Waterfall, because it produces documentation",
+      "Agile, because you cannot schedule work you do not control",
+      "Reuse-oriented, because components already exist",
+      "Incremental, because increments are small"
+    ],
+    "a": "Agile, because you cannot schedule work you do not control"
+  },
+  {
+    "q": "Which statements about teamwork in integration projects are supported?",
+    "type": "multi",
+    "opts": [
+      "Shared understanding matters more than individual expertise",
+      "Coordination cost rises sharply with the number of parties",
+      "Problems raised late are far more expensive than problems raised early",
+      "Larger teams reduce integration risk proportionally"
+    ],
+    "a": [
+      "Shared understanding matters more than individual expertise",
+      "Coordination cost rises sharply with the number of parties",
+      "Problems raised late are far more expensive than problems raised early"
+    ]
+  },
+  {
+    "q": "In a standalone system there is one trust boundary. In an integrated system there is:",
+    "type": "mc",
+    "opts": [
+      "None, since partners are trusted by contract",
+      "One per integration point, each authenticated separately",
+      "Exactly two",
+      "One shared boundary managed centrally"
+    ],
+    "a": "One per integration point, each authenticated separately"
+  },
+  {
+    "q": "An availability expectation on an external system is meaningful only if:",
+    "type": "mc",
+    "opts": [
+      "It is recorded in your own documentation",
+      "It has been agreed with the party that owns that system",
+      "It exceeds your own target",
+      "It is expressed as a percentage"
+    ],
+    "a": "It has been agreed with the party that owns that system"
+  },
+  {
+    "q": "Which are true of the process view versus the logical view when diagnosing an integration problem?",
+    "type": "multi",
+    "opts": [
+      "The process view shows what runs concurrently",
+      "The logical view shows the key abstractions",
+      "The logical view is the right place to diagnose a timeout cascade",
+      "Neither alone is sufficient to describe the architecture"
+    ],
+    "a": [
+      "The process view shows what runs concurrently",
+      "The logical view shows the key abstractions",
+      "Neither alone is sufficient to describe the architecture"
+    ]
+  },
+  {
+    "q": "Four services are chained, each at 99% availability. End-to-end availability is approximately:",
+    "type": "mc",
+    "opts": [
+      "99%",
+      "99.9%",
+      "96%",
+      "99.99%"
+    ],
+    "a": "96%"
+  },
+  {
+    "q": "Coordination cost rises faster than the number of participating organisations.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Which are integration-era challenges rather than general software problems?",
+    "type": "multi",
+    "opts": [
+      "Assumed data semantics between two systems",
+      "Availability mismatch with a partner",
+      "Organisational distance delaying a fix",
+      "Poor variable naming within a module"
+    ],
+    "a": [
+      "Assumed data semantics between two systems",
+      "Availability mismatch with a partner",
+      "Organisational distance delaying a fix"
+    ]
+  },
+  {
+    "q": "Two systems are each internally correct yet together produce a wrong result. The most likely cause is:",
+    "type": "mc",
+    "opts": [
+      "A defect in one system's code",
+      "An incompletely specified contract between them",
+      "A hardware fault",
+      "An operating system incompatibility"
+    ],
+    "a": "An incompletely specified contract between them"
+  },
+  {
+    "q": "What does the availability chaining calculation demonstrate?",
+    "type": "mc",
+    "opts": [
+      "That redundancy is unnecessary",
+      "That availability is unrelated to the number of dependencies",
+      "That availability improves with more services",
+      "That end-to-end availability is the product of dependencies, so it falls as the chain lengthens"
+    ],
+    "a": "That end-to-end availability is the product of dependencies, so it falls as the chain lengthens"
+  },
+  {
+    "q": "A partner's maintenance window falls during your peak hour. This is:",
+    "type": "mc",
+    "opts": [
+      "A defect in their software",
+      "A scalability failure",
+      "An availability mismatch, an integration constraint rather than a coding problem",
+      "A security incident"
+    ],
+    "a": "An availability mismatch, an integration constraint rather than a coding problem"
+  },
+  {
+    "q": "Which observation best characterises the common integration challenges?",
+    "type": "mc",
+    "opts": [
+      "Most are caused by insufficient hardware",
+      "Most are semantic and organizational rather than technical",
+      "Most are resolved by adding developers",
+      "Most are defects in compiler output"
+    ],
+    "a": "Most are semantic and organizational rather than technical"
+  },
+  {
+    "q": "Which statement is true of an integrated system but not a standalone one?",
+    "type": "mc",
+    "opts": [
+      "Its availability window is constrained by parties outside your control",
+      "It benefits from a documented process",
+      "It requires a quality focus",
+      "It needs testing before release"
+    ],
+    "a": "Its availability window is constrained by parties outside your control"
+  },
+  {
+    "q": "In a standalone system, interoperability is optional. In an integrated system it is:",
+    "type": "mc",
+    "opts": [
+      "Still optional",
+      "The point of the exercise",
+      "Handled entirely by the network layer",
+      "A concern only for embedded systems"
+    ],
+    "a": "The point of the exercise"
+  },
+  {
+    "q": "Which of the following change when a system must integrate rather than stand alone?",
+    "type": "multi",
+    "opts": [
+      "You must handle the partner's error behaviour",
+      "You inherit a data model you did not design",
+      "A published interface becomes a commitment",
+      "Their availability window constrains yours",
+      "The need for a quality focus disappears"
+    ],
+    "a": [
+      "You must handle the partner's error behaviour",
+      "You inherit a data model you did not design",
+      "A published interface becomes a commitment",
+      "Their availability window constrains yours"
+    ]
+  },
+  {
+    "q": "IT0129 differs from IT0023 principally because you must now engineer a system that:",
+    "type": "mc",
+    "opts": [
+      "Has no requirements specification",
+      "Uses a different programming paradigm",
+      "Runs only on cloud infrastructure",
+      "Must work correctly together with systems you did not build and cannot change"
+    ],
+    "a": "Must work correctly together with systems you did not build and cannot change"
+  },
+  {
+    "q": "Current research on agile team dynamics suggests that coordination cost:",
+    "type": "mc",
+    "opts": [
+      "Is unaffected by team size",
+      "Depends only on tooling",
+      "Rises sharply with the number of parties involved",
+      "Falls as more parties are added"
+    ],
+    "a": "Rises sharply with the number of parties involved"
+  },
+  {
+    "q": "Chaining more dependencies at fixed availability improves end-to-end availability.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Your system reads directly from a partner's database rather than through their published API. This is:",
+    "type": "mc",
+    "opts": [
+      "Good practice, as it reduces latency",
+      "Required by service-oriented architecture",
+      "Tight coupling to an internal model, which will break when they change their schema",
+      "An example of loose coupling"
+    ],
+    "a": "Tight coupling to an internal model, which will break when they change their schema"
+  },
+  {
+    "q": "Which is the most consequential defect to leave in an integration model?",
+    "type": "mc",
+    "opts": [
+      "A misaligned actor symbol",
+      "An inconsistent font in the diagram",
+      "A missing failure path on a revenue-carrying exchange",
+      "An unnumbered use case"
+    ],
+    "a": "A missing failure path on a revenue-carrying exchange"
+  },
+  {
+    "q": "A generated diagram is best regarded as:",
+    "type": "mc",
+    "opts": [
+      "A substitute for the integration point register",
+      "A hypothesis to be tested against the requirements",
+      "A finished deliverable",
+      "Evidence of design competence"
+    ],
+    "a": "A hypothesis to be tested against the requirements"
+  },
+  {
+    "q": "Which of the following belong in a complete integration point specification?",
+    "type": "multi",
+    "opts": [
+      "Authentication and authorization",
+      "Interface operations, inputs, and outputs",
+      "The partner's internal class hierarchy",
+      "Data format and the semantics of each field",
+      "Versioning strategy",
+      "Synchronicity, error handling, and retry policy"
+    ],
+    "a": [
+      "Authentication and authorization",
+      "Interface operations, inputs, and outputs",
+      "Data format and the semantics of each field",
+      "Versioning strategy",
+      "Synchronicity, error handling, and retry policy"
+    ]
+  },
+  {
+    "q": "Which diagram best shows compensating actions when one participant fails mid-process?",
+    "type": "mc",
+    "opts": [
+      "Use case diagram",
+      "Class diagram",
+      "Activity diagram",
+      "State machine for a single object"
+    ],
+    "a": "Activity diagram"
+  },
+  {
+    "q": "Under the course AI-use matrix, for the Technical 1 ideation exercise the AI may:",
+    "type": "mc",
+    "opts": [
+      "Produce the submitted diagram without review",
+      "Write the final defence of each correction",
+      "Generate the first draft, which you must then critique and correct",
+      "Assign the likelihood of each integration risk"
+    ],
+    "a": "Generate the first draft, which you must then critique and correct"
+  }
+]

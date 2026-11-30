@@ -1,0 +1,952 @@
+[
+  {
+    "q": "A setting rather than a defect exposes data across a boundary. This is:",
+    "type": "mc",
+    "opts": [
+      "A coding defect",
+      "Cloud misconfiguration",
+      "A versioning failure",
+      "A capacity problem"
+    ],
+    "a": "Cloud misconfiguration"
+  },
+  {
+    "q": "A risk breakdown structure is valuable because it:",
+    "type": "mc",
+    "opts": [
+      "Reduces the number of risks",
+      "Makes identification systematic rather than dependent on recall",
+      "Removes the need for scoring",
+      "Assigns owners automatically"
+    ],
+    "a": "Makes identification systematic rather than dependent on recall"
+  },
+  {
+    "q": "Which is a category in a risk breakdown structure for an integration project?",
+    "type": "mc",
+    "opts": [
+      "Indentation style",
+      "External dependency",
+      "Compiler version",
+      "Meeting cadence"
+    ],
+    "a": "External dependency"
+  },
+  {
+    "q": "Moving the consequence to another party by contract or insurance is:",
+    "type": "mc",
+    "opts": [
+      "Avoid",
+      "Transfer",
+      "Mitigate",
+      "Accept"
+    ],
+    "a": "Transfer"
+  },
+  {
+    "q": "Reducing the likelihood or impact without removing the risk is:",
+    "type": "mc",
+    "opts": [
+      "Avoid",
+      "Transfer",
+      "Mitigate",
+      "Accept"
+    ],
+    "a": "Mitigate"
+  },
+  {
+    "q": "Acceptance is legitimate when it is:",
+    "type": "mc",
+    "opts": [
+      "Chosen because nobody had time to plan",
+      "Documented, with a contingency prepared",
+      "Applied to all high-priority risks",
+      "Recorded verbally"
+    ],
+    "a": "Documented, with a contingency prepared"
+  },
+  {
+    "q": "In an RMMM plan, each mitigation action must carry:",
+    "type": "mc",
+    "opts": [
+      "A cost estimate only",
+      "An owner and a date",
+      "A reference to a standard",
+      "A sponsor's signature"
+    ],
+    "a": "An owner and a date"
+  },
+  {
+    "q": "Rollback is harder in an integrated environment because:",
+    "type": "mc",
+    "opts": [
+      "Networks are slower during rollback",
+      "Data written under the new version may not be readable by the old one",
+      "Partners must approve every rollback",
+      "Rollback cannot be automated"
+    ],
+    "a": "Data written under the new version may not be readable by the old one"
+  },
+  {
+    "q": "Which is NOT part of a complete release package?",
+    "type": "mc",
+    "opts": [
+      "Configuration for each target environment",
+      "Database migration scripts and their reverse",
+      "The team's retrospective notes",
+      "A dependency manifest"
+    ],
+    "a": "The team's retrospective notes"
+  },
+  {
+    "q": "Release notes for an integrated system must state:",
+    "type": "mc",
+    "opts": [
+      "The number of commits",
+      "Every contract change and its impact on consumers",
+      "The reviewers' names",
+      "Test execution time"
+    ],
+    "a": "Every contract change and its impact on consumers"
+  },
+  {
+    "q": "When CONTRACTING an interface, the correct deployment order is:",
+    "type": "mc",
+    "opts": [
+      "Provider first, then consumer",
+      "Consumer first, then provider",
+      "Both simultaneously",
+      "Provider only"
+    ],
+    "a": "Consumer first, then provider"
+  },
+  {
+    "q": "Getting the deployment order wrong results in:",
+    "type": "mc",
+    "opts": [
+      "A slower deployment",
+      "Callers stranded on an interface that no longer exists",
+      "A failed build",
+      "A licensing violation"
+    ],
+    "a": "Callers stranded on an interface that no longer exists"
+  },
+  {
+    "q": "Rolling deployment is characterised by:",
+    "type": "mc",
+    "opts": [
+      "Instant rollback by switching traffic",
+      "Replacing instances gradually, with two versions live at once",
+      "Replacing everything simultaneously",
+      "Deploying only to internal users"
+    ],
+    "a": "Replacing instances gradually, with two versions live at once"
+  },
+  {
+    "q": "A risk affecting schedule and resources is classified as:",
+    "type": "mc",
+    "opts": [
+      "Project risk",
+      "Product risk",
+      "Business risk",
+      "Technical debt"
+    ],
+    "a": "Project risk"
+  },
+  {
+    "q": "Blue-green deployment principally trades:",
+    "type": "mc",
+    "opts": [
+      "Blast radius for detection speed",
+      "Doubled infrastructure cost for instant rollback",
+      "Deployment speed for test coverage",
+      "Availability for consistency"
+    ],
+    "a": "Doubled infrastructure cost for instant rollback"
+  },
+  {
+    "q": "DevOps and continuous delivery reduce change failure rate because:",
+    "type": "mc",
+    "opts": [
+      "Teams work longer hours",
+      "Releases become smaller, so each is cheaper to reverse and less likely to fail",
+      "Testing is replaced by monitoring",
+      "Frequency is itself the cause"
+    ],
+    "a": "Releases become smaller, so each is cheaper to reverse and less likely to fail"
+  },
+  {
+    "q": "The prerequisite for safe continuous delivery is:",
+    "type": "mc",
+    "opts": [
+      "A large operations team",
+      "An automated test suite the team actually trusts",
+      "A monthly release cadence",
+      "Manual approval at each stage"
+    ],
+    "a": "An automated test suite the team actually trusts"
+  },
+  {
+    "q": "Without a trusted test suite, faster delivery produces:",
+    "type": "mc",
+    "opts": [
+      "Higher quality automatically",
+      "Faster defects",
+      "No measurable change",
+      "Longer lead times"
+    ],
+    "a": "Faster defects"
+  },
+  {
+    "q": "Which is a PRODUCT quality metric?",
+    "type": "mc",
+    "opts": [
+      "Deployment frequency",
+      "Lead time",
+      "Defect density",
+      "Mean time to recovery of the pipeline"
+    ],
+    "a": "Defect density"
+  },
+  {
+    "q": "A rollback procedure written but never rehearsed is:",
+    "type": "mc",
+    "opts": [
+      "Adequate if detailed",
+      "Untrustworthy, since its first execution will be during an incident",
+      "A standards violation",
+      "Equivalent to a rehearsed one"
+    ],
+    "a": "Untrustworthy, since its first execution will be during an incident"
+  },
+  {
+    "q": "Reporting a metric honestly requires its value, its target, and:",
+    "type": "mc",
+    "opts": [
+      "Who measured it",
+      "How it was measured",
+      "The industry benchmark",
+      "The next measurement date"
+    ],
+    "a": "How it was measured"
+  },
+  {
+    "q": "Which metric is easiest to game and therefore weakest as evidence?",
+    "type": "mc",
+    "opts": [
+      "Mean time to recovery",
+      "Change failure rate",
+      "Test coverage without assertion quality",
+      "Defect escape rate"
+    ],
+    "a": "Test coverage without assertion quality"
+  },
+  {
+    "q": "Acceptance is never a legitimate risk response.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Deployment order across an integration is irrelevant if both sides are individually tested.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Monitoring and alerting should be in place before traffic reaches a new release.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Process quality and product quality are measured by different metrics.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "A rollback plan is sufficient once it has been written down.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Which are stages of the risk management process?",
+    "type": "multi",
+    "opts": [
+      "Identification",
+      "Assessment",
+      "Prioritization",
+      "Response planning",
+      "Monitoring",
+      "Procurement"
+    ],
+    "a": [
+      "Identification",
+      "Assessment",
+      "Prioritization",
+      "Response planning",
+      "Monitoring"
+    ]
+  },
+  {
+    "q": "Which risks are distinctive to integration projects?",
+    "type": "multi",
+    "opts": [
+      "External system availability outside your control",
+      "Interface contracts changing without notice",
+      "Data semantics differing from the documentation",
+      "Third-party SLAs not matching your own commitments",
+      "A developer preferring a different IDE"
+    ],
+    "a": [
+      "External system availability outside your control",
+      "Interface contracts changing without notice",
+      "Data semantics differing from the documentation",
+      "Third-party SLAs not matching your own commitments"
+    ]
+  },
+  {
+    "q": "Which are categories in a risk breakdown structure?",
+    "type": "multi",
+    "opts": [
+      "Technical",
+      "Integration",
+      "External dependency",
+      "Security",
+      "Alphabetical"
+    ],
+    "a": [
+      "Technical",
+      "Integration",
+      "External dependency",
+      "Security"
+    ]
+  },
+  {
+    "q": "The only engineer who understands a legacy interface resigns. This event is:",
+    "type": "mc",
+    "opts": [
+      "Project risk only",
+      "Project, product, and potentially business risk simultaneously",
+      "Product risk only",
+      "An incident rather than a risk"
+    ],
+    "a": "Project, product, and potentially business risk simultaneously"
+  },
+  {
+    "q": "Which are the four risk response strategies?",
+    "type": "multi",
+    "opts": [
+      "Avoid",
+      "Transfer",
+      "Mitigate",
+      "Accept",
+      "Escalate"
+    ],
+    "a": [
+      "Avoid",
+      "Transfer",
+      "Mitigate",
+      "Accept"
+    ]
+  },
+  {
+    "q": "Which belong in an RMMM entry for a high-priority risk?",
+    "type": "multi",
+    "opts": [
+      "The response strategy chosen",
+      "Mitigation actions with owner and date",
+      "The monitoring indicator and its trigger threshold",
+      "The contingency plan if the risk materialises",
+      "The vendor's marketing literature"
+    ],
+    "a": [
+      "The response strategy chosen",
+      "Mitigation actions with owner and date",
+      "The monitoring indicator and its trigger threshold",
+      "The contingency plan if the risk materialises"
+    ]
+  },
+  {
+    "q": "What must a release package contain?",
+    "type": "multi",
+    "opts": [
+      "Built artifacts, versioned",
+      "Configuration for each target environment",
+      "Database migration scripts and their reverse",
+      "A dependency manifest",
+      "Deployment and rollback instructions",
+      "The team's timesheets"
+    ],
+    "a": [
+      "Built artifacts, versioned",
+      "Configuration for each target environment",
+      "Database migration scripts and their reverse",
+      "A dependency manifest",
+      "Deployment and rollback instructions"
+    ]
+  },
+  {
+    "q": "Which are recognised deployment strategies?",
+    "type": "multi",
+    "opts": [
+      "Big bang",
+      "Rolling",
+      "Blue-green",
+      "Canary",
+      "Waterfall"
+    ],
+    "a": [
+      "Big bang",
+      "Rolling",
+      "Blue-green",
+      "Canary"
+    ]
+  },
+  {
+    "q": "Which are true of blue-green deployment?",
+    "type": "multi",
+    "opts": [
+      "It maintains two full environments",
+      "Rollback is effectively instant",
+      "Infrastructure cost is roughly doubled",
+      "It exposes only a small share of traffic to the new version"
+    ],
+    "a": [
+      "It maintains two full environments",
+      "Rollback is effectively instant",
+      "Infrastructure cost is roughly doubled"
+    ]
+  },
+  {
+    "q": "Which are product quality metrics?",
+    "type": "multi",
+    "opts": [
+      "Defect density",
+      "Cyclomatic complexity",
+      "Coupling",
+      "Test coverage",
+      "Deployment frequency"
+    ],
+    "a": [
+      "Defect density",
+      "Cyclomatic complexity",
+      "Coupling",
+      "Test coverage"
+    ]
+  },
+  {
+    "q": "Which are process quality metrics?",
+    "type": "multi",
+    "opts": [
+      "Lead time",
+      "Deployment frequency",
+      "Change failure rate",
+      "Cyclomatic complexity"
+    ],
+    "a": [
+      "Lead time",
+      "Deployment frequency",
+      "Change failure rate"
+    ]
+  },
+  {
+    "q": "Which are true about using metrics honestly?",
+    "type": "multi",
+    "opts": [
+      "Report the value, the target, and the measurement method",
+      "Prefer metrics tied to a user-visible outcome",
+      "Beware metrics that are easy to game",
+      "A metric is worth collecting simply because it can be automated"
+    ],
+    "a": [
+      "Report the value, the target, and the measurement method",
+      "Prefer metrics tied to a user-visible outcome",
+      "Beware metrics that are easy to game"
+    ]
+  },
+  {
+    "q": "\"The data means something different from what the documentation says\" is which integration risk?",
+    "type": "mc",
+    "opts": [
+      "Contract change",
+      "Semantic drift",
+      "SLA mismatch",
+      "Cloud misconfiguration"
+    ],
+    "a": "Semantic drift"
+  },
+  {
+    "q": "The five stages of the risk management process are identification, assessment, prioritization, response, and:",
+    "type": "mc",
+    "opts": [
+      "Escalation",
+      "Monitoring",
+      "Documentation",
+      "Closure by the sponsor"
+    ],
+    "a": "Monitoring"
+  },
+  {
+    "q": "A fix requiring a decision from a team with different priorities is:",
+    "type": "mc",
+    "opts": [
+      "A technical risk",
+      "An organisational dependency risk",
+      "A schedule estimate risk",
+      "A product risk only"
+    ],
+    "a": "An organisational dependency risk"
+  },
+  {
+    "q": "Likelihood and impact should be assigned on:",
+    "type": "mc",
+    "opts": [
+      "An informal sense of concern",
+      "A defined scale, justified by project-specific evidence",
+      "The industry category average",
+      "The sponsor's preference"
+    ],
+    "a": "A defined scale, justified by project-specific evidence"
+  },
+  {
+    "q": "Priority in a risk register is typically computed as:",
+    "type": "mc",
+    "opts": [
+      "Impact minus likelihood",
+      "Likelihood multiplied by impact",
+      "The number of affected components",
+      "The cost of mitigation"
+    ],
+    "a": "Likelihood multiplied by impact"
+  },
+  {
+    "q": "A trigger threshold must be:",
+    "type": "mc",
+    "opts": [
+      "Reviewed only after the risk materialises",
+      "Observable and measurable before the event",
+      "Set by the customer",
+      "Expressed as a currency amount"
+    ],
+    "a": "Observable and measurable before the event"
+  },
+  {
+    "q": "Removing the risk source entirely is which strategy?",
+    "type": "mc",
+    "opts": [
+      "Avoid",
+      "Transfer",
+      "Mitigate",
+      "Accept"
+    ],
+    "a": "Avoid"
+  },
+  {
+    "q": "Acceptance becomes a failure when it:",
+    "type": "mc",
+    "opts": [
+      "Applies to a low-impact risk",
+      "Happens by default rather than by decision",
+      "Is documented in the register",
+      "Includes a contingency plan"
+    ],
+    "a": "Happens by default rather than by decision"
+  },
+  {
+    "q": "\"We will monitor this closely\" fails as an indicator because it is:",
+    "type": "mc",
+    "opts": [
+      "Too pessimistic",
+      "Not observable or measurable",
+      "Not categorised",
+      "Not approved"
+    ],
+    "a": "Not observable or measurable"
+  },
+  {
+    "q": "Under the AI-use matrix, an AI tool may suggest risk categories but may not:",
+    "type": "mc",
+    "opts": [
+      "Be used at any stage",
+      "Assign the likelihood, impact, or priority for your actual project",
+      "Be disclosed in the submission",
+      "Produce generic mitigation strategies"
+    ],
+    "a": "Assign the likelihood, impact, or priority for your actual project"
+  },
+  {
+    "q": "Release and deployment management covers everything between:",
+    "type": "mc",
+    "opts": [
+      "Requirements and design",
+      "\"The code is written\" and \"the users are served\"",
+      "Contract signature and kickoff",
+      "Testing and retirement"
+    ],
+    "a": "\"The code is written\" and \"the users are served\""
+  },
+  {
+    "q": "Which risk is distinctive to deploying in an integrated environment?",
+    "type": "mc",
+    "opts": [
+      "The build may fail",
+      "Deploying one side of an integration can break the other",
+      "The test suite may be slow",
+      "Documentation may be incomplete"
+    ],
+    "a": "Deploying one side of an integration can break the other"
+  },
+  {
+    "q": "A risk register written once and never revisited is:",
+    "type": "mc",
+    "opts": [
+      "A completed control",
+      "A document rather than a process",
+      "An acceptable minimum standard",
+      "Evidence of low project risk"
+    ],
+    "a": "A document rather than a process"
+  },
+  {
+    "q": "Deployment instructions must be included so that:",
+    "type": "mc",
+    "opts": [
+      "Auditors are satisfied",
+      "The deployment is reproducible without tribal knowledge",
+      "Working hours are documented",
+      "The schedule is justified"
+    ],
+    "a": "The deployment is reproducible without tribal knowledge"
+  },
+  {
+    "q": "When EXPANDING an interface, the correct deployment order is:",
+    "type": "mc",
+    "opts": [
+      "Provider first, then consumer",
+      "Consumer first, then provider",
+      "Both simultaneously",
+      "Order is irrelevant"
+    ],
+    "a": "Provider first, then consumer"
+  },
+  {
+    "q": "Big bang deployment is characterised by:",
+    "type": "mc",
+    "opts": [
+      "Replacing everything at once, affecting every user if the release is bad",
+      "Routing a small share of traffic to the new version",
+      "Maintaining two full environments",
+      "Replacing instances gradually"
+    ],
+    "a": "Replacing everything at once, affecting every user if the release is bad"
+  },
+  {
+    "q": "Canary deployment principally offers:",
+    "type": "mc",
+    "opts": [
+      "The smallest blast radius, given metrics good enough to judge",
+      "The lowest infrastructure cost",
+      "Instant rollback with no extra capacity",
+      "Elimination of verification"
+    ],
+    "a": "The smallest blast radius, given metrics good enough to judge"
+  },
+  {
+    "q": "Which strategy requires two versions to be compatible simultaneously?",
+    "type": "mc",
+    "opts": [
+      "Big bang",
+      "Rolling",
+      "Blue-green with instant switch",
+      "None of them"
+    ],
+    "a": "Rolling"
+  },
+  {
+    "q": "A pre-release quality checklist converts metrics from:",
+    "type": "mc",
+    "opts": [
+      "Qualitative judgements into numbers",
+      "Things measured afterwards into gates passed beforehand",
+      "Product measures into process measures",
+      "Team concerns into customer concerns"
+    ],
+    "a": "Things measured afterwards into gates passed beforehand"
+  },
+  {
+    "q": "A risk affecting the quality or performance of the software is:",
+    "type": "mc",
+    "opts": [
+      "Project risk",
+      "Product risk",
+      "Business risk",
+      "Schedule risk"
+    ],
+    "a": "Product risk"
+  },
+  {
+    "q": "Which item belongs on a pre-release checklist for an integrated system?",
+    "type": "mc",
+    "opts": [
+      "Story points completed",
+      "Contract tests passing on both sides of every integration point",
+      "Sprint velocity",
+      "Number of code reviews"
+    ],
+    "a": "Contract tests passing on both sides of every integration point"
+  },
+  {
+    "q": "An AI tool may assign likelihood and impact values for your project under the course AI-use matrix.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Deployment frequency itself causes lower change failure rates.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Which are stages of the release and deployment life cycle?",
+    "type": "multi",
+    "opts": [
+      "Plan the release scope and window",
+      "Build and package a versioned release unit",
+      "Deploy in a sequence that protects consumers",
+      "Verify with real health checks",
+      "Close the release or roll it back cleanly",
+      "Archive the requirements specification"
+    ],
+    "a": [
+      "Plan the release scope and window",
+      "Build and package a versioned release unit",
+      "Deploy in a sequence that protects consumers",
+      "Verify with real health checks",
+      "Close the release or roll it back cleanly"
+    ]
+  },
+  {
+    "q": "Which items belong on a pre-release quality checklist for an integrated system?",
+    "type": "multi",
+    "opts": [
+      "Contract tests passing on both sides of every integration point",
+      "Failure paths tested: timeout, error, malformed, duplicate",
+      "Performance verified at expected load with the degradation point known",
+      "Rollback procedure rehearsed, not merely written",
+      "Monitoring and alerting in place before traffic arrives",
+      "All story points closed for the sprint"
+    ],
+    "a": [
+      "Contract tests passing on both sides of every integration point",
+      "Failure paths tested: timeout, error, malformed, duplicate",
+      "Performance verified at expected load with the degradation point known",
+      "Rollback procedure rehearsed, not merely written",
+      "Monitoring and alerting in place before traffic arrives"
+    ]
+  },
+  {
+    "q": "Which scoring justification is credible?",
+    "type": "mc",
+    "opts": [
+      "\"Integration risks are usually medium\"",
+      "\"This partner missed two of the last three release dates\"",
+      "\"The team feels uneasy about it\"",
+      "\"Similar projects often have this problem\""
+    ],
+    "a": "\"This partner missed two of the last three release dates\""
+  },
+  {
+    "q": "Which stage is most often omitted in practice?",
+    "type": "mc",
+    "opts": [
+      "Identification",
+      "Assessment",
+      "Response",
+      "Monitoring"
+    ],
+    "a": "Monitoring"
+  },
+  {
+    "q": "A monitoring indicator must be something that:",
+    "type": "mc",
+    "opts": [
+      "Confirms the risk occurred",
+      "Signals the risk is materialising, before it does",
+      "Measures mitigation cost",
+      "Records who identified the risk"
+    ],
+    "a": "Signals the risk is materialising, before it does"
+  },
+  {
+    "q": "Which metric is preferable because it ties to a user-visible outcome?",
+    "type": "mc",
+    "opts": [
+      "Lines of code written",
+      "Number of test cases",
+      "Change failure rate",
+      "Number of commits"
+    ],
+    "a": "Change failure rate"
+  },
+  {
+    "q": "A metric that changes no decision is best described as:",
+    "type": "mc",
+    "opts": [
+      "A leading indicator",
+      "Overhead",
+      "A lagging indicator",
+      "A quality gate"
+    ],
+    "a": "Overhead"
+  },
+  {
+    "q": "A single event can belong to more than one risk category.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Which risk is distinctive to integration rather than software projects generally?",
+    "type": "mc",
+    "opts": [
+      "An estimate proves optimistic",
+      "A dependency's uptime is outside your control",
+      "A developer leaves the team",
+      "The budget is reduced"
+    ],
+    "a": "A dependency's uptime is outside your control"
+  },
+  {
+    "q": "Which is a PROCESS quality metric?",
+    "type": "mc",
+    "opts": [
+      "Defect density",
+      "Cyclomatic complexity",
+      "Change failure rate",
+      "Coupling between modules"
+    ],
+    "a": "Change failure rate"
+  },
+  {
+    "q": "Testing a database migration \"forward and backward\" means verifying:",
+    "type": "mc",
+    "opts": [
+      "That it runs on two database engines",
+      "That it can be applied and also reversed",
+      "That it is idempotent",
+      "That it completes within a time limit"
+    ],
+    "a": "That it can be applied and also reversed"
+  },
+  {
+    "q": "Which are categories of risk?",
+    "type": "multi",
+    "opts": [
+      "Project risk",
+      "Product risk",
+      "Business risk",
+      "Compiler risk"
+    ],
+    "a": [
+      "Project risk",
+      "Product risk",
+      "Business risk"
+    ]
+  },
+  {
+    "q": "Which are true of continuous delivery's effect on quality?",
+    "type": "multi",
+    "opts": [
+      "Smaller releases fail less often and are cheaper to reverse",
+      "The benefit comes from the automation required, not the cadence itself",
+      "An untrusted test suite makes faster delivery deliver defects faster",
+      "Frequency alone guarantees a lower change failure rate"
+    ],
+    "a": [
+      "Smaller releases fail less often and are cheaper to reverse",
+      "The benefit comes from the automation required, not the cadence itself",
+      "An untrusted test suite makes faster delivery deliver defects faster"
+    ]
+  },
+  {
+    "q": "Your partner commits to 99% availability but you promised users 99.9%. This is:",
+    "type": "mc",
+    "opts": [
+      "Semantic drift",
+      "Contract change",
+      "SLA mismatch",
+      "Organisational dependency"
+    ],
+    "a": "SLA mismatch"
+  },
+  {
+    "q": "A deployment plan with no rollback path is:",
+    "type": "mc",
+    "opts": [
+      "Acceptable for small releases",
+      "A one-way door the team has chosen not to notice",
+      "Standard under continuous delivery",
+      "A requirement of blue-green deployment"
+    ],
+    "a": "A one-way door the team has chosen not to notice"
+  },
+  {
+    "q": "A provider is acquired and deprecates the service you depend on. This is principally:",
+    "type": "mc",
+    "opts": [
+      "Project risk only",
+      "Product risk only",
+      "Business risk, though it carries project and product consequences",
+      "Not a risk, being outside your control"
+    ],
+    "a": "Business risk, though it carries project and product consequences"
+  },
+  {
+    "q": "A team with excellent process metrics but frequent user-reported defects shows that:",
+    "type": "mc",
+    "opts": [
+      "The process metrics must be wrong",
+      "Good process quality does not guarantee good product quality",
+      "Product metrics are unnecessary",
+      "The users are mistaken"
+    ],
+    "a": "Good process quality does not guarantee good product quality"
+  },
+  {
+    "q": "Monitoring is the stage of risk management most often omitted.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  }
+]

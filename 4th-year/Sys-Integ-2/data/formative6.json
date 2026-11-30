@@ -1,0 +1,411 @@
+[
+  {
+    "q": "Incorporating an entire application system and configuring it is reuse at which level?",
+    "type": "mc",
+    "opts": [
+      "System reuse",
+      "Application reuse",
+      "Component reuse",
+      "Object reuse"
+    ],
+    "a": "System reuse"
+  },
+  {
+    "q": "Below the payback threshold, generalisation is best described as:",
+    "type": "mc",
+    "opts": [
+      "Sound preventive design",
+      "A cost with no return",
+      "A requirement of component-based development",
+      "A form of refactoring"
+    ],
+    "a": "A cost with no return"
+  },
+  {
+    "q": "The engineering question about reuse is never \"can this be reused\" but:",
+    "type": "mc",
+    "opts": [
+      "\"Who will own it?\"",
+      "\"Does the expected reuse justify the generalisation cost and the coupling it creates?\"",
+      "\"Which language should it use?\"",
+      "\"How many lines will it save?\""
+    ],
+    "a": "\"Does the expected reuse justify the generalisation cost and the coupling it creates?\""
+  },
+  {
+    "q": "A component's PROVIDES interface defines:",
+    "type": "mc",
+    "opts": [
+      "The services it offers to others",
+      "What it needs from its environment",
+      "Its internal data structures",
+      "Its deployment target"
+    ],
+    "a": "The services it offers to others"
+  },
+  {
+    "q": "\"Documentation sufficient for a second team to consume it without reading the source\" means the documentation must cover:",
+    "type": "mc",
+    "opts": [
+      "The internal algorithms",
+      "The interface, its semantics, error behaviour, and how to configure it",
+      "The commit history",
+      "The build server configuration"
+    ],
+    "a": "The interface, its semantics, error behaviour, and how to configure it"
+  },
+  {
+    "q": "Software product line engineering systematises reuse across:",
+    "type": "mc",
+    "opts": [
+      "Unrelated systems in different domains",
+      "A family of related products sharing a common core",
+      "A single system over time",
+      "Multiple organizations"
+    ],
+    "a": "A family of related products sharing a common core"
+  },
+  {
+    "q": "In product line engineering, variation points are:",
+    "type": "mc",
+    "opts": [
+      "Defects that vary between releases",
+      "Explicit places where products in the family differ",
+      "Points at which the process changes",
+      "Boundaries between teams"
+    ],
+    "a": "Explicit places where products in the family differ"
+  },
+  {
+    "q": "Domain engineering and application engineering differ in that domain engineering:",
+    "type": "mc",
+    "opts": [
+      "Builds the reusable core, while application engineering builds a product from it",
+      "Builds a single product, while application engineering builds the core",
+      "Applies only to embedded systems",
+      "Is performed by the customer"
+    ],
+    "a": "Builds the reusable core, while application engineering builds a product from it"
+  },
+  {
+    "q": "Product line engineering is justified only where:",
+    "type": "mc",
+    "opts": [
+      "The team is large enough",
+      "A genuine product family exists to amortise the up-front investment",
+      "The organization uses agile methods",
+      "The products share a programming language"
+    ],
+    "a": "A genuine product family exists to amortise the up-front investment"
+  },
+  {
+    "q": "Services make reuse a concern at:",
+    "type": "mc",
+    "opts": [
+      "Compile time",
+      "Build time",
+      "Run time, since consumers bind to a running service",
+      "Design time only"
+    ],
+    "a": "Run time, since consumers bind to a running service"
+  },
+  {
+    "q": "With service-based reuse, a defect fix reaches:",
+    "type": "mc",
+    "opts": [
+      "Only consumers who rebuild",
+      "Every consumer at once — and so does a newly introduced defect",
+      "No consumers until they upgrade",
+      "Only the provider's own systems"
+    ],
+    "a": "Every consumer at once — and so does a newly introduced defect"
+  },
+  {
+    "q": "Which pattern makes a fixed process with variable steps reusable?",
+    "type": "mc",
+    "opts": [
+      "Adapter",
+      "Facade",
+      "Template Method",
+      "Observer"
+    ],
+    "a": "Template Method"
+  },
+  {
+    "q": "Which pattern wraps an existing component that has the wrong interface?",
+    "type": "mc",
+    "opts": [
+      "Adapter",
+      "Strategy",
+      "Template Method",
+      "Composite"
+    ],
+    "a": "Adapter"
+  },
+  {
+    "q": "Which pattern provides a simplified entry point over several legacy calls?",
+    "type": "mc",
+    "opts": [
+      "Adapter",
+      "Strategy",
+      "Facade",
+      "Observer"
+    ],
+    "a": "Facade"
+  },
+  {
+    "q": "Which micro-refactoring most directly improves reusability?",
+    "type": "mc",
+    "opts": [
+      "Increasing method length to reduce call overhead",
+      "Removing hidden dependencies on globals and the original call site",
+      "Adding more configuration options",
+      "Combining unrelated responsibilities into one class"
+    ],
+    "a": "Removing hidden dependencies on globals and the original call site"
+  },
+  {
+    "q": "Incorporating an independently deployable unit with a published interface is:",
+    "type": "mc",
+    "opts": [
+      "System reuse",
+      "Application reuse",
+      "Component reuse",
+      "Abstraction-level reuse"
+    ],
+    "a": "Component reuse"
+  },
+  {
+    "q": "Which of the following should a reuse trade-off record contain?",
+    "type": "multi",
+    "opts": [
+      "What was generalised and what was deliberately left specific",
+      "The coupling created between consumers",
+      "The effort the generalisation cost",
+      "The future change that would force an interface break",
+      "The salary of the developer who built it"
+    ],
+    "a": [
+      "What was generalised and what was deliberately left specific",
+      "The coupling created between consumers",
+      "The effort the generalisation cost",
+      "The future change that would force an interface break"
+    ]
+  },
+  {
+    "q": "Which is a genuine benefit of software reuse?",
+    "type": "mc",
+    "opts": [
+      "It removes the need for testing",
+      "Increased dependability, since the code has been exercised in production",
+      "It eliminates all maintenance cost",
+      "It guarantees better performance"
+    ],
+    "a": "Increased dependability, since the code has been exercised in production"
+  },
+  {
+    "q": "Which is a genuine problem of software reuse?",
+    "type": "mc",
+    "opts": [
+      "Reduced development time",
+      "Increased maintenance cost when the component cannot be changed",
+      "Standards compliance built in",
+      "Reduced process risk"
+    ],
+    "a": "Increased maintenance cost when the component cannot be changed"
+  },
+  {
+    "q": "Roughly when does building for reuse begin to pay back?",
+    "type": "mc",
+    "opts": [
+      "Immediately, on first use",
+      "From about the second or third consumer",
+      "Only after ten consumers",
+      "Never; reuse is always a net cost"
+    ],
+    "a": "From about the second or third consumer"
+  },
+  {
+    "q": "A reusable component needs more than working code. Which is required?",
+    "type": "mc",
+    "opts": [
+      "A copy of the original developer's notes",
+      "A published interface separated from implementation, a versioning stance, and consumer-ready documentation",
+      "Access to the source for every consumer",
+      "A dedicated server"
+    ],
+    "a": "A published interface separated from implementation, a versioning stance, and consumer-ready documentation"
+  },
+  {
+    "q": "Adapting a generic commercial product to a specific organizational context is:",
+    "type": "mc",
+    "opts": [
+      "System reuse",
+      "Application reuse",
+      "Component reuse",
+      "Function reuse"
+    ],
+    "a": "Application reuse"
+  },
+  {
+    "q": "Which is the trade-off between library reuse and service reuse?",
+    "type": "mc",
+    "opts": [
+      "Library reuse is always cheaper",
+      "Library reuse gives consumers control of version; service reuse gives the provider control",
+      "Service reuse removes all coupling",
+      "Library reuse eliminates version drift"
+    ],
+    "a": "Library reuse gives consumers control of version; service reuse gives the provider control"
+  },
+  {
+    "q": "In the component-based process model, which step distinguishes it from conventional development?",
+    "type": "mc",
+    "opts": [
+      "Outline requirements",
+      "Refining requirements against what components are actually available",
+      "Validation",
+      "Design"
+    ],
+    "a": "Refining requirements against what components are actually available"
+  },
+  {
+    "q": "Service-based reuse allows each consumer to pin an older version indefinitely.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Reusing an architectural style as knowledge rather than as code is reuse at which level?",
+    "type": "mc",
+    "opts": [
+      "Abstraction level",
+      "Object level",
+      "Component level",
+      "System level"
+    ],
+    "a": "Abstraction level"
+  },
+  {
+    "q": "Building a reusable component rather than a single-use one typically costs:",
+    "type": "mc",
+    "opts": [
+      "The same",
+      "Substantially more, because of generalisation, documentation, and versioning",
+      "Less, because the design is simpler",
+      "Nothing extra if the language supports interfaces"
+    ],
+    "a": "Substantially more, because of generalisation, documentation, and versioning"
+  },
+  {
+    "q": "AI-generated code is a poor finished reusable component principally because it is:",
+    "type": "mc",
+    "opts": [
+      "Written in the wrong language",
+      "Written for the immediate call site, with implicit coupling and no versioning stance",
+      "Always syntactically invalid",
+      "Impossible to test"
+    ],
+    "a": "Written for the immediate call site, with implicit coupling and no versioning stance"
+  },
+  {
+    "q": "Reuse creates coupling: every consumer becomes exposed to your release schedule and defects.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "The \"not-invented-here\" syndrome refers to:",
+    "type": "mc",
+    "opts": [
+      "A defect in externally sourced components",
+      "Organizational resistance to using software the team did not write",
+      "A licensing restriction",
+      "A form of technical debt"
+    ],
+    "a": "Organizational resistance to using software the team did not write"
+  },
+  {
+    "q": "Do you expect building something reusable costs the same as building it for one use?",
+    "type": "mc",
+    "opts": [
+      "Yes, if designed well from the start",
+      "No, it costs noticeably more to generalise, document, version, and support",
+      "No, it costs less, since the design is simpler",
+      "It depends only on the language"
+    ],
+    "a": "No, it costs noticeably more to generalise, document, version, and support"
+  },
+  {
+    "q": "If instead it is a running service every team calls, what do you expect?",
+    "type": "mc",
+    "opts": [
+      "Only consumers who upgrade are affected",
+      "Every consumer is affected at once",
+      "No consumer is affected",
+      "Consumers can choose an older version"
+    ],
+    "a": "Every consumer is affected at once"
+  },
+  {
+    "q": "Before we study it, what do you expect a \"software product line\" means?",
+    "type": "mc",
+    "opts": [
+      "A company's full catalogue of unrelated products",
+      "A family of related products built from a shared core with planned points of variation",
+      "A sequence of releases of one product",
+      "A production process for physical goods"
+    ],
+    "a": "A family of related products built from a shared core with planned points of variation"
+  },
+  {
+    "q": "Roughly when do you expect that extra cost starts to pay back?",
+    "type": "mc",
+    "opts": [
+      "Immediately, on first use",
+      "From around the second or third consumer",
+      "Only after ten or more consumers",
+      "Never; reuse is always a net cost"
+    ],
+    "a": "From around the second or third consumer"
+  },
+  {
+    "q": "\"Documentation good enough for another team to use it without reading the source\" means covering what?",
+    "type": "mc",
+    "opts": [
+      "The internal algorithms",
+      "How to call it, what the values mean, what errors it returns, and how to configure it",
+      "The commit history",
+      "The build server settings"
+    ],
+    "a": "How to call it, what the values mean, what errors it returns, and how to configure it"
+  },
+  {
+    "q": "What do you expect makes that approach worth its up-front investment?",
+    "type": "mc",
+    "opts": [
+      "Any organisation with more than one product",
+      "A genuine family of similar products to spread the cost across",
+      "A large development team",
+      "Use of agile methods"
+    ],
+    "a": "A genuine family of similar products to spread the cost across"
+  },
+  {
+    "q": "You publish a reusable component and later need to change its interface. What do you expect you need?",
+    "type": "mc",
+    "opts": [
+      "Nothing; consumers will adapt",
+      "A record of who depends on it and a way for them to migrate",
+      "A faster release process",
+      "Permission from your manager"
+    ],
+    "a": "A record of who depends on it and a way for them to migrate"
+  }
+]

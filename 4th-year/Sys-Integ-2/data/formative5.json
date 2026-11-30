@@ -1,0 +1,464 @@
+[
+  {
+    "q": "In the generic maintenance process, what immediately follows the change request?",
+    "type": "mc",
+    "opts": [
+      "Impact analysis",
+      "Regression testing",
+      "Implementation",
+      "Release"
+    ],
+    "a": "Impact analysis"
+  },
+  {
+    "q": "In an integrated system, impact analysis must extend to:",
+    "type": "mc",
+    "opts": [
+      "Only your own modules",
+      "Systems you do not own that consume your published contract",
+      "The original requirements author",
+      "The hardware vendor"
+    ],
+    "a": "Systems you do not own that consume your published contract"
+  },
+  {
+    "q": "Integrated change control means that no change reaches production without:",
+    "type": "mc",
+    "opts": [
+      "A full system rewrite",
+      "A twelve-month notice period",
+      "Approval from the customer's finance team",
+      "Passing every gate: request, impact analysis, approval, implementation, release"
+    ],
+    "a": "Passing every gate: request, impact analysis, approval, implementation, release"
+  },
+  {
+    "q": "Without traceability, the question you cannot answer during an incident is:",
+    "type": "mc",
+    "opts": [
+      "Which vendor supplies the hardware",
+      "How many users are affected",
+      "What changed",
+      "Who is on call"
+    ],
+    "a": "What changed"
+  },
+  {
+    "q": "Refactoring is defined as improving internal structure while:",
+    "type": "mc",
+    "opts": [
+      "Reducing test coverage",
+      "Adding new features",
+      "Preserving external behaviour",
+      "Changing the published interface"
+    ],
+    "a": "Preserving external behaviour"
+  },
+  {
+    "q": "Reverse engineering is used to:",
+    "type": "mc",
+    "opts": [
+      "Recover design information from an existing implementation",
+      "Predict future requirements",
+      "Estimate project cost",
+      "Rewrite a system in a new language"
+    ],
+    "a": "Recover design information from an existing implementation"
+  },
+  {
+    "q": "For a system with a long service life, maintenance typically consumes:",
+    "type": "mc",
+    "opts": [
+      "A cost that cannot be estimated",
+      "The majority of total lifetime cost, often several times the development cost",
+      "Less than a quarter of total lifetime cost",
+      "Exactly half the total cost"
+    ],
+    "a": "The majority of total lifetime cost, often several times the development cost"
+  },
+  {
+    "q": "Re-engineering differs from refactoring in that it:",
+    "type": "mc",
+    "opts": [
+      "Restructures or rewrites more substantially while preserving function",
+      "Requires no testing",
+      "Applies only to hardware",
+      "Never changes any code"
+    ],
+    "a": "Restructures or rewrites more substantially while preserving function"
+  },
+  {
+    "q": "Which organizational factor most increases maintenance cost?",
+    "type": "mc",
+    "opts": [
+      "A funded maintenance budget",
+      "A named owner for each component",
+      "Loss of the original developers with no knowledge transfer",
+      "A regular review cadence"
+    ],
+    "a": "Loss of the original developers with no knowledge transfer"
+  },
+  {
+    "q": "Deferring preventive maintenance is cheaper in year one and thereafter:",
+    "type": "mc",
+    "opts": [
+      "Becomes progressively more expensive",
+      "Remains cheaper indefinitely",
+      "Reduces adaptive maintenance",
+      "Has no measurable effect"
+    ],
+    "a": "Becomes progressively more expensive"
+  },
+  {
+    "q": "Under cloud deployment, infrastructure patching shifts to the provider but which responsibility remains yours?",
+    "type": "mc",
+    "opts": [
+      "Configuration of the services you consume",
+      "Data centre power management",
+      "Physical server replacement",
+      "Hypervisor upgrades"
+    ],
+    "a": "Configuration of the services you consume"
+  },
+  {
+    "q": "What is the risk of folding maintenance into the ordinary agile backlog?",
+    "type": "mc",
+    "opts": [
+      "Impact analysis becomes impossible",
+      "Preventive work competes with features and loses",
+      "Technical debt becomes invisible",
+      "Corrective work is released too quickly"
+    ],
+    "a": "Preventive work competes with features and loses"
+  },
+  {
+    "q": "Corrective maintenance is the largest of the four maintenance categories.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "A defect corrupts timestamps arriving from a partner feed and is fixed. This is:",
+    "type": "mc",
+    "opts": [
+      "Perfective maintenance",
+      "Preventive maintenance",
+      "Adaptive maintenance",
+      "Corrective maintenance"
+    ],
+    "a": "Corrective maintenance"
+  },
+  {
+    "q": "Which of the following are stages of the generic maintenance process?",
+    "type": "multi",
+    "opts": [
+      "The change request is raised and recorded",
+      "Impact analysis establishes what must change and what it risks",
+      "A change control board accepts, defers, or rejects",
+      "The change is implemented, tested, and documented",
+      "The original requirements are discarded"
+    ],
+    "a": [
+      "The change request is raised and recorded",
+      "Impact analysis establishes what must change and what it risks",
+      "A change control board accepts, defers, or rejects",
+      "The change is implemented, tested, and documented"
+    ]
+  },
+  {
+    "q": "A partner deprecates TLS 1.2 and you must move to 1.3. This is:",
+    "type": "mc",
+    "opts": [
+      "Perfective maintenance",
+      "Adaptive maintenance",
+      "Preventive maintenance",
+      "Corrective maintenance"
+    ],
+    "a": "Adaptive maintenance"
+  },
+  {
+    "q": "Users request a bulk export feature on an existing integration. This is:",
+    "type": "mc",
+    "opts": [
+      "Preventive maintenance",
+      "Perfective maintenance",
+      "Adaptive maintenance",
+      "Corrective maintenance"
+    ],
+    "a": "Perfective maintenance"
+  },
+  {
+    "q": "A tangled adapter is refactored before a fifth partner is added. This is:",
+    "type": "mc",
+    "opts": [
+      "Corrective maintenance",
+      "Perfective maintenance",
+      "Adaptive maintenance",
+      "Preventive maintenance"
+    ],
+    "a": "Preventive maintenance"
+  },
+  {
+    "q": "Which maintenance type is most commonly underfunded?",
+    "type": "mc",
+    "opts": [
+      "Adaptive",
+      "Preventive",
+      "Corrective",
+      "Perfective"
+    ],
+    "a": "Preventive"
+  },
+  {
+    "q": "Preventive maintenance is distinctive because it is the only category that:",
+    "type": "mc",
+    "opts": [
+      "Reduces the future cost of the other three",
+      "Requires no testing",
+      "Is performed by the original developers",
+      "Can be deferred indefinitely without consequence"
+    ],
+    "a": "Reduces the future cost of the other three"
+  },
+  {
+    "q": "Software maintenance is the modification of a product after delivery to:",
+    "type": "mc",
+    "opts": [
+      "Correct faults, improve performance, or adapt it to a changed environment",
+      "Add new developers to the team",
+      "Increase the licence fee",
+      "Recover the original development cost"
+    ],
+    "a": "Correct faults, improve performance, or adapt it to a changed environment"
+  },
+  {
+    "q": "A change to a published contract is effectively a change to:",
+    "type": "mc",
+    "opts": [
+      "Every consumer of that contract",
+      "The deployment scripts only",
+      "Your internal documentation only",
+      "Nothing, provided the version number is unchanged"
+    ],
+    "a": "Every consumer of that contract"
+  },
+  {
+    "q": "Regression testing exists to confirm that:",
+    "type": "mc",
+    "opts": [
+      "Performance targets are met",
+      "The documentation is current",
+      "Fixing one thing did not break another",
+      "The new feature works as specified"
+    ],
+    "a": "Fixing one thing did not break another"
+  },
+  {
+    "q": "Which is typically the LARGEST single cost in maintenance work?",
+    "type": "mc",
+    "opts": [
+      "Deploying the change",
+      "Running the test suite",
+      "Program comprehension — understanding the existing system",
+      "Writing the new code"
+    ],
+    "a": "Program comprehension — understanding the existing system"
+  },
+  {
+    "q": "Using inheritance and interfaces in test code helps because:",
+    "type": "mc",
+    "opts": [
+      "It improves runtime performance",
+      "It removes the need for assertions",
+      "It lets test suites survive refactoring of the code under test",
+      "It increases the number of tests"
+    ],
+    "a": "It lets test suites survive refactoring of the code under test"
+  },
+  {
+    "q": "Which technical factor most increases maintenance cost?",
+    "type": "mc",
+    "opts": [
+      "Clear naming conventions",
+      "Extensive automated test coverage",
+      "High coupling, so one change ripples widely",
+      "Documented interfaces"
+    ],
+    "a": "High coupling, so one change ripples widely"
+  },
+  {
+    "q": "Why does cloud deployment make adaptive maintenance continuous?",
+    "type": "mc",
+    "opts": [
+      "Provider services deprecate on the provider's schedule, not yours",
+      "Cloud systems have no dependencies",
+      "Providers never change their services",
+      "Adaptive maintenance is automated by the provider"
+    ],
+    "a": "Provider services deprecate on the provider's schedule, not yours"
+  },
+  {
+    "q": "Refactoring changes external behaviour in order to improve internal structure.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Which maintenance type typically consumes the LARGEST share of effort?",
+    "type": "mc",
+    "opts": [
+      "Adaptive",
+      "Perfective",
+      "Corrective",
+      "Preventive"
+    ],
+    "a": "Perfective"
+  },
+  {
+    "q": "Impact analysis asks:",
+    "type": "mc",
+    "opts": [
+      "How many developers are available",
+      "What the change will cost the customer",
+      "What else depends on the thing about to change",
+      "Which language the change should use"
+    ],
+    "a": "What else depends on the thing about to change"
+  },
+  {
+    "q": "What technical property do you expect makes a system most expensive to maintain?",
+    "type": "mc",
+    "opts": [
+      "A large number of files",
+      "High coupling, so one change ripples into many places",
+      "Use of an older programming language",
+      "A large number of tests"
+    ],
+    "a": "High coupling, so one change ripples into many places"
+  },
+  {
+    "q": "If maintenance work is put into the same backlog as new features, what do you expect happens?",
+    "type": "mc",
+    "opts": [
+      "It gets balanced fairly against features",
+      "Preventive work loses to visible new features",
+      "Maintenance is completed first",
+      "Nothing changes"
+    ],
+    "a": "Preventive work loses to visible new features"
+  },
+  {
+    "q": "For a system running for ten years, what share of the total cost do you expect maintenance takes?",
+    "type": "mc",
+    "opts": [
+      "A small fraction, once the build is complete",
+      "The majority, often several times the original build cost",
+      "Exactly half",
+      "It cannot be estimated"
+    ],
+    "a": "The majority, often several times the original build cost"
+  },
+  {
+    "q": "Which of these do you expect consumes the LARGEST share of maintenance effort?",
+    "type": "mc",
+    "opts": [
+      "Fixing defects",
+      "Adapting to changed environments",
+      "Adding and improving capability",
+      "Restructuring to prevent future problems"
+    ],
+    "a": "Adding and improving capability"
+  },
+  {
+    "q": "You expect that restructuring code without adding features is wasted project time.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Which do you expect is most often skipped when a schedule tightens?",
+    "type": "mc",
+    "opts": [
+      "Fixing defects",
+      "Adapting to environment changes",
+      "Adding requested capability",
+      "Restructuring to prevent future problems"
+    ],
+    "a": "Restructuring to prevent future problems"
+  },
+  {
+    "q": "A partner deprecates an encryption protocol and you must move to a newer one. What kind of work do you expect this is?",
+    "type": "mc",
+    "opts": [
+      "Fixing a defect in your system",
+      "Adapting to a change in your environment",
+      "Adding new capability for users",
+      "Preventive restructuring"
+    ],
+    "a": "Adapting to a change in your environment"
+  },
+  {
+    "q": "In an integrated system, how far do you expect that question extends?",
+    "type": "mc",
+    "opts": [
+      "To your own modules only",
+      "To systems in other organisations that use your published interface",
+      "To the hardware vendor",
+      "To the original requirements author"
+    ],
+    "a": "To systems in other organisations that use your published interface"
+  },
+  {
+    "q": "Before we study it, what do you expect \"software maintenance\" mostly involves?",
+    "type": "mc",
+    "opts": [
+      "Fixing defects reported by users",
+      "Keeping the servers running",
+      "Fixing defects, adapting to change, adding capability, and restructuring to keep future work affordable",
+      "Replacing the system when it becomes outdated"
+    ],
+    "a": "Fixing defects, adapting to change, adding capability, and restructuring to keep future work affordable"
+  },
+  {
+    "q": "Your team changes a published interface. What do you expect this actually changes?",
+    "type": "mc",
+    "opts": [
+      "Only your own documentation",
+      "Every system that consumes it, whether or not they know yet",
+      "Only the deployment scripts",
+      "Nothing, if the version number stays the same"
+    ],
+    "a": "Every system that consumes it, whether or not they know yet"
+  },
+  {
+    "q": "During an incident, what do you expect is the single most useful question?",
+    "type": "mc",
+    "opts": [
+      "Who is on call",
+      "What changed recently",
+      "How many users are affected",
+      "Which vendor supplies the hardware"
+    ],
+    "a": "What changed recently"
+  },
+  {
+    "q": "Under cloud hosting, the provider patches the platform. What do you expect remains your responsibility?",
+    "type": "mc",
+    "opts": [
+      "Nothing technical",
+      "How you configure and use their services, and the consequences of getting it wrong",
+      "Physical hardware replacement",
+      "Data centre power"
+    ],
+    "a": "How you configure and use their services, and the consequences of getting it wrong"
+  }
+]

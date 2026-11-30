@@ -1,0 +1,407 @@
+[
+  {
+    "q": "Which is a genuine cost of a micro-service decomposition?",
+    "type": "mc",
+    "opts": [
+      "Loss of the ability to scale",
+      "Loss of independent deployability",
+      "Operational complexity, distributed data consistency, and network chattiness",
+      "Inability to use HTTP"
+    ],
+    "a": "Operational complexity, distributed data consistency, and network chattiness"
+  },
+  {
+    "q": "Which criterion most favours micro-services over an ESB?",
+    "type": "mc",
+    "opts": [
+      "A need for services to be deployed and scaled independently",
+      "Heavy reliance on legacy protocol bridging",
+      "A need for centralised policy enforcement",
+      "A small team with limited operations capability"
+    ],
+    "a": "A need for services to be deployed and scaled independently"
+  },
+  {
+    "q": "Which criterion most favours an ESB over micro-services?",
+    "type": "mc",
+    "opts": [
+      "A need for technology freedom per service",
+      "A need for independent deployment per service",
+      "A need for central governance and legacy protocol adaptation",
+      "A need to avoid any single point of failure"
+    ],
+    "a": "A need for central governance and legacy protocol adaptation"
+  },
+  {
+    "q": "Which integration approach provides the strongest formal contract by default?",
+    "type": "mc",
+    "opts": [
+      "Message queues",
+      "Shared database access",
+      "REST without schema discipline",
+      "Web services defined by WSDL"
+    ],
+    "a": "Web services defined by WSDL"
+  },
+  {
+    "q": "Which is a REST design constraint?",
+    "type": "mc",
+    "opts": [
+      "Responses must never be cached",
+      "Statelessness: every request carries what is needed to process it",
+      "Sessions must be held on the server between calls",
+      "Clients must know the server's internal structure"
+    ],
+    "a": "Statelessness: every request carries what is needed to process it"
+  },
+  {
+    "q": "The REST \"uniform interface\" constraint means that:",
+    "type": "mc",
+    "opts": [
+      "All responses must have the same schema",
+      "Resources are identified by URI and standard verbs carry standard meanings",
+      "All services must look identical to users",
+      "Only GET may be used"
+    ],
+    "a": "Resources are identified by URI and standard verbs carry standard meanings"
+  },
+  {
+    "q": "A best practice for web service composition is to design the contract:",
+    "type": "mc",
+    "opts": [
+      "At deployment time",
+      "First, then generate or implement from it",
+      "Only when a second consumer appears",
+      "After the implementation, by documenting what was built"
+    ],
+    "a": "First, then generate or implement from it"
+  },
+  {
+    "q": "A team treats integration as \"the bit after the coding\". The consequence is that:",
+    "type": "mc",
+    "opts": [
+      "They have already lost the ability to influence the decisions that constrain it",
+      "Integration becomes cheaper",
+      "Testing is simplified",
+      "Contracts become unnecessary"
+    ],
+    "a": "They have already lost the ability to influence the decisions that constrain it"
+  },
+  {
+    "q": "A legacy system offers only a nightly batch interface but the new system needs near-real-time data. This is:",
+    "type": "mc",
+    "opts": [
+      "An integration constraint that must be designed around",
+      "A licensing issue",
+      "A performance tuning problem",
+      "A defect in the legacy system"
+    ],
+    "a": "An integration constraint that must be designed around"
+  },
+  {
+    "q": "An anti-corruption layer is used to:",
+    "type": "mc",
+    "opts": [
+      "Authenticate external users",
+      "Translate between the legacy model and your own so their model does not leak into your design",
+      "Compress batch files",
+      "Encrypt data at rest"
+    ],
+    "a": "Translate between the legacy model and your own so their model does not leak into your design"
+  },
+  {
+    "q": "Which pitfall does an anti-corruption layer specifically guard against?",
+    "type": "mc",
+    "opts": [
+      "Ignoring failure paths",
+      "Coupling to another system's internal model",
+      "Neglecting versioning",
+      "Point-to-point sprawl"
+    ],
+    "a": "Coupling to another system's internal model"
+  },
+  {
+    "q": "Eight systems connected point to point require approximately how many connections?",
+    "type": "mc",
+    "opts": [
+      "64",
+      "28",
+      "16",
+      "8"
+    ],
+    "a": "28"
+  },
+  {
+    "q": "Mediating the same eight systems through a hub requires approximately:",
+    "type": "mc",
+    "opts": [
+      "8 connections",
+      "64 connections",
+      "28 connections",
+      "56 connections"
+    ],
+    "a": "8 connections"
+  },
+  {
+    "q": "Point-to-point integration grows as n(n-1)/2 while mediated integration grows linearly.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "An anti-corruption layer prevents a partner's internal model from leaking into your design.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "In the integration life cycle, decisions taken during architecture principally constrain:",
+    "type": "mc",
+    "opts": [
+      "The licensing model",
+      "The marketing schedule",
+      "What construction can then do",
+      "The recruitment plan"
+    ],
+    "a": "What construction can then do"
+  },
+  {
+    "q": "An Enterprise Service Bus centralises:",
+    "type": "mc",
+    "opts": [
+      "Application business logic",
+      "User authentication only",
+      "Routing, transformation, protocol bridging, and policy",
+      "Database storage"
+    ],
+    "a": "Routing, transformation, protocol bridging, and policy"
+  },
+  {
+    "q": "The ESB is simultaneously a governance benefit and:",
+    "type": "mc",
+    "opts": [
+      "A security guarantee",
+      "A single point of failure and an organizational bottleneck",
+      "A substitute for contracts",
+      "A performance optimisation"
+    ],
+    "a": "A single point of failure and an organizational bottleneck"
+  },
+  {
+    "q": "In classic web service architecture, WSDL provides:",
+    "type": "mc",
+    "opts": [
+      "The service registry",
+      "A machine-readable interface definition forming a strong formal contract",
+      "The transport protocol",
+      "The encryption layer"
+    ],
+    "a": "A machine-readable interface definition forming a strong formal contract"
+  },
+  {
+    "q": "Why is UDDI less prominent in current practice?",
+    "type": "mc",
+    "opts": [
+      "It was withdrawn from the standard",
+      "It requires proprietary licensing",
+      "Central public discovery proved less useful than expected; internal catalogues largely replaced it",
+      "It is incompatible with HTTP"
+    ],
+    "a": "Central public discovery proved less useful than expected; internal catalogues largely replaced it"
+  },
+  {
+    "q": "Systems integration management frames integration as:",
+    "type": "mc",
+    "opts": [
+      "A concern that runs through the entire life cycle",
+      "A procurement activity",
+      "A responsibility of the operations team alone",
+      "A phase performed after coding is complete"
+    ],
+    "a": "A concern that runs through the entire life cycle"
+  },
+  {
+    "q": "Micro-service architecture is characterised by:",
+    "type": "mc",
+    "opts": [
+      "Services sharing one central database",
+      "Synchronous communication only",
+      "A single deployable artifact",
+      "Small, independently deployable services, each owning its own data"
+    ],
+    "a": "Small, independently deployable services, each owning its own data"
+  },
+  {
+    "q": "REST offers weaker formal contracts than WSDL unless you:",
+    "type": "mc",
+    "opts": [
+      "Impose schema discipline deliberately, for example with OpenAPI or JSON Schema",
+      "Add more HTTP verbs",
+      "Increase the timeout values",
+      "Use XML instead of JSON"
+    ],
+    "a": "Impose schema discipline deliberately, for example with OpenAPI or JSON Schema"
+  },
+  {
+    "q": "Which of the following are common integration pitfalls?",
+    "type": "multi",
+    "opts": [
+      "Publishing an interface definition before implementation",
+      "Assuming two systems share the same data semantics",
+      "Coupling to another system's internal model",
+      "Designing and testing only the happy path",
+      "Neglecting versioning until a breaking release"
+    ],
+    "a": [
+      "Assuming two systems share the same data semantics",
+      "Coupling to another system's internal model",
+      "Designing and testing only the happy path",
+      "Neglecting versioning until a breaking release"
+    ]
+  },
+  {
+    "q": "SOAP is best described as:",
+    "type": "mc",
+    "opts": [
+      "An XML-based messaging protocol, independent of transport",
+      "A service registry",
+      "A REST design constraint",
+      "An interface definition language"
+    ],
+    "a": "An XML-based messaging protocol, independent of transport"
+  },
+  {
+    "q": "Why should versioning begin from day one?",
+    "type": "mc",
+    "opts": [
+      "It reduces payload size",
+      "It improves performance",
+      "A contract with no version is a contract you cannot change safely",
+      "It is required by HTTP"
+    ],
+    "a": "A contract with no version is a contract you cannot change safely"
+  },
+  {
+    "q": "Micro-services eliminate the need to reason about data consistency.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Service-Oriented Architecture organises capability into:",
+    "type": "mc",
+    "opts": [
+      "Client-side scripts only",
+      "Coarse-grained reusable services, often mediated by a bus",
+      "Many small independently deployable services owning their own data",
+      "A single monolithic executable"
+    ],
+    "a": "Coarse-grained reusable services, often mediated by a bus"
+  },
+  {
+    "q": "What does UDDI provide in a classic web service architecture?",
+    "type": "mc",
+    "opts": [
+      "The interface definition language",
+      "A registry where services are published and discovered",
+      "The message envelope format",
+      "The security token service"
+    ],
+    "a": "A registry where services are published and discovered"
+  },
+  {
+    "q": "Returning a stack trace across an integration boundary is poor practice because it:",
+    "type": "mc",
+    "opts": [
+      "Increases response size only",
+      "Prevents caching",
+      "Violates the REST specification",
+      "Leaks internal detail and gives the consumer nothing structured to handle"
+    ],
+    "a": "Leaks internal detail and gives the consumer nothing structured to handle"
+  },
+  {
+    "q": "Before we study it, what do you expect \"service-oriented architecture\" means?",
+    "type": "mc",
+    "opts": [
+      "Software offered as a paid subscription",
+      "Building systems from reusable capabilities called through published interfaces",
+      "A style of user interface design",
+      "Hosting software on someone else's servers"
+    ],
+    "a": "Building systems from reusable capabilities called through published interfaces"
+  },
+  {
+    "q": "A team splits one system into fifteen independently deployed services. What do you expect they gain and lose?",
+    "type": "mc",
+    "opts": [
+      "Gain simplicity everywhere; lose nothing",
+      "Gain independent deployment and scaling; lose operational simplicity and easy debugging",
+      "Gain speed; lose security",
+      "Gain nothing measurable"
+    ],
+    "a": "Gain independent deployment and scaling; lose operational simplicity and easy debugging"
+  },
+  {
+    "q": "Before we study it, what do you expect \"REST\" primarily describes?",
+    "type": "mc",
+    "opts": [
+      "A specific software product",
+      "A set of design constraints for how systems talk over the web",
+      "A programming language for services",
+      "A database access method"
+    ],
+    "a": "A set of design constraints for how systems talk over the web"
+  },
+  {
+    "q": "You cannot change a legacy system's data model, but you do not want it shaping your new design. What do you expect the approach should be?",
+    "type": "mc",
+    "opts": [
+      "Adopt their model throughout your system for consistency",
+      "Put a translating layer between them so their model stops at the boundary",
+      "Rewrite the legacy system first",
+      "Avoid integrating with it at all"
+    ],
+    "a": "Put a translating layer between them so their model stops at the boundary"
+  },
+  {
+    "q": "You expect that micro-services are simply a more modern and therefore better choice than a central bus.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Before we study it, what do you expect makes one interface definition a \"stronger contract\" than another?",
+    "type": "mc",
+    "opts": [
+      "The length of its documentation",
+      "How precisely and machine-checkably it states what may be sent and returned",
+      "Whether it uses XML rather than JSON",
+      "Whether it was written by a senior engineer"
+    ],
+    "a": "How precisely and machine-checkably it states what may be sent and returned"
+  },
+  {
+    "q": "Before we study it, what do you expect makes integrating an old, unchangeable system difficult?",
+    "type": "mc",
+    "opts": [
+      "Old code is always badly written",
+      "It may only offer batch access, undocumented behaviour, and fixed availability windows",
+      "It cannot connect to a network",
+      "It is written in a language nobody knows"
+    ],
+    "a": "It may only offer batch access, undocumented behaviour, and fixed availability windows"
+  }
+]

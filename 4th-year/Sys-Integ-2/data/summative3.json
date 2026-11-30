@@ -1,0 +1,946 @@
+[
+  {
+    "q": "In the generic maintenance process, what immediately follows the change request?",
+    "type": "mc",
+    "opts": [
+      "Implementation",
+      "Impact analysis",
+      "Release",
+      "Regression testing"
+    ],
+    "a": "Impact analysis"
+  },
+  {
+    "q": "In an integrated system, impact analysis must extend to:",
+    "type": "mc",
+    "opts": [
+      "Only your own modules",
+      "Systems you do not own that consume your published contract",
+      "The hardware vendor",
+      "The original requirements author"
+    ],
+    "a": "Systems you do not own that consume your published contract"
+  },
+  {
+    "q": "A change to a published contract is effectively a change to:",
+    "type": "mc",
+    "opts": [
+      "Your internal documentation only",
+      "Every consumer of that contract",
+      "The deployment scripts only",
+      "Nothing, if the version number is unchanged"
+    ],
+    "a": "Every consumer of that contract"
+  },
+  {
+    "q": "Regression testing confirms that:",
+    "type": "mc",
+    "opts": [
+      "The new feature works as specified",
+      "Fixing one thing did not break another",
+      "Performance targets are met",
+      "Documentation is current"
+    ],
+    "a": "Fixing one thing did not break another"
+  },
+  {
+    "q": "Refactoring improves internal structure while:",
+    "type": "mc",
+    "opts": [
+      "Adding new features",
+      "Preserving external behaviour",
+      "Reducing test coverage",
+      "Changing the published interface"
+    ],
+    "a": "Preserving external behaviour"
+  },
+  {
+    "q": "For a system with a long service life, maintenance typically consumes:",
+    "type": "mc",
+    "opts": [
+      "Less than a quarter of lifetime cost",
+      "The majority of lifetime cost, often several times the build cost",
+      "Exactly half the total",
+      "A cost that cannot be estimated"
+    ],
+    "a": "The majority of lifetime cost, often several times the build cost"
+  },
+  {
+    "q": "Re-engineering differs from refactoring in that it:",
+    "type": "mc",
+    "opts": [
+      "Never changes code",
+      "Restructures or rewrites more substantially while preserving function",
+      "Applies only to hardware",
+      "Requires no testing"
+    ],
+    "a": "Restructures or rewrites more substantially while preserving function"
+  },
+  {
+    "q": "Using inheritance and interfaces in test code helps because:",
+    "type": "mc",
+    "opts": [
+      "It increases the number of tests",
+      "Test suites survive refactoring of the code under test",
+      "It removes the need for assertions",
+      "It improves runtime performance"
+    ],
+    "a": "Test suites survive refactoring of the code under test"
+  },
+  {
+    "q": "Cloud deployment makes adaptive maintenance continuous because:",
+    "type": "mc",
+    "opts": [
+      "Providers never change their services",
+      "Provider services deprecate on the provider's schedule, not yours",
+      "Cloud systems have no dependencies",
+      "It is automated by the provider"
+    ],
+    "a": "Provider services deprecate on the provider's schedule, not yours"
+  },
+  {
+    "q": "Adapting a generic commercial product to a specific context is:",
+    "type": "mc",
+    "opts": [
+      "System reuse",
+      "Application reuse",
+      "Component reuse",
+      "Function reuse"
+    ],
+    "a": "Application reuse"
+  },
+  {
+    "q": "Incorporating an independently deployable unit with a published interface is:",
+    "type": "mc",
+    "opts": [
+      "System reuse",
+      "Application reuse",
+      "Component reuse",
+      "Abstraction-level reuse"
+    ],
+    "a": "Component reuse"
+  },
+  {
+    "q": "Reusing an architectural style as knowledge rather than code is reuse at which level?",
+    "type": "mc",
+    "opts": [
+      "Abstraction level",
+      "Object level",
+      "Component level",
+      "System level"
+    ],
+    "a": "Abstraction level"
+  },
+  {
+    "q": "Which is a genuine benefit of reuse?",
+    "type": "mc",
+    "opts": [
+      "It removes the need for testing",
+      "Increased dependability, since the code has been exercised in production",
+      "It eliminates maintenance cost",
+      "It guarantees better performance"
+    ],
+    "a": "Increased dependability, since the code has been exercised in production"
+  },
+  {
+    "q": "Which is a genuine problem of reuse?",
+    "type": "mc",
+    "opts": [
+      "Reduced development time",
+      "Increased maintenance cost when the component cannot be changed",
+      "Standards compliance built in",
+      "Reduced process risk"
+    ],
+    "a": "Increased maintenance cost when the component cannot be changed"
+  },
+  {
+    "q": "Building for reuse typically begins to pay back:",
+    "type": "mc",
+    "opts": [
+      "Immediately, on first use",
+      "From about the second or third consumer",
+      "Only after ten consumers",
+      "Never; reuse is always a net cost"
+    ],
+    "a": "From about the second or third consumer"
+  },
+  {
+    "q": "A reusable component costs more to build than a single-use one because of:",
+    "type": "mc",
+    "opts": [
+      "Longer compilation",
+      "Generalisation, documentation, versioning, and a support commitment",
+      "Mandatory certification",
+      "Additional hardware"
+    ],
+    "a": "Generalisation, documentation, versioning, and a support commitment"
+  },
+  {
+    "q": "Below the payback threshold, generalisation is best described as:",
+    "type": "mc",
+    "opts": [
+      "Sound preventive design",
+      "A cost with no return",
+      "A requirement of component-based development",
+      "A form of refactoring"
+    ],
+    "a": "A cost with no return"
+  },
+  {
+    "q": "The engineering question about reuse is never \"can this be reused\" but:",
+    "type": "mc",
+    "opts": [
+      "\"Who will own it?\"",
+      "\"Does the expected reuse justify the generalisation cost and the coupling it creates?\"",
+      "\"Which language should it use?\"",
+      "\"How many lines will it save?\""
+    ],
+    "a": "\"Does the expected reuse justify the generalisation cost and the coupling it creates?\""
+  },
+  {
+    "q": "A component's PROVIDES interface defines:",
+    "type": "mc",
+    "opts": [
+      "The services it offers to others",
+      "What it needs from its environment",
+      "Its internal data structures",
+      "Its deployment target"
+    ],
+    "a": "The services it offers to others"
+  },
+  {
+    "q": "Domain engineering differs from application engineering in that domain engineering:",
+    "type": "mc",
+    "opts": [
+      "Builds the reusable core, while application engineering builds a product from it",
+      "Builds a single product, while application engineering builds the core",
+      "Applies only to embedded systems",
+      "Is performed by the customer"
+    ],
+    "a": "Builds the reusable core, while application engineering builds a product from it"
+  },
+  {
+    "q": "Product line engineering is justified only where:",
+    "type": "mc",
+    "opts": [
+      "The team is large enough",
+      "A genuine product family exists to amortise the up-front investment",
+      "The organisation uses agile methods",
+      "The products share a language"
+    ],
+    "a": "A genuine product family exists to amortise the up-front investment"
+  },
+  {
+    "q": "Services make reuse a concern at:",
+    "type": "mc",
+    "opts": [
+      "Compile time",
+      "Build time",
+      "Run time, since consumers bind to a running service",
+      "Design time only"
+    ],
+    "a": "Run time, since consumers bind to a running service"
+  },
+  {
+    "q": "Which pattern wraps an existing component with the wrong interface?",
+    "type": "mc",
+    "opts": [
+      "Adapter",
+      "Strategy",
+      "Template Method",
+      "Composite"
+    ],
+    "a": "Adapter"
+  },
+  {
+    "q": "Which pattern supports interchangeable algorithms behind one interface?",
+    "type": "mc",
+    "opts": [
+      "Strategy",
+      "Facade",
+      "Composite",
+      "Template Method"
+    ],
+    "a": "Strategy"
+  },
+  {
+    "q": "Corrective maintenance is the largest of the four maintenance categories.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Refactoring changes external behaviour to improve internal structure.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "In an integrated system, impact analysis stops at your own system boundary.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Program comprehension is typically the largest single cost in maintenance.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "A tangled adapter is refactored before a fifth partner is added. This is:",
+    "type": "mc",
+    "opts": [
+      "Corrective maintenance",
+      "Adaptive maintenance",
+      "Perfective maintenance",
+      "Preventive maintenance"
+    ],
+    "a": "Preventive maintenance"
+  },
+  {
+    "q": "Reuse creates coupling: every consumer becomes exposed to your release schedule and defects.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "A component that works correctly is automatically reusable.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Which are the four types of software maintenance?",
+    "type": "multi",
+    "opts": [
+      "Corrective",
+      "Adaptive",
+      "Perfective",
+      "Preventive",
+      "Contractual"
+    ],
+    "a": [
+      "Corrective",
+      "Adaptive",
+      "Perfective",
+      "Preventive"
+    ]
+  },
+  {
+    "q": "Which are stages of the generic maintenance process?",
+    "type": "multi",
+    "opts": [
+      "The change request is raised and recorded",
+      "Impact analysis establishes what must change and what it risks",
+      "A change control board accepts, defers, or rejects",
+      "The change is implemented, tested, and documented",
+      "The original requirements are discarded"
+    ],
+    "a": [
+      "The change request is raised and recorded",
+      "Impact analysis establishes what must change and what it risks",
+      "A change control board accepts, defers, or rejects",
+      "The change is implemented, tested, and documented"
+    ]
+  },
+  {
+    "q": "Which maintenance type typically consumes the largest share of effort?",
+    "type": "mc",
+    "opts": [
+      "Corrective",
+      "Adaptive",
+      "Perfective",
+      "Preventive"
+    ],
+    "a": "Perfective"
+  },
+  {
+    "q": "Which organisational factors make a system expensive to maintain?",
+    "type": "multi",
+    "opts": [
+      "Original developers gone with knowledge lost",
+      "No named owner for a component",
+      "Documentation never updated after delivery",
+      "A funded maintenance budget"
+    ],
+    "a": [
+      "Original developers gone with knowledge lost",
+      "No named owner for a component",
+      "Documentation never updated after delivery"
+    ]
+  },
+  {
+    "q": "Which are problems of software reuse?",
+    "type": "multi",
+    "opts": [
+      "Increased maintenance cost when the component cannot be changed",
+      "The not-invented-here syndrome",
+      "Cost of finding, understanding, and adapting components",
+      "Dependency on someone else's roadmap and defect backlog",
+      "Loss of the ability to test the system"
+    ],
+    "a": [
+      "Increased maintenance cost when the component cannot be changed",
+      "The not-invented-here syndrome",
+      "Cost of finding, understanding, and adapting components",
+      "Dependency on someone else's roadmap and defect backlog"
+    ]
+  },
+  {
+    "q": "Which design patterns support reusability?",
+    "type": "multi",
+    "opts": [
+      "Strategy",
+      "Template Method",
+      "Adapter",
+      "Facade",
+      "Singleton"
+    ],
+    "a": [
+      "Strategy",
+      "Template Method",
+      "Adapter",
+      "Facade"
+    ]
+  },
+  {
+    "q": "Which are micro-refactorings that keep a component reusable?",
+    "type": "multi",
+    "opts": [
+      "Extract method",
+      "Remove duplication",
+      "Name for intent",
+      "Narrow the interface",
+      "Widen the interface to anticipate future needs"
+    ],
+    "a": [
+      "Extract method",
+      "Remove duplication",
+      "Name for intent",
+      "Narrow the interface"
+    ]
+  },
+  {
+    "q": "Which is most commonly underfunded?",
+    "type": "mc",
+    "opts": [
+      "Corrective",
+      "Adaptive",
+      "Perfective",
+      "Preventive"
+    ],
+    "a": "Preventive"
+  },
+  {
+    "q": "Which are true about maintenance in cloud and agile environments?",
+    "type": "multi",
+    "opts": [
+      "Infrastructure patching shifts to the provider",
+      "Adaptive maintenance becomes continuous",
+      "Technical debt can be made visible as backlog items",
+      "A separate maintenance budget is guaranteed by the approach"
+    ],
+    "a": [
+      "Infrastructure patching shifts to the provider",
+      "Adaptive maintenance becomes continuous",
+      "Technical debt can be made visible as backlog items"
+    ]
+  },
+  {
+    "q": "Software maintenance is the modification of a product after delivery to:",
+    "type": "mc",
+    "opts": [
+      "Add developers to the team",
+      "Correct faults, improve performance, or adapt it to a changed environment",
+      "Increase the licence fee",
+      "Recover development cost"
+    ],
+    "a": "Correct faults, improve performance, or adapt it to a changed environment"
+  },
+  {
+    "q": "Integrated change control means no change reaches production without:",
+    "type": "mc",
+    "opts": [
+      "Finance approval",
+      "Passing every gate: request, impact analysis, approval, implementation, release",
+      "A full system rewrite",
+      "Twelve months' notice"
+    ],
+    "a": "Passing every gate: request, impact analysis, approval, implementation, release"
+  },
+  {
+    "q": "Reverse engineering is used to:",
+    "type": "mc",
+    "opts": [
+      "Rewrite a system in a new language",
+      "Recover design information from an existing implementation",
+      "Predict future requirements",
+      "Estimate project cost"
+    ],
+    "a": "Recover design information from an existing implementation"
+  },
+  {
+    "q": "Under cloud deployment, infrastructure patching shifts to the provider but which remains yours?",
+    "type": "mc",
+    "opts": [
+      "Physical server replacement",
+      "Configuration of the services you consume",
+      "Data centre power management",
+      "Hypervisor upgrades"
+    ],
+    "a": "Configuration of the services you consume"
+  },
+  {
+    "q": "The \"not-invented-here\" syndrome refers to:",
+    "type": "mc",
+    "opts": [
+      "A defect in externally sourced components",
+      "Organisational resistance to using software the team did not write",
+      "A licensing restriction",
+      "A form of technical debt"
+    ],
+    "a": "Organisational resistance to using software the team did not write"
+  },
+  {
+    "q": "A partner deprecates TLS 1.2 and you must move to 1.3. This is:",
+    "type": "mc",
+    "opts": [
+      "Corrective maintenance",
+      "Adaptive maintenance",
+      "Perfective maintenance",
+      "Preventive maintenance"
+    ],
+    "a": "Adaptive maintenance"
+  },
+  {
+    "q": "With service-based reuse, a defect fix reaches:",
+    "type": "mc",
+    "opts": [
+      "Only consumers who rebuild",
+      "Every consumer at once, and so does a newly introduced defect",
+      "No consumers until they upgrade",
+      "Only the provider's own systems"
+    ],
+    "a": "Every consumer at once, and so does a newly introduced defect"
+  },
+  {
+    "q": "The trade-off between library reuse and service reuse is that:",
+    "type": "mc",
+    "opts": [
+      "Library reuse is always cheaper",
+      "Library reuse gives consumers control of version; service reuse gives the provider control",
+      "Service reuse removes all coupling",
+      "Library reuse eliminates version drift"
+    ],
+    "a": "Library reuse gives consumers control of version; service reuse gives the provider control"
+  },
+  {
+    "q": "Which pattern makes a fixed process with variable steps reusable?",
+    "type": "mc",
+    "opts": [
+      "Adapter",
+      "Facade",
+      "Template Method",
+      "Observer"
+    ],
+    "a": "Template Method"
+  },
+  {
+    "q": "Which pattern provides a simplified entry point over several legacy calls?",
+    "type": "mc",
+    "opts": [
+      "Adapter",
+      "Strategy",
+      "Facade",
+      "Observer"
+    ],
+    "a": "Facade"
+  },
+  {
+    "q": "Which micro-refactoring most directly improves reusability?",
+    "type": "mc",
+    "opts": [
+      "Increasing method length to reduce call overhead",
+      "Removing hidden dependencies on globals and the original call site",
+      "Adding more configuration options",
+      "Combining unrelated responsibilities"
+    ],
+    "a": "Removing hidden dependencies on globals and the original call site"
+  },
+  {
+    "q": "AI-generated code is a poor finished reusable component because it is:",
+    "type": "mc",
+    "opts": [
+      "Written in the wrong language",
+      "Written for the immediate call site, with implicit coupling and no versioning stance",
+      "Always syntactically invalid",
+      "Impossible to test"
+    ],
+    "a": "Written for the immediate call site, with implicit coupling and no versioning stance"
+  },
+  {
+    "q": "Under cloud deployment, configuration remains the customer's responsibility.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Service-based reuse allows each consumer to pin an older version indefinitely.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Product line engineering requires a genuine family of related products to be worthwhile.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Which are maintenance techniques?",
+    "type": "multi",
+    "opts": [
+      "Program comprehension",
+      "Refactoring",
+      "Reverse engineering",
+      "Impact analysis",
+      "Requirements elicitation"
+    ],
+    "a": [
+      "Program comprehension",
+      "Refactoring",
+      "Reverse engineering",
+      "Impact analysis"
+    ]
+  },
+  {
+    "q": "Which technical factors make a system expensive to maintain?",
+    "type": "multi",
+    "opts": [
+      "High coupling",
+      "Low cohesion",
+      "Weak or absent test coverage",
+      "Undocumented assumptions and magic values",
+      "Consistent naming conventions"
+    ],
+    "a": [
+      "High coupling",
+      "Low cohesion",
+      "Weak or absent test coverage",
+      "Undocumented assumptions and magic values"
+    ]
+  },
+  {
+    "q": "Which are levels at which software can be reused?",
+    "type": "multi",
+    "opts": [
+      "System reuse",
+      "Application reuse",
+      "Component reuse",
+      "Object and function reuse",
+      "Contractual reuse"
+    ],
+    "a": [
+      "System reuse",
+      "Application reuse",
+      "Component reuse",
+      "Object and function reuse"
+    ]
+  },
+  {
+    "q": "Which are benefits of software reuse?",
+    "type": "multi",
+    "opts": [
+      "Reduced development cost and time to market",
+      "Increased dependability from production-exercised code",
+      "Reduced process risk",
+      "Standards compliance built in",
+      "Elimination of all maintenance cost"
+    ],
+    "a": [
+      "Reduced development cost and time to market",
+      "Increased dependability from production-exercised code",
+      "Reduced process risk",
+      "Standards compliance built in"
+    ]
+  },
+  {
+    "q": "What must a reusable component have beyond working code?",
+    "type": "multi",
+    "opts": [
+      "A published interface separated from implementation",
+      "No implicit dependency on its original call site",
+      "A stated versioning position",
+      "Documentation usable without reading the source",
+      "A dedicated deployment environment"
+    ],
+    "a": [
+      "A published interface separated from implementation",
+      "No implicit dependency on its original call site",
+      "A stated versioning position",
+      "Documentation usable without reading the source"
+    ]
+  },
+  {
+    "q": "Impact analysis asks:",
+    "type": "mc",
+    "opts": [
+      "How many developers are available",
+      "What else depends on the thing about to change",
+      "What the change will cost the customer",
+      "Which language the change should use"
+    ],
+    "a": "What else depends on the thing about to change"
+  },
+  {
+    "q": "Which technical factor most increases maintenance cost?",
+    "type": "mc",
+    "opts": [
+      "Extensive automated test coverage",
+      "High coupling, so one change ripples widely",
+      "Clear naming conventions",
+      "Documented interfaces"
+    ],
+    "a": "High coupling, so one change ripples widely"
+  },
+  {
+    "q": "Which organisational factor most increases maintenance cost?",
+    "type": "mc",
+    "opts": [
+      "A named owner for each component",
+      "Loss of the original developers with no knowledge transfer",
+      "A regular review cadence",
+      "A funded maintenance budget"
+    ],
+    "a": "Loss of the original developers with no knowledge transfer"
+  },
+  {
+    "q": "Incorporating an entire application system and configuring it is reuse at which level?",
+    "type": "mc",
+    "opts": [
+      "System reuse",
+      "Application reuse",
+      "Component reuse",
+      "Object reuse"
+    ],
+    "a": "System reuse"
+  },
+  {
+    "q": "A defect corrupting timestamps from a partner feed is fixed. This is:",
+    "type": "mc",
+    "opts": [
+      "Corrective maintenance",
+      "Adaptive maintenance",
+      "Perfective maintenance",
+      "Preventive maintenance"
+    ],
+    "a": "Corrective maintenance"
+  },
+  {
+    "q": "Software product line engineering systematises reuse across:",
+    "type": "mc",
+    "opts": [
+      "Unrelated systems in different domains",
+      "A family of related products sharing a common core",
+      "A single system over time",
+      "Multiple organisations"
+    ],
+    "a": "A family of related products sharing a common core"
+  },
+  {
+    "q": "In the component-based process model, which step distinguishes it from conventional development?",
+    "type": "mc",
+    "opts": [
+      "Outline requirements",
+      "Refining requirements against what components are actually available",
+      "Validation",
+      "Design"
+    ],
+    "a": "Refining requirements against what components are actually available"
+  },
+  {
+    "q": "Users request bulk export on an existing integration. This is:",
+    "type": "mc",
+    "opts": [
+      "Corrective maintenance",
+      "Adaptive maintenance",
+      "Perfective maintenance",
+      "Preventive maintenance"
+    ],
+    "a": "Perfective maintenance"
+  },
+  {
+    "q": "Deferring preventive maintenance lowers total cost over a system's life.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "What belongs in a reuse trade-off record?",
+    "type": "multi",
+    "opts": [
+      "What was generalised and what was left specific",
+      "The coupling created between consumers",
+      "The generalisation cost in effort",
+      "The future change that would force an interface break",
+      "The component's line count"
+    ],
+    "a": [
+      "What was generalised and what was left specific",
+      "The coupling created between consumers",
+      "The generalisation cost in effort",
+      "The future change that would force an interface break"
+    ]
+  },
+  {
+    "q": "Which are true when maintaining a component other teams consume?",
+    "type": "multi",
+    "opts": [
+      "Version explicitly and publish a deprecation policy",
+      "Expand before contracting",
+      "Keep a register of who depends on you",
+      "Remove deprecated operations in the same release they are marked"
+    ],
+    "a": [
+      "Version explicitly and publish a deprecation policy",
+      "Expand before contracting",
+      "Keep a register of who depends on you"
+    ]
+  },
+  {
+    "q": "Without traceability, the question you cannot answer during an incident is:",
+    "type": "mc",
+    "opts": [
+      "Who is on call",
+      "What changed",
+      "How many users are affected",
+      "Which vendor supplies the hardware"
+    ],
+    "a": "What changed"
+  },
+  {
+    "q": "The largest single cost in maintenance work is typically:",
+    "type": "mc",
+    "opts": [
+      "Writing the new code",
+      "Running the test suite",
+      "Program comprehension",
+      "Deploying the change"
+    ],
+    "a": "Program comprehension"
+  },
+  {
+    "q": "Deferring preventive maintenance is cheaper in year one and thereafter:",
+    "type": "mc",
+    "opts": [
+      "Remains cheaper indefinitely",
+      "Becomes progressively more expensive",
+      "Has no measurable effect",
+      "Reduces adaptive maintenance"
+    ],
+    "a": "Becomes progressively more expensive"
+  },
+  {
+    "q": "Documentation \"sufficient for a second team to consume without reading the source\" must cover:",
+    "type": "mc",
+    "opts": [
+      "The internal algorithms",
+      "The interface, field semantics, error behaviour, and configuration",
+      "The commit history",
+      "The build server configuration"
+    ],
+    "a": "The interface, field semantics, error behaviour, and configuration"
+  },
+  {
+    "q": "In product line engineering, variation points are:",
+    "type": "mc",
+    "opts": [
+      "Defects that vary between releases",
+      "Explicit places where products in the family differ",
+      "Points at which the process changes",
+      "Boundaries between teams"
+    ],
+    "a": "Explicit places where products in the family differ"
+  },
+  {
+    "q": "Preventive maintenance is distinctive because it is the only category that:",
+    "type": "mc",
+    "opts": [
+      "Requires no testing",
+      "Reduces the future cost of the other three",
+      "Can be deferred indefinitely without consequence",
+      "Is performed by the original developers"
+    ],
+    "a": "Reduces the future cost of the other three"
+  },
+  {
+    "q": "Which are elements of software product line engineering?",
+    "type": "multi",
+    "opts": [
+      "A common core platform shared across the family",
+      "Explicit variation points",
+      "Configuration rather than modification to produce variants",
+      "A separation between domain and application engineering",
+      "A single customer per product"
+    ],
+    "a": [
+      "A common core platform shared across the family",
+      "Explicit variation points",
+      "Configuration rather than modification to produce variants",
+      "A separation between domain and application engineering"
+    ]
+  },
+  {
+    "q": "The risk of folding maintenance into the ordinary agile backlog is:",
+    "type": "mc",
+    "opts": [
+      "Corrective work is released too quickly",
+      "Preventive work competes with features and loses",
+      "Technical debt becomes invisible",
+      "Impact analysis becomes impossible"
+    ],
+    "a": "Preventive work competes with features and loses"
+  },
+  {
+    "q": "A reusable component needs, beyond working code:",
+    "type": "mc",
+    "opts": [
+      "The original developer's notes",
+      "A published interface separated from implementation, a versioning stance, and consumer-ready documentation",
+      "Source access for every consumer",
+      "A dedicated server"
+    ],
+    "a": "A published interface separated from implementation, a versioning stance, and consumer-ready documentation"
+  }
+]

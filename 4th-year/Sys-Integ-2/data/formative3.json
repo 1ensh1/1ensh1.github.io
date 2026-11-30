@@ -1,0 +1,577 @@
+[
+  {
+    "q": "An interface contract is best described as:",
+    "type": "mc",
+    "opts": [
+      "The source code of the provider",
+      "A shared understanding between the two teams",
+      "A written artifact stating what consumers may rely on and what the provider guarantees",
+      "A legal document signed by both organizations"
+    ],
+    "a": "A written artifact stating what consumers may rely on and what the provider guarantees"
+  },
+  {
+    "q": "Once a contract is published and consumed, every change to it should be treated as:",
+    "type": "mc",
+    "opts": [
+      "A change requiring no notice",
+      "A routine internal refactoring",
+      "A breaking change until proved otherwise",
+      "A documentation-only update"
+    ],
+    "a": "A breaking change until proved otherwise"
+  },
+  {
+    "q": "Why must expand and contract never occur in one release?",
+    "type": "mc",
+    "opts": [
+      "Consumers have no window in which to migrate, so they break",
+      "It violates semantic versioning",
+      "It complicates the changelog",
+      "It doubles the deployment time"
+    ],
+    "a": "Consumers have no window in which to migrate, so they break"
+  },
+  {
+    "q": "A unit test verifies:",
+    "type": "mc",
+    "opts": [
+      "That a component is internally correct in isolation",
+      "That one side honours the published contract",
+      "That two systems work together end to end",
+      "That the network is reliable"
+    ],
+    "a": "That a component is internally correct in isolation"
+  },
+  {
+    "q": "Which test can run without the other party being available?",
+    "type": "mc",
+    "opts": [
+      "An acceptance test",
+      "A system test",
+      "A contract test",
+      "An integration test"
+    ],
+    "a": "A contract test"
+  },
+  {
+    "q": "Why is a contract test cheaper insurance than an integration test alone?",
+    "type": "mc",
+    "opts": [
+      "It requires no assertions",
+      "It is fast and deterministic, and catches drift the moment it is introduced",
+      "It executes more code paths",
+      "It replaces the need for unit tests"
+    ],
+    "a": "It is fast and deterministic, and catches drift the moment it is introduced"
+  },
+  {
+    "q": "Inside your own module a sloppy convention costs readability. Across an integration boundary it costs:",
+    "type": "mc",
+    "opts": [
+      "A production incident",
+      "Compilation time",
+      "Nothing measurable",
+      "Documentation effort only"
+    ],
+    "a": "A production incident"
+  },
+  {
+    "q": "Which failure case must an integration suite cover?",
+    "type": "mc",
+    "opts": [
+      "Only the successful exchange",
+      "Only authentication failures",
+      "Only performance under load",
+      "Timeout, error response, malformed data, unavailability, and duplicate delivery"
+    ],
+    "a": "Timeout, error response, malformed data, unavailability, and duplicate delivery"
+  },
+  {
+    "q": "A partner responds slowly but successfully, and your retries stack up. The resulting problem is:",
+    "type": "mc",
+    "opts": [
+      "A data corruption defect",
+      "An authentication failure",
+      "Load amplification against an already struggling partner",
+      "A versioning conflict"
+    ],
+    "a": "Load amplification against an already struggling partner"
+  },
+  {
+    "q": "If a partner returns malformed data and your system stores it unchecked, the consequence is:",
+    "type": "mc",
+    "opts": [
+      "Corrupted state that may persist long after the incident",
+      "A slower response time only",
+      "A licensing violation",
+      "A failed unit test"
+    ],
+    "a": "Corrupted state that may persist long after the incident"
+  },
+  {
+    "q": "A circuit breaker is used to:",
+    "type": "mc",
+    "opts": [
+      "Guarantee message ordering",
+      "Stop calling a failing dependency so the failure does not cascade",
+      "Compress large payloads",
+      "Encrypt traffic between systems"
+    ],
+    "a": "Stop calling a failing dependency so the failure does not cascade"
+  },
+  {
+    "q": "In an integration team, the definition of done should include:",
+    "type": "mc",
+    "opts": [
+      "Interface tests passing, so \"done\" cannot mean \"works on my side\"",
+      "A completed timesheet",
+      "Code committed to the main branch",
+      "Approval from the finance department"
+    ],
+    "a": "Interface tests passing, so \"done\" cannot mean \"works on my side\""
+  },
+  {
+    "q": "Why do short iterations that integrate continuously reduce risk?",
+    "type": "mc",
+    "opts": [
+      "They remove the need for contract tests",
+      "They eliminate partner dependencies",
+      "They reduce the total amount of work",
+      "They keep each integration surprise small rather than deferring one large one"
+    ],
+    "a": "They keep each integration surprise small rather than deferring one large one"
+  },
+  {
+    "q": "A contract test can be executed without the partner system running.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Why do consistent error semantics matter at a boundary?",
+    "type": "mc",
+    "opts": [
+      "They are required by the HTTP specification",
+      "They make log files smaller",
+      "They eliminate the need for retries",
+      "The same condition must always produce the same code and message shape for consumers to handle it"
+    ],
+    "a": "The same condition must always produce the same code and message shape for consumers to handle it"
+  },
+  {
+    "q": "Which of the following are failure paths an integration test suite must cover?",
+    "type": "multi",
+    "opts": [
+      "The partner's source code fails to compile",
+      "The partner times out",
+      "The partner returns malformed data",
+      "A duplicate message arrives",
+      "The partner returns an error response"
+    ],
+    "a": [
+      "The partner times out",
+      "The partner returns malformed data",
+      "A duplicate message arrives",
+      "The partner returns an error response"
+    ]
+  },
+  {
+    "q": "\"Absent\", \"empty\", and \"zero\" should be treated as:",
+    "type": "mc",
+    "opts": [
+      "Three distinct states that must be explicitly specified",
+      "Interchangeable in JSON payloads",
+      "Equivalent values for simplicity",
+      "Errors in all cases"
+    ],
+    "a": "Three distinct states that must be explicitly specified"
+  },
+  {
+    "q": "Why must timezone and encoding be specified explicitly at a boundary?",
+    "type": "mc",
+    "opts": [
+      "They are required for authentication",
+      "The partner may not share your platform defaults",
+      "They affect database size",
+      "They determine the retry interval"
+    ],
+    "a": "The partner may not share your platform defaults"
+  },
+  {
+    "q": "An operation is idempotent when:",
+    "type": "mc",
+    "opts": [
+      "It cannot fail",
+      "It always returns the same value",
+      "It runs in constant time",
+      "Repeating it does not produce a second side effect"
+    ],
+    "a": "Repeating it does not produce a second side effect"
+  },
+  {
+    "q": "Why does idempotency matter for integration?",
+    "type": "mc",
+    "opts": [
+      "It reduces payload size",
+      "It removes the need for authentication",
+      "Retries and duplicate deliveries must not create duplicate records or charges",
+      "It guarantees ordering"
+    ],
+    "a": "Retries and duplicate deliveries must not create duplicate records or charges"
+  },
+  {
+    "q": "Construction for integration differs from construction for a standalone module because:",
+    "type": "mc",
+    "opts": [
+      "The interface is a contract with a party you do not control",
+      "Coding standards no longer apply",
+      "Different languages must be used",
+      "Testing becomes optional"
+    ],
+    "a": "The interface is a contract with a party you do not control"
+  },
+  {
+    "q": "Which does a useful interface contract specify beyond operation signatures?",
+    "type": "mc",
+    "opts": [
+      "The provider's test coverage percentage",
+      "The meaning of every field, the complete error set, and the rules for changing the contract",
+      "The provider's staffing plan",
+      "The physical server locations"
+    ],
+    "a": "The meaning of every field, the complete error set, and the rules for changing the contract"
+  },
+  {
+    "q": "In expand-then-contract, when may the old field be removed?",
+    "type": "mc",
+    "opts": [
+      "In the same release as the new one",
+      "After a fixed thirty days regardless of usage",
+      "Only if the partner requests it",
+      "Only after verifying that no traffic remains on the old form"
+    ],
+    "a": "Only after verifying that no traffic remains on the old form"
+  },
+  {
+    "q": "A contract test verifies:",
+    "type": "mc",
+    "opts": [
+      "That the whole system meets its performance target",
+      "That the user interface renders correctly",
+      "The internal logic of a private method",
+      "That one side honours the published contract, independently of the other party"
+    ],
+    "a": "That one side honours the published contract, independently of the other party"
+  },
+  {
+    "q": "Data arriving from a partner organization should be validated before use.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "Data crossing an organizational boundary should be:",
+    "type": "mc",
+    "opts": [
+      "Trusted, since the partner is contractually bound",
+      "Stored unmodified for audit only",
+      "Accepted only if it is XML",
+      "Validated defensively before use"
+    ],
+    "a": "Validated defensively before use"
+  },
+  {
+    "q": "What is the purpose of a correlation ID in structured logging?",
+    "type": "mc",
+    "opts": [
+      "To trace a single request across every participating system",
+      "To identify the developer who wrote the code",
+      "To compress the log file",
+      "To encrypt sensitive fields"
+    ],
+    "a": "To trace a single request across every participating system"
+  },
+  {
+    "q": "In the expand-then-contract sequence, the first step is to:",
+    "type": "mc",
+    "opts": [
+      "Version the entire API",
+      "Add the new field or operation alongside the old one",
+      "Remove the old field immediately",
+      "Notify consumers after deployment"
+    ],
+    "a": "Add the new field or operation alongside the old one"
+  },
+  {
+    "q": "Which does an integration test catch that a contract test does not?",
+    "type": "mc",
+    "opts": [
+      "An unformatted log message",
+      "A violation of the published contract",
+      "Problems the contract did not anticipate, arising when both sides actually run together",
+      "A syntax error in the provider"
+    ],
+    "a": "Problems the contract did not anticipate, arising when both sides actually run together"
+  },
+  {
+    "q": "Expand and contract may safely be performed in the same release if consumers are notified.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Before we study it, what do you expect an \"interface contract\" is?",
+    "type": "mc",
+    "opts": [
+      "A legal agreement signed by both organisations",
+      "A written statement of what consumers may rely on and what the provider guarantees",
+      "A shared understanding between the two development teams",
+      "The source code of the provider"
+    ],
+    "a": "A written statement of what consumers may rely on and what the provider guarantees"
+  },
+  {
+    "q": "Once other systems are using your interface, what do you expect a change to it should be treated as?",
+    "type": "mc",
+    "opts": [
+      "A routine internal refactoring",
+      "A breaking change until you have proved otherwise",
+      "A documentation update",
+      "Something that needs no notice if the version number changes"
+    ],
+    "a": "A breaking change until you have proved otherwise"
+  },
+  {
+    "q": "You need to rename a field in your published interface. What order do you expect the steps should follow?",
+    "type": "mc",
+    "opts": [
+      "Rename it and tell consumers afterwards",
+      "Add the new name alongside the old, let consumers move, then remove the old one",
+      "Remove the old name, then add the new one",
+      "Change both in a single release with advance notice"
+    ],
+    "a": "Add the new name alongside the old, let consumers move, then remove the old one"
+  },
+  {
+    "q": "Before we study it, what do you expect a \"unit test\" tells you about an integration?",
+    "type": "mc",
+    "opts": [
+      "That the two systems work together correctly",
+      "Only that your own piece is internally correct",
+      "That the network is reliable",
+      "That the contract is honoured"
+    ],
+    "a": "Only that your own piece is internally correct"
+  },
+  {
+    "q": "What do you expect a test with both systems actually running would catch that a contract test would not?",
+    "type": "mc",
+    "opts": [
+      "Violations of the published contract",
+      "Problems nobody thought to write into the contract",
+      "Syntax errors in the provider",
+      "Formatting issues in the logs"
+    ],
+    "a": "Problems nobody thought to write into the contract"
+  },
+  {
+    "q": "In an integration team, what do you expect \"done\" should mean for a piece of work?",
+    "type": "mc",
+    "opts": [
+      "The code is committed and compiles",
+      "It works with the other side, evidenced by tests against the interface",
+      "The developer has finished writing it",
+      "It has passed code review"
+    ],
+    "a": "It works with the other side, evidenced by tests against the interface"
+  },
+  {
+    "q": "Before we study it, what do you expect happens when two teams build both sides separately and integrate at the end?",
+    "type": "mc",
+    "opts": [
+      "It is efficient, since each team works undisturbed",
+      "The problems all surface at once, late, when they are most expensive",
+      "It works well if both followed the specification",
+      "It is the standard recommended approach"
+    ],
+    "a": "The problems all surface at once, late, when they are most expensive"
+  },
+  {
+    "q": "You expect that adding and removing an interface field in the same release is safe if consumers are notified.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "What do you expect the difference is between a field being absent, empty, and zero?",
+    "type": "mc",
+    "opts": [
+      "They are interchangeable in practice",
+      "Three distinct states that must each be specified, or the two sides will disagree",
+      "Only a concern in strongly typed languages",
+      "A database implementation detail"
+    ],
+    "a": "Three distinct states that must each be specified, or the two sides will disagree"
+  },
+  {
+    "q": "Your system sends a timestamp without stating its timezone. What do you expect happens?",
+    "type": "mc",
+    "opts": [
+      "The partner will infer it correctly from context",
+      "The partner may interpret it in their own default, producing wrong results silently",
+      "The transfer will be rejected",
+      "Nothing, since timestamps are universal"
+    ],
+    "a": "The partner may interpret it in their own default, producing wrong results silently"
+  },
+  {
+    "q": "Before we study it, what do you expect \"idempotent\" means for an operation?",
+    "type": "mc",
+    "opts": [
+      "It always returns the same value",
+      "Doing it twice has the same effect as doing it once",
+      "It cannot fail",
+      "It runs in constant time"
+    ],
+    "a": "Doing it twice has the same effect as doing it once"
+  },
+  {
+    "q": "Data arrives from a partner organisation. What do you expect you should do with it?",
+    "type": "mc",
+    "opts": [
+      "Trust it, since they are contractually bound to send valid data",
+      "Validate it before use, regardless of the contract",
+      "Store it unchecked and validate later if problems appear",
+      "Accept it only if it is XML"
+    ],
+    "a": "Validate it before use, regardless of the contract"
+  },
+  {
+    "q": "Before we study it, what do you expect changes about coding standards when your code sits at a boundary with another organisation?",
+    "type": "mc",
+    "opts": [
+      "Nothing; standards are internal team preferences",
+      "They become the mechanism by which two independently built systems stay compatible",
+      "They matter less, since the partner cannot see your code",
+      "They are replaced by the partner's standards"
+    ],
+    "a": "They become the mechanism by which two independently built systems stay compatible"
+  },
+  {
+    "q": "What do you expect a test could verify without the partner system being available at all?",
+    "type": "mc",
+    "opts": [
+      "Nothing meaningful",
+      "That your side behaves exactly as the written contract says it will",
+      "Only performance under load",
+      "Only the user interface"
+    ],
+    "a": "That your side behaves exactly as the written contract says it will"
+  },
+  {
+    "q": "Why do you expect such a test would be valuable?",
+    "type": "mc",
+    "opts": [
+      "It executes more code paths than other tests",
+      "It runs fast and often, so drift from the contract is caught immediately",
+      "It removes the need for other tests",
+      "It requires no maintenance"
+    ],
+    "a": "It runs fast and often, so drift from the contract is caught immediately"
+  },
+  {
+    "q": "Which situation do you expect an integration test suite must cover, beyond the successful exchange?",
+    "type": "mc",
+    "opts": [
+      "Only authentication failures",
+      "Timeout, error responses, malformed data, unavailability, and duplicate delivery",
+      "Only performance under peak load",
+      "Only cases the partner requests"
+    ],
+    "a": "Timeout, error responses, malformed data, unavailability, and duplicate delivery"
+  },
+  {
+    "q": "Your system returns error code 500 for both \"invalid input\" and \"database unavailable\". What do you expect the consumer can do?",
+    "type": "mc",
+    "opts": [
+      "Handle both correctly, since the code is the same",
+      "Nothing sensible, because they cannot tell whether retrying would help",
+      "Look up the difference in your logs",
+      "Assume it is always their fault"
+    ],
+    "a": "Nothing sensible, because they cannot tell whether retrying would help"
+  },
+  {
+    "q": "You expect that data from a partner organisation can be trusted because a contract exists.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "Beyond the operation names and parameters, what do you expect a useful contract must state?",
+    "type": "mc",
+    "opts": [
+      "The provider's team structure",
+      "The meaning of each field, every error that can be returned, and how the contract may change",
+      "The physical server locations",
+      "The provider's test coverage"
+    ],
+    "a": "The meaning of each field, every error that can be returned, and how the contract may change"
+  },
+  {
+    "q": "You expect that a contract test can be run without the partner system being available.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "True"
+  },
+  {
+    "q": "You expect that integrating both sides at the end of a project is more efficient than integrating continuously.",
+    "type": "mc",
+    "opts": [
+      "True",
+      "False"
+    ],
+    "a": "False"
+  },
+  {
+    "q": "A network glitch causes your payment request to be delivered twice. What do you expect the consequence could be?",
+    "type": "mc",
+    "opts": [
+      "None; duplicates are discarded automatically",
+      "The customer is charged twice, unless the operation was designed to prevent it",
+      "The system will crash",
+      "The second request will always be rejected"
+    ],
+    "a": "The customer is charged twice, unless the operation was designed to prevent it"
+  },
+  {
+    "q": "Why do you expect adding and removing must not happen in one release?",
+    "type": "mc",
+    "opts": [
+      "It complicates the release notes",
+      "Consumers get no window in which to migrate, so they break",
+      "It doubles the deployment time",
+      "It violates versioning conventions"
+    ],
+    "a": "Consumers get no window in which to migrate, so they break"
+  }
+]
