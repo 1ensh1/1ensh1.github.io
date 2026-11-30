@@ -23,18 +23,21 @@ const ASSESSMENTS = [
     { key: 'f1', label: 'Formative 1', file: 'data/formative1.json', icon: '📝', type: 'formative' },
     { key: 'f2', label: 'Formative 2', file: 'data/formative2.json', icon: '📝', type: 'formative' },
     { key: 'f3', label: 'Formative 3', file: 'data/formative3.json', icon: '📝', type: 'formative' },
-   { key: 'f4', label: 'Formative 4', file: 'data/formative4.json', icon: '📝', type: 'formative' },
+    { key: 'f4', label: 'Formative 4', file: 'data/formative4.json', icon: '📝', type: 'formative' },
+    { key: 'f5', label: 'Formative 5', file: 'data/formative5.json', icon: '📝', type: 'formative' },
+    { key: 'f6', label: 'Formative 6', file: 'data/formative6.json', icon: '📝', type: 'formative' },
+    { key: 'f7', label: 'Formative 7', file: 'data/formative7.json', icon: '📝', type: 'formative' },
+    { key: 'f8', label: 'Formative 8', file: 'data/formative8.json', icon: '📝', type: 'formative' },
     { key: 'mt', label: 'Midterm Exam', file: 'data/midterm.json', icon: '📄', type: 'midterm' },
-    { key: 'sw1', label: 'Seatwork 1', file: 'data/seatwork1.json', icon: '📝', type: 'seatwork' }, 
-    { key: 'sw2', label: 'Seatwork 2', file: 'data/seatwork2.json', icon: '📝', type: 'seatwork' },
-    { key: 'sw3', label: 'Seatwork 3', file: 'data/seatwork3.json', icon: '📝', type: 'seatwork' },
-    { key: 'sw4', label: 'Seatwork 4', file: 'data/seatwork4.json', icon: '📝', type: 'seatwork' },
+    { key: 's1', label: 'Summative 1', file: 'data/summative1.json', icon: '📋', type: 'summative' },
+    { key: 's2', label: 'Summative 2', file: 'data/summative2.json', icon: '📋', type: 'summative' },
+    { key: 's3', label: 'Summative 3', file: 'data/summative3.json', icon: '📋', type: 'summative' },
+    { key: 's4', label: 'Summative 4', file: 'data/summative4.json', icon: '📋', type: 'summative' },
 ];
 
 // Section definitions — order and labels for the menu
 const SECTIONS = [
     { type: 'formative', label: 'Formative Assessments', subtitle: 'Practice quizzes to check your understanding' },
-    { type: 'seatwork',  label: 'Seatwork',              subtitle: 'In-class practice exercises'                   },
     { type: 'summative', label: 'Summative Assessments', subtitle: 'Graded assessments to measure your learning' },
     { type: 'midterm',   label: 'Midterm Exam',          subtitle: 'Mid-course exam covering topics so far'       },
     { type: 'final',     label: 'Final Exam',            subtitle: 'Comprehensive exam covering all topics'       },
