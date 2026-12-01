@@ -1,0 +1,552 @@
+[
+  {
+    "q": "Which characteristic most directly distinguishes a profession from many other kinds of work?",
+    "type": "mc",
+    "opts": [
+      "Routine tasks learned only on the job",
+      "Specialized knowledge and long, intensive academic preparation",
+      "Employment by a large organization",
+      "Use of computers in daily tasks"
+    ],
+    "a": "Specialized knowledge and long, intensive academic preparation"
+  },
+  {
+    "q": "Why are IT workers generally not recognized as professionals from the legal perspective described in the module?",
+    "type": "mc",
+    "opts": [
+      "They work mainly through short-term contracts",
+      "They lack the required specialized knowledge",
+      "They lack state or federal government licensure",
+      "They cannot join recognized professional organizations"
+    ],
+    "a": "They lack state or federal government licensure"
+  },
+  {
+    "q": "An IT administrator discovers unauthorized copies of commercial software on company computers. Which professional responsibility is most relevant?",
+    "type": "mc",
+    "opts": [
+      "Protecting anonymous speech through company procedures",
+      "Enforcing ethical IT-use rules by personal example",
+      "Negotiating favorable prices with approved suppliers",
+      "Obtaining government permission for professional practice"
+    ],
+    "a": "Enforcing ethical IT-use rules by personal example"
+  },
+  {
+    "q": "What is the primary mission of the Business Software Alliance (BSA) as presented in the module?",
+    "type": "mc",
+    "opts": [
+      "Certify network administrators through technical examinations",
+      "Stop unauthorized copying of its members' software",
+      "License individual professionals employed in IT roles",
+      "Create acceptable-use policies for educational institutions"
+    ],
+    "a": "Stop unauthorized copying of its members' software"
+  },
+  {
+    "q": "Which set of conditions best describes a trade secret?",
+    "type": "mc",
+    "opts": [
+      "Published business information protected by copyright law",
+      "Confidential business information actively kept from the public",
+      "Personal information maintained in an employee record",
+      "Patented product information included in customer documentation"
+    ],
+    "a": "Confidential business information actively kept from the public"
+  },
+  {
+    "q": "A developer reports that a deployed medical system is concealing a dangerous defect that threatens patients. This action is best described as",
+    "type": "mc",
+    "opts": [
+      "unauthorized software piracy",
+      "material misrepresentation",
+      "protected whistle-blowing",
+      "professional certification"
+    ],
+    "a": "protected whistle-blowing"
+  },
+  {
+    "q": "Why does a client depend heavily on an IT professional during a project?",
+    "type": "mc",
+    "opts": [
+      "The client decides using the professional's information and recommendations",
+      "The client is required to accept every recommendation",
+      "The professional legally owns all information about the project",
+      "The professional replaces the client's managers during the project"
+    ],
+    "a": "The client decides using the professional's information and recommendations"
+  },
+  {
+    "q": "A consulting firm hides a serious schedule delay because disclosing it might cause the client to cancel the contract. What ethical problem is most evident?",
+    "type": "mc",
+    "opts": [
+      "A vendor-certification problem that requires immediate recertification",
+      "An anonymous-expression issue involving an unidentified online speaker",
+      "A conflict of interest that undermines professional objectivity",
+      "An acceptable-use violation that reduces employee productivity"
+    ],
+    "a": "A conflict of interest that undermines professional objectivity"
+  },
+  {
+    "q": "Obtaining property or services through deception or trickery is",
+    "type": "mc",
+    "opts": [
+      "certification",
+      "fraud",
+      "negligence",
+      "licensing"
+    ],
+    "a": "fraud"
+  },
+  {
+    "q": "Which situation is an example of misrepresentation?",
+    "type": "mc",
+    "opts": [
+      "An employee joins a recognized professional membership organization",
+      "A consultant omits a material limitation from the proposed solution",
+      "A client formally requests an accurate project progress report",
+      "A supplier rejects a customer's clearly unreasonable demand"
+    ],
+    "a": "A consultant omits a material limitation from the proposed solution"
+  },
+  {
+    "q": "If one party fails to meet the agreed terms of a project contract, this is",
+    "type": "mc",
+    "opts": [
+      "a public-interest whistle-blowing action",
+      "a professional certification requirement",
+      "a protected business trade secret",
+      "a material breach of contract"
+    ],
+    "a": "a material breach of contract"
+  },
+  {
+    "q": "A vendor offers an expensive personal vacation to an IT manager in exchange for preferred purchasing status. This is best classified as",
+    "type": "mc",
+    "opts": [
+      "a protected company trade secret",
+      "a recognized technical certification",
+      "a permitted business courtesy",
+      "an improper commercial bribe"
+    ],
+    "a": "an improper commercial bribe"
+  },
+  {
+    "q": "Which action best supports an ethical relationship between an IT professional and suppliers?",
+    "type": "mc",
+    "opts": [
+      "Sharing a competing supplier's confidential price information",
+      "Demanding unpaid services beyond the agreed supplier contract",
+      "Dealing fairly while avoiding unreasonable demands on the supplier",
+      "Accepting personal favors that influence supplier purchasing decisions"
+    ],
+    "a": "Dealing fairly while avoiding unreasonable demands on the supplier"
+  },
+  {
+    "q": "Which behavior is identified as an ethical problem between IT professionals?",
+    "type": "mc",
+    "opts": [
+      "Practicing active workplace listening",
+      "Inflating qualifications on a resume",
+      "Completing required technical recertification",
+      "Encouraging two-way workplace communication"
+    ],
+    "a": "Inflating qualifications on a resume"
+  },
+  {
+    "q": "What is a central duty of IT professionals toward IT users?",
+    "type": "mc",
+    "opts": [
+      "Allow end users to determine all organizational security policies",
+      "Limit every user's access regardless of assigned responsibilities",
+      "Understand user needs and provide appropriately designed products or services",
+      "Guarantee that users will never make operational mistakes"
+    ],
+    "a": "Understand user needs and provide appropriately designed products or services"
+  },
+  {
+    "q": "Which statement best reflects the relationship between IT workers and society?",
+    "type": "mc",
+    "opts": [
+      "Only employers are affected by IT work",
+      "Society expects all software to be free",
+      "IT decisions have no effect outside the organization",
+      "Society expects professional benefits without unreasonable harm"
+    ],
+    "a": "Society expects professional benefits without unreasonable harm"
+  },
+  {
+    "q": "When is workplace communication effective?",
+    "type": "mc",
+    "opts": [
+      "When only written channels are used",
+      "When a message is sent and received accurately",
+      "When all communication is formal",
+      "When a manager sends many messages"
+    ],
+    "a": "When a message is sent and received accurately"
+  },
+  {
+    "q": "Which outcome is specifically associated with effective workplace communication?",
+    "type": "mc",
+    "opts": [
+      "Eliminating every disagreement among employees",
+      "Removing the need for descriptive employee feedback",
+      "Creating accountability for assigned workplace responsibilities",
+      "Replacing established policies with informal conversations"
+    ],
+    "a": "Creating accountability for assigned workplace responsibilities"
+  },
+  {
+    "q": "Which communication skill is ranked first among the skills employers seek in new hires in the module?",
+    "type": "mc",
+    "opts": [
+      "Workplace adaptability skills",
+      "Clear oral communication",
+      "Attentive workplace listening",
+      "Effective public speaking"
+    ],
+    "a": "Clear oral communication"
+  },
+  {
+    "q": "A team lead invites questions after giving instructions and adjusts the plan based on employee responses. Which improvement strategy is being applied?",
+    "type": "mc",
+    "opts": [
+      "Avoiding specific feedback about employee performance",
+      "Restricting employee communication to formal reporting channels",
+      "Replacing scheduled team check-ins with email messages",
+      "Encouraging two-way communication throughout the team"
+    ],
+    "a": "Encouraging two-way communication throughout the team"
+  },
+  {
+    "q": "Which practice most directly develops professional communication skills?",
+    "type": "mc",
+    "opts": [
+      "Relying on one communication tool for every situation",
+      "Practicing active listening during professional conversations",
+      "Avoiding feedback after completing a formal presentation",
+      "Observing strong communicators without reflecting on their methods"
+    ],
+    "a": "Practicing active listening during professional conversations"
+  },
+  {
+    "q": "Which combination is presented as improving the professionalism of IT workers?",
+    "type": "mc",
+    "opts": [
+      "Supplier gifts, commercial contracts, bribery, and litigation",
+      "Firewalls, authentication, data backups, and encryption",
+      "Piracy controls, online anonymity, filtering, and censorship",
+      "Ethical codes, professional groups, certification, and licensing"
+    ],
+    "a": "Ethical codes, professional groups, certification, and licensing"
+  },
+  {
+    "q": "A professional code of ethics primarily states",
+    "type": "mc",
+    "opts": [
+      "the required technical specifications for commercial products",
+      "the essential principles and values of an occupational group",
+      "the permitted fees and prices charged by members",
+      "the applicable criminal penalties established by government"
+    ],
+    "a": "the essential principles and values of an occupational group"
+  },
+  {
+    "q": "Which is a benefit of a professional code of ethics?",
+    "type": "mc",
+    "opts": [
+      "It eliminates conflicts of interest",
+      "It replaces all laws and contracts",
+      "It guarantees perfect job performance",
+      "It provides a benchmark for evaluating behavior"
+    ],
+    "a": "It provides a benchmark for evaluating behavior"
+  },
+  {
+    "q": "What does professional certification indicate?",
+    "type": "mc",
+    "opts": [
+      "Government permission to perform a regulated professional activity",
+      "Employer assurance of consistently successful performance in every job",
+      "Organizational recognition of specified skills, knowledge, or abilities",
+      "Automatic exemption from professional standards and ethical requirements"
+    ],
+    "a": "Organizational recognition of specified skills, knowledge, or abilities"
+  },
+  {
+    "q": "Why are IT workers commonly required to recertify in vendor technologies?",
+    "type": "mc",
+    "opts": [
+      "Professional organizations prohibit experience",
+      "Employers must eliminate prior credentials",
+      "Newer technologies become available",
+      "Licenses expire every month"
+    ],
+    "a": "Newer technologies become available"
+  },
+  {
+    "q": "Compared with many vendor certifications, industry association certifications often require",
+    "type": "mc",
+    "opts": [
+      "direct government employment and formal licensing authority",
+      "less practical experience and a more specialized perspective",
+      "fewer examinations and no professional experience requirements",
+      "greater practical experience and a broader industry perspective"
+    ],
+    "a": "greater practical experience and a broader industry perspective"
+  },
+  {
+    "q": "Under the industrial exemption described in the module, an unlicensed software engineer may generally",
+    "type": "mc",
+    "opts": [
+      "work internally without making final decisions about public product release",
+      "issue professional engineering licenses to other organizational employees",
+      "disregard the reasonable-person standard when making technical decisions",
+      "provide engineering services directly to the public without restriction"
+    ],
+    "a": "work internally without making final decisions about public product release"
+  },
+  {
+    "q": "A professional's obligation to protect people against unreasonable harm or risk is called",
+    "type": "mc",
+    "opts": [
+      "a technical recertification requirement",
+      "a professional duty of care",
+      "a right to anonymous expression",
+      "an organizational acceptable-use policy"
+    ],
+    "a": "a professional duty of care"
+  },
+  {
+    "q": "Which policy document defines restrictions and practices a user must accept before using organizational computing and network resources?",
+    "type": "mc",
+    "opts": [
+      "John Doe complaint",
+      "Vendor certification guide",
+      "Trade-secret registration",
+      "Acceptable use policy"
+    ],
+    "a": "Acceptable use policy"
+  },
+  {
+    "q": "Which group of rights is protected by the First Amendment according to the module?",
+    "type": "mc",
+    "opts": [
+      "Employment, certification, and licensing",
+      "Privacy, encryption, and anonymity without limits",
+      "Religion, expression, and peaceable assembly",
+      "Copyright, patents, and trade secrets"
+    ],
+    "a": "Religion, expression, and peaceable assembly"
+  },
+  {
+    "q": "Why is the Internet described as a remarkable communications medium?",
+    "type": "mc",
+    "opts": [
+      "It permits communication only by government-approved speakers",
+      "It combines broad access, open discussion, and user anonymity",
+      "It prevents information from spreading across national boundaries",
+      "It guarantees the accuracy of information shared worldwide"
+    ],
+    "a": "It combines broad access, open discussion, and user anonymity"
+  },
+  {
+    "q": "Which type of speech is identified as not protected by the First Amendment and may be prohibited by government?",
+    "type": "mc",
+    "opts": [
+      "All discussion published through an Internet-based platform",
+      "Every opinion communicated by an anonymous online speaker",
+      "Obscene expression that meets the applicable legal standard",
+      "All criticism directed at established public policies"
+    ],
+    "a": "Obscene expression that meets the applicable legal standard"
+  },
+  {
+    "q": "Which pair correctly matches the two forms of defamation discussed in the module?",
+    "type": "mc",
+    "opts": [
+      "Anonymity and doxing",
+      "Obscenity and censorship",
+      "Fraud and bribery",
+      "Slander and libel"
+    ],
+    "a": "Slander and libel"
+  },
+  {
+    "q": "A student posts a false written accusation that damages a professor's reputation. Which term most specifically applies?",
+    "type": "mc",
+    "opts": [
+      "Certification",
+      "Whistle-blowing",
+      "Libel",
+      "Slander"
+    ],
+    "a": "Libel"
+  },
+  {
+    "q": "What was the stated aim of the Communications Decency Act (CDA) in the module?",
+    "type": "mc",
+    "opts": [
+      "Protect children from exposure to online pornography",
+      "Create government licenses for professional Internet publishers",
+      "Require technology vendors to certify their employees",
+      "Prevent Internet users from communicating through anonymous accounts"
+    ],
+    "a": "Protect children from exposure to online pornography"
+  },
+  {
+    "q": "What is an Internet filter?",
+    "type": "mc",
+    "opts": [
+      "A credential that certifies professional network administration skills",
+      "Software that blocks selected websites based on inappropriate content",
+      "A lawsuit filed against an unidentified anonymous online speaker",
+      "A law that grants licenses to qualified Internet users"
+    ],
+    "a": "Software that blocks selected websites based on inappropriate content"
+  },
+  {
+    "q": "Which action is an example of Internet censorship?",
+    "type": "mc",
+    "opts": [
+      "Allowing users to compare results from multiple search engines",
+      "Teaching users to verify information from unfamiliar online sources",
+      "Pressuring an upstream service provider to block selected websites",
+      "Encrypting confidential backup data stored on a private network"
+    ],
+    "a": "Pressuring an upstream service provider to block selected websites"
+  },
+  {
+    "q": "A government permits access to a news website only after some articles are removed. This is an example of",
+    "type": "mc",
+    "opts": [
+      "professional malpractice",
+      "vendor certification",
+      "modified-content Internet censorship",
+      "acceptable use compliance"
+    ],
+    "a": "modified-content Internet censorship"
+  },
+  {
+    "q": "What is a strategic lawsuit against public participation (SLAPP)?",
+    "type": "mc",
+    "opts": [
+      "A licensing examination required of professional online publishers",
+      "A legal complaint concerning unauthorized copying of commercial software",
+      "A disclosure request seeking access to a protected business secret",
+      "A lawsuit targeting public participation against powerful interests"
+    ],
+    "a": "A lawsuit targeting public participation against powerful interests"
+  },
+  {
+    "q": "Anonymous expression occurs when people",
+    "type": "mc",
+    "opts": [
+      "communicate online using verified government-issued identification credentials",
+      "publish opinions supported only by completely accurate facts",
+      "express personal opinions without publicly revealing their identity",
+      "avoid participating in all forms of public online communication"
+    ],
+    "a": "express personal opinions without publicly revealing their identity"
+  },
+  {
+    "q": "Why can online anonymity be especially important in countries that restrict free speech?",
+    "type": "mc",
+    "opts": [
+      "It prevents controversial online content from being copied or shared",
+      "It ensures that anonymously published claims are completely accurate",
+      "It guarantees legal immunity for every online statement",
+      "It enables expression while reducing exposure of the speaker's identity"
+    ],
+    "a": "It enables expression while reducing exposure of the speaker's identity"
+  },
+  {
+    "q": "Which activity best describes doxing?",
+    "type": "mc",
+    "opts": [
+      "Researching online to obtain and reveal private personal information",
+      "Submitting a formal application for an Internet publishing license",
+      "Correcting inaccurate information published through an online personal blog",
+      "Using filtering software to block access to objectionable websites"
+    ],
+    "a": "Researching online to obtain and reveal private personal information"
+  },
+  {
+    "q": "When may an aggrieved business initially file a John Doe lawsuit?",
+    "type": "mc",
+    "opts": [
+      "When the defendant's identity is hidden by anonymity or a pseudonym",
+      "When the identified defendant publicly admits making the disputed statement",
+      "When a technology supplier rejects an offered personal business gift",
+      "When an employee applies for an industry-recognized professional certification"
+    ],
+    "a": "When the defendant's identity is hidden by anonymity or a pseudonym"
+  },
+  {
+    "q": "Why can an anonymous employee's online disclosure be especially damaging to a company?",
+    "type": "mc",
+    "opts": [
+      "Businesses are forbidden to respond",
+      "The potential for broad dissemination is enormous",
+      "Anonymous posts are always legally protected",
+      "Online information cannot be copied"
+    ],
+    "a": "The potential for broad dissemination is enormous"
+  },
+  {
+    "q": "Which online message is most clearly presented as potentially prosecutable hate-related conduct?",
+    "type": "mc",
+    "opts": [
+      "An anonymous but nonthreatening review of a commercial consumer product",
+      "A respectful online disagreement concerning a public policy proposal",
+      "A public threat of hate-motivated violence against identified individuals",
+      "A polite request asking an online author to provide supporting evidence"
+    ],
+    "a": "A public threat of hate-motivated violence against identified individuals"
+  },
+  {
+    "q": "Which statement best captures the module's tension regarding adult pornography online?",
+    "type": "mc",
+    "opts": [
+      "All interested groups support unrestricted access to every type of content",
+      "Some defend consensual adult material while others fear children's exposure",
+      "The issue concerns commercial software licensing rather than free expression",
+      "Internet filtering technology has completely eliminated the underlying controversy"
+    ],
+    "a": "Some defend consensual adult material while others fear children's exposure"
+  },
+  {
+    "q": "What does sexting mean in the module?",
+    "type": "mc",
+    "opts": [
+      "Sending sexual messages or explicit media through a mobile phone",
+      "Publishing a knowingly false headline through an online news website",
+      "Researching the confidential identity of an anonymous online speaker",
+      "Blocking selected search-engine keywords associated with inappropriate online material"
+    ],
+    "a": "Sending sexual messages or explicit media through a mobile phone"
+  },
+  {
+    "q": "Which set lists channels identified as sources or vehicles of fake news?",
+    "type": "mc",
+    "opts": [
+      "Contracts, government licenses, and official court records",
+      "Firewalls, acceptable-use policies, and professional certifications",
+      "Blogs, fabricated-news websites, and social-media platforms",
+      "Vendor examinations, industry trade groups, and compliance audits"
+    ],
+    "a": "Blogs, fabricated-news websites, and social-media platforms"
+  },
+  {
+    "q": "Before reposting a sensational anonymous claim, which response best reflects ethical use of online freedom of expression?",
+    "type": "mc",
+    "opts": [
+      "Share the claim immediately because anonymous reports are generally accurate",
+      "Assume that constitutional protection applies to every possible online statement",
+      "Reveal unrelated personal information about the unidentified online author",
+      "Evaluate the claim's credibility and possible harm before sharing it"
+    ],
+    "a": "Evaluate the claim's credibility and possible harm before sharing it"
+  }
+]

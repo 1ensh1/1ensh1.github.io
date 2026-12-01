@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What is hardware reliability?",
+    "type": "mc",
+    "opts": [
+      "The ability of professional reviewers to evaluate work without technical knowledge",
+      "The ability of software requirements to change continuously during system development",
+      "The ability of digital messages to preserve emotional meaning without visual cues",
+      "The ability of physical components to operate without failure under stated conditions"
+    ],
+    "a": "The ability of physical components to operate without failure under stated conditions"
+  },
+  {
+    "q": "What is the interval between failures?",
+    "type": "mc",
+    "opts": [
+      "The elapsed operating time separating two successive system failure events",
+      "The number of failures observed during one specified monitoring period",
+      "The total number of failures accumulated since system operation began",
+      "The exact operating time when the first recorded system failure occurs"
+    ],
+    "a": "The elapsed operating time separating two successive system failure events"
+  },
+  {
+    "q": "What is a physical barrier in digital communication?",
+    "type": "mc",
+    "opts": [
+      "A limitation involving the time, place, medium, or communication channel used",
+      "A limitation involving distrust directed toward the message or its messenger",
+      "A limitation involving different interpretations assigned to particular words or symbols",
+      "A limitation involving personal beliefs, attitudes, values, or missing emotional cues"
+    ],
+    "a": "A limitation involving the time, place, medium, or communication channel used"
+  },
+  {
+    "q": "What is an emotional barrier in digital communication?",
+    "type": "mc",
+    "opts": [
+      "A difficulty caused by personal attitudes or missing cues for emotional meaning",
+      "A difficulty caused by inaccurate representations of people and their ideas",
+      "A difficulty caused by unsupported formats or unavailable assistive technologies",
+      "A difficulty caused by distractions, fatigue, or excessive amounts of information"
+    ],
+    "a": "A difficulty caused by personal attitudes or missing cues for emotional meaning"
+  },
+  {
+    "q": "What is a semantic barrier in digital communication?",
+    "type": "mc",
+    "opts": [
+      "A difficulty involving different interpretations of particular words and symbols",
+      "A difficulty involving distraction, fatigue, or excessive amounts of information",
+      "A difficulty involving distrust of the message, messenger, or both",
+      "A difficulty involving the selected communication time, place, or medium"
+    ],
+    "a": "A difficulty involving different interpretations of particular words and symbols"
+  },
+  {
+    "q": "A training video has no captions for employees with hearing impairments. Which barrier is present?",
+    "type": "mc",
+    "opts": [
+      "An accessibility barrier preventing people of differing abilities from understanding",
+      "A semantic barrier changing the accepted meaning of technical vocabulary",
+      "An identity barrier causing the speaker's background to be misrepresented",
+      "A credibility barrier preventing employees from trusting the message source"
+    ],
+    "a": "An accessibility barrier preventing people of differing abilities from understanding"
+  },
+  {
+    "q": "Employees overlook a security alert because they are overwhelmed by constant notifications. Which barrier applies?",
+    "type": "mc",
+    "opts": [
+      "A physical barrier arising from an unavailable communication channel",
+      "An identity barrier arising from inaccurate representation of individuals",
+      "An emotional barrier arising from personal beliefs and attitudes",
+      "An attention barrier arising from distraction and information overload"
+    ],
+    "a": "An attention barrier arising from distraction and information overload"
+  },
+  {
+    "q": "Which practice most directly protects files if a primary storage device fails?",
+    "type": "mc",
+    "opts": [
+      "Keeping the only copy on the computer's internal drive",
+      "Giving every employee unrestricted access to all organizational files",
+      "Opening unexpected attachments to verify that their contents are safe",
+      "Creating regular backups on separate storage or cloud services"
+    ],
+    "a": "Creating regular backups on separate storage or cloud services"
+  },
+  {
+    "q": "What is an increasingly common source of safety-critical system failures?",
+    "type": "mc",
+    "opts": [
+      "Physical hardware faults occurring without any relationship to system design",
+      "Frequent communication between developers, testers, users, and project managers",
+      "System design problems and errors involving end-user operation or interaction",
+      "Excessive use of backup media stored in geographically separate locations"
+    ],
+    "a": "System design problems and errors involving end-user operation or interaction"
+  },
+  {
+    "q": "Which characteristic belongs to a solid software requirement?",
+    "type": "mc",
+    "opts": [
+      "It changes continuously without considering effects on cost or schedule",
+      "It remains intentionally vague so developers can interpret it independently",
+      "It is clear, complete, attainable, testable, and accepted by stakeholders",
+      "It excludes users from reviewing whether the proposed system is useful"
+    ],
+    "a": "It is clear, complete, attainable, testable, and accepted by stakeholders"
+  },
+  {
+    "q": "What should a realistic software-development schedule include?",
+    "type": "mc",
+    "opts": [
+      "Time for planning, design, testing, corrections, retesting, and documentation",
+      "Time for development without reviews, revisions, or user communication",
+      "Time only for coding the system's most visible user features",
+      "Time reserved exclusively for adding requirements after implementation begins"
+    ],
+    "a": "Time for planning, design, testing, corrections, retesting, and documentation"
+  },
+  {
+    "q": "Which testing practice best supports reliable software development?",
+    "type": "mc",
+    "opts": [
+      "Replace documented tests with informal demonstrations conducted by developers",
+      "Test only expected inputs and ignore unusual operating conditions",
+      "Begin testing after deployment and avoid retesting corrected components",
+      "Start testing early and retest after every correction or change"
+    ],
+    "a": "Start testing early and retest after every correction or change"
+  },
+  {
+    "q": "Why should intended users participate in system design and testing?",
+    "type": "mc",
+    "opts": [
+      "They guarantee that the finished system will contain no defects",
+      "They assume complete legal responsibility for every future system failure",
+      "They help ensure the resulting system is safe, useful, and inclusive",
+      "They eliminate the need for developers to perform technical system testing"
+    ],
+    "a": "They help ensure the resulting system is safe, useful, and inclusive"
+  },
+  {
+    "q": "How should computing professionals communicate about a system they developed?",
+    "type": "mc",
+    "opts": [
+      "Hide known limitations to protect the organization's public reputation",
+      "Describe capabilities, safety concerns, and limitations openly and honestly",
+      "Discuss potential risks only after serious system failures have occurred",
+      "Promise complete safety whenever minimum performance requirements are satisfied"
+    ],
+    "a": "Describe capabilities, safety concerns, and limitations openly and honestly"
+  },
+  {
+    "q": "How does a professional’s responsibility to a client differ from a salesperson’s responsibility to a customer?",
+    "type": "mc",
+    "opts": [
+      "The professional addresses client needs while considering client and public welfare",
+      "The professional focuses only on completing sales and increasing organizational revenue",
+      "The professional transfers all technical decisions and responsibilities to the client",
+      "The professional satisfies every client desire regardless of potential public harm"
+    ],
+    "a": "The professional addresses client needs while considering client and public welfare"
+  },
+  {
+    "q": "A software defect directly causes a medical device to deliver an unsafe dose. What type of responsibility concerns the cause?",
+    "type": "mc",
+    "opts": [
+      "Professional collegiality for respectful interaction among members of the field",
+      "Role responsibility for duties assigned through a formal organizational position",
+      "Causal responsibility for the event that directly produced the harmful outcome",
+      "Legal responsibility for liability established under applicable laws and courts"
+    ],
+    "a": "Causal responsibility for the event that directly produced the harmful outcome"
+  },
+  {
+    "q": "A security manager is assigned to maintain the incident-response plan. What type of responsibility is involved?",
+    "type": "mc",
+    "opts": [
+      "Causal responsibility based on directly producing a particular harmful event",
+      "Legal responsibility based on criminal charges or liability for damages",
+      "Role responsibility based on duties assigned to an organizational position",
+      "Public responsibility based on educating citizens about computing technology"
+    ],
+    "a": "Role responsibility based on duties assigned to an organizational position"
+  },
+  {
+    "q": "A company is ordered to pay damages after a defective system harms users. What type of responsibility applies?",
+    "type": "mc",
+    "opts": [
+      "Collegial responsibility demonstrated through respectful professional interaction",
+      "Causal responsibility determined only by the nearest physical event",
+      "Legal responsibility established through liability in a civil proceeding",
+      "Role responsibility created by an employee's assigned organizational duties"
+    ],
+    "a": "Legal responsibility established through liability in a civil proceeding"
+  },
+  {
+    "q": "What is peer review in professional computing?",
+    "type": "mc",
+    "opts": [
+      "Evaluation of professional work by qualified members of the same field",
+      "Replacement of documented testing with informal opinions from personal friends",
+      "Approval of technical work by customers without specialized computing knowledge",
+      "Assignment of every project decision to one organization's senior manager"
+    ],
+    "a": "Evaluation of professional work by qualified members of the same field"
+  },
+  {
+    "q": "What is a computing professional’s most important responsibility to the public?",
+    "type": "mc",
+    "opts": [
+      "Avoid explaining technical issues that could affect proposed public policies",
+      "Protect public safety, health, welfare, and overall quality of life",
+      "Maximize system complexity regardless of its effects on ordinary users",
+      "Place employer profit above every concern involving safety or reliability"
+    ],
+    "a": "Protect public safety, health, welfare, and overall quality of life"
+  }
+]

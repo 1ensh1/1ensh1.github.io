@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What is software quality?",
+    "type": "mc",
+    "opts": [
+      "The number of developers assigned to complete a software project",
+      "The speed at which software is released without formal testing",
+      "The degree to which software satisfies the needs of its users",
+      "The amount of documentation produced during each development activity"
+    ],
+    "a": "The degree to which software satisfies the needs of its users"
+  },
+  {
+    "q": "What is a software defect?",
+    "type": "mc",
+    "opts": [
+      "An error that may prevent software from meeting user needs",
+      "A schedule change that provides additional time for software testing",
+      "A written procedure followed during an external quality audit",
+      "An approved feature that satisfies every documented user requirement"
+    ],
+    "a": "An error that may prevent software from meeting user needs"
+  },
+  {
+    "q": "What is quality management in software development?",
+    "type": "mc",
+    "opts": [
+      "Reducing project schedules by skipping documentation and repeated software testing",
+      "Removing all user participation from requirements, design, and acceptance testing",
+      "Transferring every development risk to customers through restrictive warranty statements",
+      "Defining, measuring, and improving development processes and their resulting products"
+    ],
+    "a": "Defining, measuring, and improving development processes and their resulting products"
+  },
+  {
+    "q": "What is software product liability?",
+    "type": "mc",
+    "opts": [
+      "Responsibility for scheduling demonstrations of completed software features for users",
+      "Responsibility for selecting the programming language used by development teams",
+      "Responsibility for injuries or losses caused by defective software products",
+      "Responsibility for documenting every meeting held during software development"
+    ],
+    "a": "Responsibility for injuries or losses caused by defective software products"
+  },
+  {
+    "q": "What is a software development methodology?",
+    "type": "mc",
+    "opts": [
+      "A contract guaranteeing that software will operate without any defects",
+      "A testing program that examines source code without executing it",
+      "A financial policy used to calculate insurance premiums for projects",
+      "A framework defining development activities, responsibilities, and quality guidelines"
+    ],
+    "a": "A framework defining development activities, responsibilities, and quality guidelines"
+  },
+  {
+    "q": "A company needs software to forecast demand and recommend investments. Which system is most appropriate?",
+    "type": "mc",
+    "opts": [
+      "A hazard log designed to document safety concerns during development",
+      "A decision support system designed to improve organizational decision making",
+      "A static analyzer designed to inspect source code without execution",
+      "A warranty statement designed to limit a supplier's legal liability"
+    ],
+    "a": "A decision support system designed to improve organizational decision making"
+  },
+  {
+    "q": "A user is injured by defective software even though the supplier did not intend harm. Which claim may apply regardless of intent?",
+    "type": "mc",
+    "opts": [
+      "Strict liability based on injury caused by a defective product",
+      "User acceptance testing based on expected system behavior",
+      "Quality assurance based on reliable product-development methods",
+      "Risk acceptance based on the cost of avoiding potential loss"
+    ],
+    "a": "Strict liability based on injury caused by a defective product"
+  },
+  {
+    "q": "A developer ignores safeguards that a reasonable professional would implement. Which liability basis applies?",
+    "type": "mc",
+    "opts": [
+      "Misrepresentation involving a material false or incomplete factual statement",
+      "Strict liability involving responsibility without considering negligence or intent",
+      "Negligence involving failure to act as a reasonable person would",
+      "Breach of warranty involving failure to meet promised product standards"
+    ],
+    "a": "Negligence involving failure to act as a reasonable person would"
+  },
+  {
+    "q": "Which project is best suited to the waterfall development model?",
+    "type": "mc",
+    "opts": [
+      "A project with rapidly changing requirements and frequent short iterations",
+      "A project with stable requirements and formally approved sequential stages",
+      "A project whose team continuously reprioritizes work during one-week sprints",
+      "A project requiring weekly prototypes without approval between development stages"
+    ],
+    "a": "A project with stable requirements and formally approved sequential stages"
+  },
+  {
+    "q": "Which situation best demonstrates agile development?",
+    "type": "mc",
+    "opts": [
+      "The team completes one fixed sequence of stages without returning",
+      "The team postpones user feedback until the entire system is complete",
+      "The team requires final approval before beginning every subsequent project stage",
+      "The team delivers short iterations and responds to emerging requirements"
+    ],
+    "a": "The team delivers short iterations and responds to emerging requirements"
+  },
+  {
+    "q": "A tester executes a completed program using sample inputs and compares actual results with expected results. What technique is used?",
+    "type": "mc",
+    "opts": [
+      "Risk transference performed by purchasing suitable business liability insurance",
+      "Static testing performed by examining code without executing the program",
+      "Failure analysis performed by documenting possible equipment failure modes",
+      "Dynamic testing performed by running code with selected test data"
+    ],
+    "a": "Dynamic testing performed by running code with selected test data"
+  },
+  {
+    "q": "A tester evaluates input and output behavior without examining a program’s internal logic. What approach is used?",
+    "type": "mc",
+    "opts": [
+      "Black-box testing based on expected external input and output behavior",
+      "Integration testing based on combining successfully tested software units",
+      "White-box testing based on knowledge of internal program structures",
+      "Static testing based on automated examination of unexecuted source code"
+    ],
+    "a": "Black-box testing based on expected external input and output behavior"
+  },
+  {
+    "q": "After individual units pass testing, developers combine them into a subsystem. What testing follows?",
+    "type": "mc",
+    "opts": [
+      "Integration testing of units operating together within the assembled subsystem",
+      "System testing of every subsystem combined as one complete entity",
+      "Static testing of new code using specialized source-code analysis software",
+      "User acceptance testing performed independently by trained system end users"
+    ],
+    "a": "Integration testing of units operating together within the assembled subsystem"
+  },
+  {
+    "q": "Who should perform user acceptance testing?",
+    "type": "mc",
+    "opts": [
+      "Safety engineers recording hazards identified during each development stage",
+      "Developers examining individual units before combining them into subsystems",
+      "Trained end users independently verifying that the system operates as expected",
+      "External auditors verifying compliance with documented quality-management procedures"
+    ],
+    "a": "Trained end users independently verifying that the system operates as expected"
+  },
+  {
+    "q": "Which system should be classified as safety-critical?",
+    "type": "mc",
+    "opts": [
+      "A system whose failure may change the appearance of a webpage",
+      "A system whose failure may cause serious human injury or death",
+      "A system whose failure may slightly delay an internal weekly report",
+      "A system whose failure may require reprinting a meeting agenda"
+    ],
+    "a": "A system whose failure may cause serious human injury or death"
+  },
+  {
+    "q": "How should a system safety engineer use a hazard log?",
+    "type": "mc",
+    "opts": [
+      "Record only completed features and avoid recommending changes to system design",
+      "Record hazards and influence design decisions that improve operational safety",
+      "Replace all testing activities with written descriptions of possible system failures",
+      "Transfer responsibility for every identified hazard directly to system end users"
+    ],
+    "a": "Record hazards and influence design decisions that improve operational safety"
+  },
+  {
+    "q": "Which three elements are used to quantify risk?",
+    "type": "mc",
+    "opts": [
+      "Development schedule, project budget, and total number of programmers",
+      "Risk event, probability of occurrence, and resulting business impact",
+      "User interface, programming language, and chosen database-management platform",
+      "Warranty statement, sales agreement, and customer-support contact information"
+    ],
+    "a": "Risk event, probability of occurrence, and resulting business impact"
+  },
+  {
+    "q": "An organization purchases liability insurance for a software project. Which risk strategy is used?",
+    "type": "mc",
+    "opts": [
+      "Risk avoidance by completely eliminating the vulnerability causing the threat",
+      "Risk mitigation by reducing the probability or impact of the threat",
+      "Risk acceptance because avoiding the threat costs more than potential loss",
+      "Risk transference by shifting financial consequences to an insurance provider"
+    ],
+    "a": "Risk transference by shifting financial consequences to an insurance provider"
+  },
+  {
+    "q": "What must an organization demonstrate to obtain ISO 9001 certification?",
+    "type": "mc",
+    "opts": [
+      "It documents procedures, follows them, and proves compliance to an auditor",
+      "It transfers quality responsibility from management to external software customers",
+      "It eliminates written procedures and allows each employee to improvise processes",
+      "It guarantees that every product will operate without any future failures"
+    ],
+    "a": "It documents procedures, follows them, and proves compliance to an auditor"
+  },
+  {
+    "q": "What is the purpose of failure mode and effects analysis?",
+    "type": "mc",
+    "opts": [
+      "Guarantee that software suppliers cannot face product-liability lawsuits",
+      "Estimate customer demand and recommend securities for investment portfolios",
+      "Replace system testing with informal reviews conducted after product release",
+      "Evaluate reliability and determine the consequences of possible system failures"
+    ],
+    "a": "Evaluate reliability and determine the consequences of possible system failures"
+  }
+]

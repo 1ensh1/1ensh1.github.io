@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What is labor productivity?",
+    "type": "mc",
+    "opts": [
+      "The comparison of product prices with customer satisfaction ratings",
+      "The comparison of business regulations with national population growth",
+      "The comparison of goods and services produced with labor hours used",
+      "The comparison of employee salaries with organizational technology investment"
+    ],
+    "a": "The comparison of goods and services produced with labor hours used"
+  },
+  {
+    "q": "What is artificial intelligence?",
+    "type": "mc",
+    "opts": [
+      "Technology for storing patient information inside one healthcare organization",
+      "Engineering devoted exclusively to manufacturing mechanical devices for factories",
+      "A field focused on machines that simulate human intelligence processes",
+      "Software used only to calculate national labor-productivity growth rates"
+    ],
+    "a": "A field focused on machines that simulate human intelligence processes"
+  },
+  {
+    "q": "What is machine learning?",
+    "type": "mc",
+    "opts": [
+      "An engineering field focused on manufacturing mechanical or computerized devices",
+      "A medical process for exchanging patient records between organizations",
+      "A communication service supporting healthcare administration across distant locations",
+      "An AI approach in which programs improve performance through experience"
+    ],
+    "a": "An AI approach in which programs improve performance through experience"
+  },
+  {
+    "q": "What is robotics?",
+    "type": "mc",
+    "opts": [
+      "A branch of engineering that develops mechanical or computerized devices",
+      "A software method that improves performance by analyzing previous experience",
+      "A healthcare process that shares electronic records between separate organizations",
+      "A language technology that interprets and generates ordinary human communication"
+    ],
+    "a": "A branch of engineering that develops mechanical or computerized devices"
+  },
+  {
+    "q": "What is natural-language processing?",
+    "type": "mc",
+    "opts": [
+      "Technology enabling computers to understand, analyze, manipulate, or generate human language",
+      "Technology enabling robots to perform routine physical work inside manufacturing facilities",
+      "Technology enabling clinicians to exchange patient records between healthcare organizations",
+      "Technology enabling employers to calculate output produced during each labor hour"
+    ],
+    "a": "Technology enabling computers to understand, analyze, manipulate, or generate human language"
+  },
+  {
+    "q": "Why can computers and robots replace some routine physical tasks?",
+    "type": "mc",
+    "opts": [
+      "They can eliminate every role and responsibility performed by human workers",
+      "They can guarantee that all automated decisions are accurate and ethical",
+      "They can prevent organizations from needing technology maintenance or employee training",
+      "They can often perform repetitive work faster, cheaper, and more safely"
+    ],
+    "a": "They can often perform repetitive work faster, cheaper, and more safely"
+  },
+  {
+    "q": "Why might an IT investment appear unproductive despite benefiting an organization?",
+    "type": "mc",
+    "opts": [
+      "It may require organizations to stop developing innovative products and services",
+      "It may prevent managers from measuring costs associated with physical equipment",
+      "It may create intangible improvements in quality, reliability, or customer service",
+      "It may always eliminate employees without changing any organizational process"
+    ],
+    "a": "It may create intangible improvements in quality, reliability, or customer service"
+  },
+  {
+    "q": "How can competitive markets influence national productivity?",
+    "type": "mc",
+    "opts": [
+      "They can require firms to avoid new technology and preserve existing processes",
+      "They can encourage firms to adopt innovations to remain ahead of competitors",
+      "They can guarantee identical productivity rates for every organization and industry",
+      "They can eliminate differences between expansion and contraction in business cycles"
+    ],
+    "a": "They can encourage firms to adopt innovations to remain ahead of competitors"
+  },
+  {
+    "q": "Which healthcare application stores records created and used within one healthcare organization?",
+    "type": "mc",
+    "opts": [
+      "A health information exchange transferring records between separate healthcare organizations",
+      "A clinical decision-support system presenting knowledge during healthcare decision making",
+      "An electronic medical record maintained by authorized clinicians and staff",
+      "A personal health record containing information routinely shared with patients"
+    ],
+    "a": "An electronic medical record maintained by authorized clinicians and staff"
+  },
+  {
+    "q": "A hospital sends patient records electronically to an outside specialist. Which process is being used?",
+    "type": "mc",
+    "opts": [
+      "Electronic medical recording within one healthcare organization and its authorized staff",
+      "Personal health recording controlled only through a patient's mobile device",
+      "Clinical decision support presenting recommendations during one physician's consultation",
+      "Health information exchange between different organizations providing patient care"
+    ],
+    "a": "Health information exchange between different organizations providing patient care"
+  },
+  {
+    "q": "Which information would commonly appear in a personal health record?",
+    "type": "mc",
+    "opts": [
+      "Medication history, allergies, immunizations, provider details, and laboratory results",
+      "Employee payroll, attendance records, performance ratings, and promotion recommendations",
+      "Customer purchases, credit limits, account balances, and advertising preferences",
+      "Source code, software requirements, test cases, and development schedules"
+    ],
+    "a": "Medication history, allergies, immunizations, provider details, and laboratory results"
+  },
+  {
+    "q": "A physician receives a timely alert based on clinical knowledge and a patient’s current data. Which technology produced it?",
+    "type": "mc",
+    "opts": [
+      "Natural-language processing generating ordinary sentences from structured business information",
+      "Health information exchange transferring complete records between different organizations",
+      "Clinical decision support combining medical knowledge with patient-specific information",
+      "Remote monitoring repeatedly measuring vital signs inside a patient's home"
+    ],
+    "a": "Clinical decision support combining medical knowledge with patient-specific information"
+  },
+  {
+    "q": "How does computerized provider order entry improve the ordering process?",
+    "type": "mc",
+    "opts": [
+      "It prevents physicians from requesting medication, laboratory, radiology, or therapy services",
+      "It sends complete electronic orders directly to laboratories, pharmacies, or other recipients",
+      "It delays every medical order until the patient's paper record becomes available",
+      "It requires staff to interpret handwritten orders before entering them into computers"
+    ],
+    "a": "It sends complete electronic orders directly to laboratories, pharmacies, or other recipients"
+  },
+  {
+    "q": "Which statement best describes telehealth?",
+    "type": "mc",
+    "opts": [
+      "It limits healthcare education and administration to face-to-face activities",
+      "It replaces every physical examination with an automated computer-generated diagnosis",
+      "It stores all patient records inside only one healthcare provider's office",
+      "It uses electronic information and telecommunications to support healthcare across distance"
+    ],
+    "a": "It uses electronic information and telecommunications to support healthcare across distance"
+  },
+  {
+    "q": "A patient and physician meet through a live video link from different locations. Which service is used?",
+    "type": "mc",
+    "opts": [
+      "Remote monitoring periodically sending measured health indicators without a consultation",
+      "Store-and-forward telemedicine transmitting information for evaluation at a later time",
+      "Health information exchange sharing records between separate healthcare organizations",
+      "Live telemedicine connecting patient and provider simultaneously from separate locations"
+    ],
+    "a": "Live telemedicine connecting patient and provider simultaneously from separate locations"
+  },
+  {
+    "q": "A clinic records images and video, then sends them to a specialist for later review. Which service is used?",
+    "type": "mc",
+    "opts": [
+      "Remote monitoring continuously measuring vital signs and transmitting collected values",
+      "Store-and-forward telemedicine transmitting recorded information for later evaluation",
+      "Live telemedicine requiring the patient and specialist to participate simultaneously",
+      "Computerized order entry electronically sending treatment requests directly to recipients"
+    ],
+    "a": "Store-and-forward telemedicine transmitting recorded information for later evaluation"
+  },
+  {
+    "q": "A device regularly sends a diabetic patient’s glucose readings to a healthcare provider. Which service is this?",
+    "type": "mc",
+    "opts": [
+      "Remote monitoring that measures health indicators and transmits them to providers",
+      "Live telemedicine that requires simultaneous communication through a video connection",
+      "Store-and-forward telemedicine that sends recordings for one later evaluation",
+      "Clinical decision support that displays medical knowledge during treatment decisions"
+    ],
+    "a": "Remote monitoring that measures health indicators and transmits them to providers"
+  },
+  {
+    "q": "What is one major effect of IT use in healthcare?",
+    "type": "mc",
+    "opts": [
+      "Complete elimination of spending associated with new medical technology",
+      "Improved healthcare quality through better information access and decision support",
+      "Guaranteed prevention of every diagnosis, medication, and treatment error",
+      "Permanent replacement of clinicians by automated machines and software systems"
+    ],
+    "a": "Improved healthcare quality through better information access and decision support"
+  },
+  {
+    "q": "Which factor can make national productivity comparisons difficult?",
+    "type": "mc",
+    "opts": [
+      "All countries use identical regulations for hiring and ending business activities",
+      "Outsourcing firms always have the same productivity as their contractors",
+      "National productivity remains unchanged throughout expansion and contraction cycles",
+      "Service outputs such as consulting and customer support are difficult to measure"
+    ],
+    "a": "Service outputs such as consulting and customer support are difficult to measure"
+  },
+  {
+    "q": "Which workplace activity has strong potential for automation using existing technology?",
+    "type": "mc",
+    "opts": [
+      "Routine physical work involving predictable and repetitive operating procedures",
+      "Every creative activity requiring cultural understanding and original artistic expression",
+      "Every responsibility requiring empathy, ethical judgment, and complex human relationships",
+      "All leadership decisions involving uncertain goals and conflicting stakeholder interests"
+    ],
+    "a": "Routine physical work involving predictable and repetitive operating procedures"
+  }
+]

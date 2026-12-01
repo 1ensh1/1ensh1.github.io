@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What is contingent work?",
+    "type": "mc",
+    "opts": [
+      "Employment without an explicit or implicit contract for long-term employment",
+      "Employment limited to citizens holding advanced degrees in technical fields",
+      "Employment transferring every human-resource responsibility directly to individual workers",
+      "Employment guaranteeing a permanent position until the worker voluntarily resigns"
+    ],
+    "a": "Employment without an explicit or implicit contract for long-term employment"
+  },
+  {
+    "q": "What is employee leasing?",
+    "type": "mc",
+    "opts": [
+      "Granting a temporary specialty-occupation visa to a qualified foreign worker",
+      "Sending technical work to employees located permanently in another country",
+      "Hiring one specialist through a digital marketplace for a single project",
+      "Transferring part or all of a workforce to another human-resource firm"
+    ],
+    "a": "Transferring part or all of a workforce to another human-resource firm"
+  },
+  {
+    "q": "What is a gig?",
+    "type": "mc",
+    "opts": [
+      "A single project or task performed on demand for specific payment",
+      "A legal complaint filed because workers were classified as independent contractors",
+      "A permanent position providing a regular salary and long-term employee benefits",
+      "A long-term agreement transferring business services to an outside organization"
+    ],
+    "a": "A single project or task performed on demand for specific payment"
+  },
+  {
+    "q": "What is an independent contractor?",
+    "type": "mc",
+    "opts": [
+      "A worker transferred permanently to a client after every leasing agreement ends",
+      "A worker guaranteed continuous employment and benefits through a permanent organizational position",
+      "A worker employed exclusively through a temporary specialty-occupation immigration visa",
+      "A worker providing services under terms established through a written or verbal agreement"
+    ],
+    "a": "A worker providing services under terms established through a written or verbal agreement"
+  },
+  {
+    "q": "What is a professional employer organization?",
+    "type": "mc",
+    "opts": [
+      "A business that co-employs client workers and manages human-resource functions",
+      "A government office that issues temporary visas for specialty occupations",
+      "A digital marketplace where contractors compete by bidding on posted projects",
+      "An offshore provider that performs every contracted service in another country"
+    ],
+    "a": "A business that co-employs client workers and manages human-resource functions"
+  },
+  {
+    "q": "A company’s technical staffing needs rise sharply for three months each year. Why might it hire contingent workers?",
+    "type": "mc",
+    "opts": [
+      "They allow staffing levels to adjust efficiently as temporary business needs change",
+      "They always develop stronger organizational commitment than permanent full-time employees",
+      "They eliminate all legal risks involving worker classification and employment practices",
+      "They guarantee permanent retention of every skill learned during project assignments"
+    ],
+    "a": "They allow staffing levels to adjust efficiently as temporary business needs change"
+  },
+  {
+    "q": "Which cost can an organization commonly reduce by hiring contingent workers?",
+    "type": "mc",
+    "opts": [
+      "Every payment associated with work performed by technical professionals",
+      "Employee benefits such as insurance, paid leave, and retirement contributions",
+      "Project expenses involving equipment, communication, supervision, and workspace requirements",
+      "Every legal expense arising from possible worker-misclassification disputes"
+    ],
+    "a": "Employee benefits such as insurance, paid leave, and retirement contributions"
+  },
+  {
+    "q": "What is a significant disadvantage of relying heavily on contingent workers?",
+    "type": "mc",
+    "opts": [
+      "They always require more internal training than newly hired permanent employees",
+      "They may show limited organizational commitment and leave with valuable knowledge",
+      "They must remain employed after every temporary project has been completed",
+      "They prevent organizations from responding quickly to changing market conditions"
+    ],
+    "a": "They may show limited organizational commitment and leave with valuable knowledge"
+  },
+  {
+    "q": "Which project is the strongest candidate for contingent staffing?",
+    "type": "mc",
+    "opts": [
+      "A recurring function requiring employees to retain critical organizational knowledge",
+      "A permanent operation involving strategies central to long-term competitive advantage",
+      "A temporary project requiring specialized skills unlikely to be needed afterward",
+      "A leadership role requiring continuous responsibility for permanent workforce development"
+    ],
+    "a": "A temporary project requiring specialized skills unlikely to be needed afterward"
+  },
+  {
+    "q": "Why should a firm hesitate before assigning strategic corporate processes to contingent workers?",
+    "type": "mc",
+    "opts": [
+      "Workers may later carry sensitive knowledge to another employer or competitor",
+      "Workers are legally prohibited from learning any client procedures during projects",
+      "Workers automatically gain ownership of every process they encounter while working",
+      "Workers must remain with the company after learning strategically important information"
+    ],
+    "a": "Workers may later carry sensitive knowledge to another employer or competitor"
+  },
+  {
+    "q": "Which applicant meets the basic occupational requirement for an H-1B visa?",
+    "type": "mc",
+    "opts": [
+      "A permanent resident seeking unrestricted employment with every United States employer",
+      "A specialty worker with a relevant bachelor's degree or equivalent experience",
+      "A contractor hired only to complete one task through a digital marketplace",
+      "A temporary worker performing any job without education or experience requirements"
+    ],
+    "a": "A specialty worker with a relevant bachelor's degree or equivalent experience"
+  },
+  {
+    "q": "What challenge may a company face when an H-1B worker reaches the visa limit without receiving a green card?",
+    "type": "mc",
+    "opts": [
+      "The company automatically receives permission to extend employment without any limit",
+      "The worker immediately becomes a permanent employee of the sponsoring organization",
+      "The company may lose a skilled worker without developing a permanent replacement",
+      "The worker must transfer every acquired skill to another employee before departure"
+    ],
+    "a": "The company may lose a skilled worker without developing a permanent replacement"
+  },
+  {
+    "q": "A company contracts another domestic organization to operate its data center for several years. What arrangement is this?",
+    "type": "mc",
+    "opts": [
+      "Outsourcing through a long-term service agreement with an outside specialist",
+      "Employee leasing through transfer of the company's entire technical workforce",
+      "Offshore outsourcing through workers performing services from another country",
+      "Gig work through one short task awarded using a digital marketplace"
+    ],
+    "a": "Outsourcing through a long-term service agreement with an outside specialist"
+  },
+  {
+    "q": "What distinguishes offshore outsourcing from other outsourcing arrangements?",
+    "type": "mc",
+    "opts": [
+      "The service provider's employees perform the contracted work in a foreign country",
+      "The contracted project always lasts less than one month from beginning to completion",
+      "The client company permanently hires every worker assigned by the service provider",
+      "The provider transfers all human-resource activities to the client company's managers"
+    ],
+    "a": "The service provider's employees perform the contracted work in a foreign country"
+  },
+  {
+    "q": "Which resource is important for successful offshore software development?",
+    "type": "mc",
+    "opts": [
+      "A staffing pool too small to respond when project requirements change",
+      "Supervisors without experience in the technologies required for the contracted project",
+      "A capable project manager who speaks the employer company's native language",
+      "A communication network that operates unreliably during normal project working hours"
+    ],
+    "a": "A capable project manager who speaks the employer company's native language"
+  },
+  {
+    "q": "An employee discovers a dangerous illegal practice inside the company. What should be done first?",
+    "type": "mc",
+    "opts": [
+      "Assess the seriousness and begin documenting relevant facts and events",
+      "Delete related records to prevent coworkers from discovering the possible violation",
+      "Resign immediately without considering internal reporting or experienced professional advice",
+      "Publish every allegation publicly before confirming whether the information is accurate"
+    ],
+    "a": "Assess the seriousness and begin documenting relevant facts and events"
+  },
+  {
+    "q": "After documenting wrongdoing, what is an appropriate next step when it is reasonably safe?",
+    "type": "mc",
+    "opts": [
+      "Attempt internal resolution and consider escalation through organizational channels",
+      "Destroy original evidence after creating an undocumented verbal summary",
+      "Confront suspected offenders privately without developing a careful action plan",
+      "Share confidential evidence with unrelated people through public social-media accounts"
+    ],
+    "a": "Attempt internal resolution and consider escalation through organizational channels"
+  },
+  {
+    "q": "What do whistle-blower protection laws generally allow employees to do?",
+    "type": "mc",
+    "opts": [
+      "Ignore filing deadlines without affecting the legal status of their complaint",
+      "Avoid all employment consequences even when knowingly making false accusations",
+      "Report unethical, illegal, unsafe, or policy-violating employer actions to authorities",
+      "Publish every confidential company record regardless of relevance to alleged wrongdoing"
+    ],
+    "a": "Report unethical, illegal, unsafe, or policy-violating employer actions to authorities"
+  },
+  {
+    "q": "Which activity demonstrates green computing?",
+    "type": "mc",
+    "opts": [
+      "Designing energy-efficient devices and safely recycling obsolete computing equipment",
+      "Operating every device continuously regardless of actual organizational computing needs",
+      "Replacing repairable equipment immediately without considering reuse or environmental impact",
+      "Increasing hazardous materials while discarding electronics through unsafe disposal methods"
+    ],
+    "a": "Designing energy-efficient devices and safely recycling obsolete computing equipment"
+  },
+  {
+    "q": "What organizational benefit can result from green-computing practices?",
+    "type": "mc",
+    "opts": [
+      "Higher power consumption and increased dependence on hazardous manufacturing materials",
+      "Mandatory replacement of all existing technology regardless of condition or efficiency",
+      "Lower equipment life-cycle costs and improved environmental or public relations outcomes",
+      "Guaranteed elimination of every environmental effect associated with information technology"
+    ],
+    "a": "Lower equipment life-cycle costs and improved environmental or public relations outcomes"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "q": "What is social media?",
+    "type": "mc",
+    "opts": [
+      "Network equipment that routes data without supporting user-created content",
+      "Private databases that prevent users from exchanging messages or media",
+      "Desktop software used only to prepare documents without online communication",
+      "Web-based channels that enable interaction and sharing within online communities"
+    ],
+    "a": "Web-based channels that enable interaction and sharing within online communities"
+  },
+  {
+    "q": "What is organic social-media marketing?",
+    "type": "mc",
+    "opts": [
+      "Building a community through platform tools, posts, and customer interaction",
+      "Paying external parties to distribute advertisements and sponsored messages",
+      "Encouraging individuals to forward promotional messages throughout their networks",
+      "Receiving exposure through mentions, ratings, reviews, and recommendations"
+    ],
+    "a": "Building a community through platform tools, posts, and customer interaction"
+  },
+  {
+    "q": "What is paid social-media marketing?",
+    "type": "mc",
+    "opts": [
+      "Building an audience by responding to comments without purchasing advertisements",
+      "Paying a third party to distribute advertisements or sponsored messages",
+      "Encouraging customers to pass a promotional message to other people",
+      "Receiving unpaid exposure from reviews, mentions, shares, and recommendations"
+    ],
+    "a": "Paying a third party to distribute advertisements or sponsored messages"
+  },
+  {
+    "q": "What is earned media?",
+    "type": "mc",
+    "opts": [
+      "Exposure created only through posts published on company-owned profile pages",
+      "Exposure gained through mentions, reviews, ratings, shares, and recommendations",
+      "Exposure produced by requiring employees to forward every promotional message",
+      "Exposure purchased through display advertisements and sponsored social-media messages"
+    ],
+    "a": "Exposure gained through mentions, reviews, ratings, shares, and recommendations"
+  },
+  {
+    "q": "What is cyberstalking?",
+    "type": "mc",
+    "opts": [
+      "A persistent pattern of unwanted online pursuit that causes fear or distress",
+      "A single product complaint posted respectfully on a company's public page",
+      "A professional profile created to communicate qualifications to potential employers",
+      "A paid advertisement delivered to users based on selected audience characteristics"
+    ],
+    "a": "A persistent pattern of unwanted online pursuit that causes fear or distress"
+  },
+  {
+    "q": "A business wants customers to comment on products and receive updates about promotions. Which action is most suitable?",
+    "type": "mc",
+    "opts": [
+      "Disable all profile interactions and publish information through private offline documents",
+      "Use a static internal database that customers cannot access through the Internet",
+      "Remove product information and prevent customers from sharing opinions or experiences",
+      "Create a social-media page that supports follows, comments, and customer reviews"
+    ],
+    "a": "Create a social-media page that supports follows, comments, and customer reviews"
+  },
+  {
+    "q": "Which platform is most appropriate for developing professional contacts with clients and employers?",
+    "type": "mc",
+    "opts": [
+      "Snapchat because it automatically provides complete verified employment histories",
+      "LinkedIn because it focuses on professional identities and organizational relationships",
+      "YouTube because every uploaded video functions as an official job application",
+      "Tumblr because it prevents organizations from reviewing publicly shared information"
+    ],
+    "a": "LinkedIn because it focuses on professional identities and organizational relationships"
+  },
+  {
+    "q": "What are the two primary objectives of social-media marketers?",
+    "type": "mc",
+    "opts": [
+      "Raise brand awareness and drive website traffic that increases sales",
+      "Eliminate customer feedback and prevent users from sharing product information",
+      "Replace every sales channel and guarantee immediate revenue from advertisements",
+      "Collect private information and publish it without customer knowledge or consent"
+    ],
+    "a": "Raise brand awareness and drive website traffic that increases sales"
+  },
+  {
+    "q": "A company asks followers to share a promotional video with friends. Which strategy is being used?",
+    "type": "mc",
+    "opts": [
+      "Viral marketing based on individuals passing promotional messages to others",
+      "Cyber harassment based on repeated messages causing substantial emotional distress",
+      "Organic recruiting based on evaluating information posted by job candidates",
+      "Social shopping based on collecting product images within personal profile pages"
+    ],
+    "a": "Viral marketing based on individuals passing promotional messages to others"
+  },
+  {
+    "q": "Why should job applicants review their public social-media presence?",
+    "type": "mc",
+    "opts": [
+      "Deleting one photograph prevents employers from reviewing any other online information",
+      "Employers are legally required to hire everyone with a social-media account",
+      "Employers may examine public posts and form impressions about candidates",
+      "Public profiles guarantee that personal information cannot influence hiring decisions"
+    ],
+    "a": "Employers may examine public posts and form impressions about candidates"
+  },
+  {
+    "q": "A customer posts a product problem and expects a prompt company response. What should the organization do?",
+    "type": "mc",
+    "opts": [
+      "Monitor its social channels and provide timely assistance to the customer",
+      "Ignore the message because social media cannot support customer-service activities",
+      "Require the customer to repost the issue using several unrelated platforms",
+      "Delete every complaint before determining whether the reported problem is valid"
+    ],
+    "a": "Monitor its social channels and provide timely assistance to the customer"
+  },
+  {
+    "q": "Why do consumers use social-shopping platforms when faced with many product choices?",
+    "type": "mc",
+    "opts": [
+      "They expect other users to guarantee the quality of every available item",
+      "They seek recommendations and shared information that reduce choice overload",
+      "They need to prevent companies from displaying photographs or product details",
+      "They want platforms to remove every alternative except one selected product"
+    ],
+    "a": "They seek recommendations and shared information that reduce choice overload"
+  },
+  {
+    "q": "Which behavior is an example of cyber harassment?",
+    "type": "mc",
+    "opts": [
+      "Repeated insulting electronic messages that cause substantial emotional distress",
+      "One respectful disagreement about a publicly discussed social or political issue",
+      "A company response providing instructions for resolving a customer's product problem",
+      "A professional message requesting permission to connect through an online network"
+    ],
+    "a": "Repeated insulting electronic messages that cause substantial emotional distress"
+  },
+  {
+    "q": "Which password practice best reduces the risk of compromised social-media accounts?",
+    "type": "mc",
+    "opts": [
+      "Use one short password across email, banking, and social networking accounts",
+      "Share account passwords with friends who can monitor unusual online activity",
+      "Keep the original password after ending a relationship with an intimate partner",
+      "Use a strong and unique password for every social networking site"
+    ],
+    "a": "Use a strong and unique password for every social networking site"
+  },
+  {
+    "q": "Which profile setting best limits unintended disclosure of personal information?",
+    "type": "mc",
+    "opts": [
+      "Accept every friend request before checking whether the sender is known",
+      "Share necessary information only with selected and trusted account contacts",
+      "Allow online quizzes to collect personal information from the complete profile",
+      "Make contact information and live location updates visible to the public"
+    ],
+    "a": "Share necessary information only with selected and trusted account contacts"
+  },
+  {
+    "q": "Which post creates the greatest personal-safety risk?",
+    "type": "mc",
+    "opts": [
+      "A live update revealing the user's current location and planned activities",
+      "A general comment about a movie without identifying any personal location",
+      "A public article discussing safe methods for configuring account privacy settings",
+      "A product review describing performance without including personal contact details"
+    ],
+    "a": "A live update revealing the user's current location and planned activities"
+  },
+  {
+    "q": "What should a victim do when documenting cyberstalking?",
+    "type": "mc",
+    "opts": [
+      "Meet the suspected stalker privately to discuss and resolve the behavior",
+      "Preserve evidence and record each instance of unwanted abusive contact",
+      "Delete every message immediately before saving dates, screenshots, or account details",
+      "Publish account passwords so other users can investigate the situation independently"
+    ],
+    "a": "Preserve evidence and record each instance of unwanted abusive contact"
+  },
+  {
+    "q": "Why should a cyberstalking victim avoid meeting the stalker?",
+    "type": "mc",
+    "opts": [
+      "A meeting prevents platforms from enforcing their published terms of use",
+      "A meeting automatically erases every record needed for a later investigation",
+      "A meeting transfers ownership of the victim's social networking accounts",
+      "A meeting can create additional danger and should not be used for resolution"
+    ],
+    "a": "A meeting can create additional danger and should not be used for resolution"
+  },
+  {
+    "q": "What may a social-media platform do when users upload material that violates its policies?",
+    "type": "mc",
+    "opts": [
+      "Prevent affected users from reporting content that may violate published policies",
+      "Guarantee permanent publication regardless of applicable terms or content standards",
+      "Transfer ownership of every uploaded item to another randomly selected user",
+      "Delete the prohibited material and terminate accounts that violate platform rules"
+    ],
+    "a": "Delete the prohibited material and terminate accounts that violate platform rules"
+  },
+  {
+    "q": "Which statement about employee speech in a private company is accurate?",
+    "type": "mc",
+    "opts": [
+      "The First Amendment guarantees employees immunity from consequences for every online statement",
+      "The First Amendment requires private companies to publish all employee social-media posts",
+      "The First Amendment limits government interference but not every private-employer restriction",
+      "The First Amendment prevents private employers from enforcing any workplace communication policy"
+    ],
+    "a": "The First Amendment limits government interference but not every private-employer restriction"
+  }
+]

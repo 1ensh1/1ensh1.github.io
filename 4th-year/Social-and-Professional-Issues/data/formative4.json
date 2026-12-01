@@ -1,0 +1,222 @@
+[
+  {
+    "q": "Which statement best describes privacy?",
+    "type": "mc",
+    "opts": [
+      "Complete freedom from every form of digital data collection",
+      "The automatic publication of records collected about a person",
+      "The ability to control personal information and disclose it selectively",
+      "A uniform condition with identical boundaries for every individual"
+    ],
+    "a": "The ability to control personal information and disclose it selectively"
+  },
+  {
+    "q": "Which protection does the Fourth Amendment provide?",
+    "type": "mc",
+    "opts": [
+      "Permission to send commercial messages with misleading header information",
+      "Protection against unreasonable searches and seizures by government authorities",
+      "Complete anonymity when using devices supplied by an employer",
+      "Guaranteed public access to records maintained by government agencies"
+    ],
+    "a": "Protection against unreasonable searches and seizures by government authorities"
+  },
+  {
+    "q": "What does the CAN-SPAM Act prohibit?",
+    "type": "mc",
+    "opts": [
+      "Promotional emails sent by businesses to their potential customers",
+      "Consumer requests to leave future commercial electronic mailing lists",
+      "Spam-filtering tools used to block unwanted electronic messages",
+      "Commercial emails containing false or misleading header information"
+    ],
+    "a": "Commercial emails containing false or misleading header information"
+  },
+  {
+    "q": "Which law regulates how credit-reporting bureaus collect, store, and use credit information?",
+    "type": "mc",
+    "opts": [
+      "Freedom of Information Act",
+      "Communications Assistance for Law Enforcement Act",
+      "Children's Online Privacy Protection Act",
+      "Fair Credit Reporting Act"
+    ],
+    "a": "Fair Credit Reporting Act"
+  },
+  {
+    "q": "What does the Right to Financial Privacy Act primarily protect?",
+    "type": "mc",
+    "opts": [
+      "Public websites from restrictions on displaying private banking records",
+      "Customer financial records from unauthorized scrutiny by federal agencies",
+      "Commercial email senders from filters installed by account holders",
+      "Financial institutions from complaints submitted by dissatisfied banking customers"
+    ],
+    "a": "Customer financial records from unauthorized scrutiny by federal agencies"
+  },
+  {
+    "q": "Which Gramm-Leach-Bliley Act rule requires a financial institution to document its data-security plan?",
+    "type": "mc",
+    "opts": [
+      "Financial Privacy Rule",
+      "Pretexting Rule",
+      "Disclosure Rule",
+      "Safeguards Rule"
+    ],
+    "a": "Safeguards Rule"
+  },
+  {
+    "q": "A criminal impersonates an account holder to obtain private banking information. Which GLBA rule directly addresses this conduct?",
+    "type": "mc",
+    "opts": [
+      "Pretexting Rule",
+      "Portability Rule",
+      "Safeguards Rule",
+      "Financial Privacy Rule"
+    ],
+    "a": "Pretexting Rule"
+  },
+  {
+    "q": "What consumer benefit is provided by the Fair and Accurate Credit Transactions Act?",
+    "type": "mc",
+    "opts": [
+      "Permanent exemption from fees charged for electronic banking services",
+      "One free copy of a personal credit report each year",
+      "Unlimited access to another consumer's complete credit history",
+      "Automatic deletion of every unfavorable item in credit records"
+    ],
+    "a": "One free copy of a personal credit report each year"
+  },
+  {
+    "q": "Which law addresses health-insurance portability, healthcare fraud reduction, and administrative simplification",
+    "type": "mc",
+    "opts": [
+      "COPPA",
+      "HIPAA",
+      "FOIA",
+      "FERPA"
+    ],
+    "a": "HIPAA"
+  },
+  {
+    "q": "Which law assigns parents certain rights regarding their children's educational records?",
+    "type": "mc",
+    "opts": [
+      "GLBA",
+      "FERPA",
+      "CALEA",
+      "FISA"
+    ],
+    "a": "FERPA"
+  },
+  {
+    "q": "A website directed at children wants to collect personal information from a 12-year-old. What must it obtain first?",
+    "type": "mc",
+    "opts": [
+      "A valid search warrant issued by an appropriate court",
+      "Written approval from the website's Internet service provider",
+      "Verifiable consent from the child's parent or legal guardian",
+      "Written permission from the child's teachers and classmates"
+    ],
+    "a": "Verifiable consent from the child's parent or legal guardian"
+  },
+  {
+    "q": "Which law regulates interception of wire and oral communications under strict limitations?",
+    "type": "mc",
+    "opts": [
+      "Uniform Trade Secrets Act",
+      "Wiretap Act",
+      "Fair Credit Reporting Act",
+      "Freedom of Information Act"
+    ],
+    "a": "Wiretap Act"
+  },
+  {
+    "q": "What is the role of the FISA Court",
+    "type": "mc",
+    "opts": [
+      "Review applications requesting authorization for qualifying electronic surveillance",
+      "Audit spam-filtering systems operated by large commercial organizations",
+      "Approve social-media accounts created for children under thirteen years",
+      "Resolve disputes involving inaccurate information in consumer credit reports"
+    ],
+    "a": "Review applications requesting authorization for qualifying electronic surveillance"
+  },
+  {
+    "q": "Which type of information is protected by the Electronic Communications Privacy Act",
+    "type": "mc",
+    "opts": [
+      "Financial statements maintained only as paper records by banks",
+      "Printed documents stored inside locked physical filing cabinets",
+      "Public information posted openly on organizational social-media accounts",
+      "Electronic communications during transmission and while held in storage"
+    ],
+    "a": "Electronic communications during transmission and while held in storage"
+  },
+  {
+    "q": "What does CALEA require telecommunications providers to do?",
+    "type": "mc",
+    "opts": [
+      "Build interception capabilities usable after investigators obtain proper authorization",
+      "Block international communications that enter domestic telecommunications networks",
+      "Delete stored communication logs immediately after each customer session",
+      "Publish customer call histories through publicly accessible online databases"
+    ],
+    "a": "Build interception capabilities usable after investigators obtain proper authorization"
+  },
+  {
+    "q": "What is a central goal of fair information practices?",
+    "type": "mc",
+    "opts": [
+      "Encourage unrestricted collection and permanent storage of personal information",
+      "Eliminate individual access to records maintained about them",
+      "Require organizations to publish confidential records for public inspection",
+      "Prevent inaccurate, unlawful, or unauthorized handling of personal information"
+    ],
+    "a": "Prevent inaccurate, unlawful, or unauthorized handling of personal information"
+  },
+  {
+    "q": "Which regulation strengthens data protection for individuals in the European Union?",
+    "type": "mc",
+    "opts": [
+      "USA PATRIOT Act",
+      "GDPR",
+      "Wiretap Act",
+      "CAN-SPAM Act"
+    ],
+    "a": "GDPR"
+  },
+  {
+    "q": "What is electronic discovery?",
+    "type": "mc",
+    "opts": [
+      "Collecting and producing electronically stored information for legal proceedings",
+      "Automatically deleting electronic messages after a predetermined retention period",
+      "Using social-media information to develop targeted advertising campaigns",
+      "Intercepting telephone conversations without obtaining appropriate legal authorization"
+    ],
+    "a": "Collecting and producing electronically stored information for legal proceedings"
+  },
+  {
+    "q": "An employee uses company Internet access to shop online during work hours. This behavior is called:",
+    "type": "mc",
+    "opts": [
+      "Cyberloafing",
+      "Computer matching",
+      "Consumer profiling",
+      "Predictive coding"
+    ],
+    "a": "Cyberloafing"
+  },
+  {
+    "q": "What does a vehicle event data recorder capture?",
+    "type": "mc",
+    "opts": [
+      "Financial information belonging to the registered owner of a vehicle",
+      "Vehicle and occupant data surrounding a sufficiently serious crash",
+      "Passenger conversations recorded throughout the entire life of a vehicle",
+      "Location histories for every vehicle traveling within the surrounding area"
+    ],
+    "a": "Vehicle and occupant data surrounding a sufficiently serious crash"
+  }
+]

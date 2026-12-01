@@ -1,0 +1,222 @@
+[
+  {
+    "q": "Which characteristic is essential to a profession?",
+    "type": "mc",
+    "opts": [
+      "Routine work learned only through observation",
+      "Specialized knowledge and long, intensive academic preparation",
+      "Employment by a government agency",
+      "Membership in a labor union"
+    ],
+    "a": "Specialized knowledge and long, intensive academic preparation"
+  },
+  {
+    "q": "Why are IT workers generally not recognized as professionals from a legal perspective?",
+    "type": "mc",
+    "opts": [
+      "They are not licensed by state or federal government",
+      "They cannot join professional organizations",
+      "They do not use specialized knowledge",
+      "They never sign employment contracts"
+    ],
+    "a": "They are not licensed by state or federal government"
+  },
+  {
+    "q": "An employee reports that a system is being used in a dangerous and illegal way that threatens the public. This action is best described as:",
+    "type": "mc",
+    "opts": [
+      "Recertification",
+      "Misrepresentation",
+      "Whistle-blowing",
+      "Certification"
+    ],
+    "a": "Whistle-blowing"
+  },
+  {
+    "q": "Which situation most clearly involves a trade secret?",
+    "type": "mc",
+    "opts": [
+      "A product manual posted on the company website",
+      "A published annual report",
+      "A public job advertisement",
+      "A confidential business process that the company actively protects"
+    ],
+    "a": "A confidential business process that the company actively protects"
+  },
+  {
+    "q": "An IT consultant knowingly gives a client an incomplete statement about a material project fact, leading the client to sign a contract. What issue is involved?",
+    "type": "mc",
+    "opts": [
+      "Acceptable use",
+      "Software piracy",
+      "Misrepresentation",
+      "Recertification"
+    ],
+    "a": "Misrepresentation"
+  },
+  {
+    "q": "Which event constitutes a breach of contract?",
+    "type": "mc",
+    "opts": [
+      "A supplier offers several product options",
+      "One party fails to meet agreed contractual terms",
+      "A client asks for a progress report",
+      "An employee joins a professional organization"
+    ],
+    "a": "One party fails to meet agreed contractual terms"
+  },
+  {
+    "q": "A supplier gives an expensive personal favor to an IT manager specifically to gain a purchasing advantage. This is:",
+    "type": "mc",
+    "opts": [
+      "A bribe",
+      "A code of ethics",
+      "A professional certification",
+      "A trade secret"
+    ],
+    "a": "A bribe"
+  },
+  {
+    "q": "Which action best fulfills an IT professional's duty toward IT users? Ask AI",
+    "type": "mc",
+    "opts": [
+      "Limit user involvement in requirements",
+      "Recommend the most expensive product",
+      "Allow users to decide all security rules",
+      "Understand user needs and capabilities and deliver suitable services"
+    ],
+    "a": "Understand user needs and capabilities and deliver suitable services"
+  },
+  {
+    "q": "Effective workplace communication occurs when:",
+    "type": "mc",
+    "opts": [
+      "Communication is always formal",
+      "Employees avoid giving feedback",
+      "A message is sent and received accurately",
+      "Only managers send messages"
+    ],
+    "a": "A message is sent and received accurately"
+  },
+  {
+    "q": "Which practice most directly supports two-way professional communication?",
+    "type": "mc",
+    "opts": [
+      "Replacing check-ins with annual reports",
+      "Using only written announcements",
+      "Inviting feedback and practicing active listening",
+      "Discouraging questions after meetings"
+    ],
+    "a": "Inviting feedback and practicing active listening"
+  },
+  {
+    "q": "What are the two main parts of a professional organization's code of ethics?",
+    "type": "mc",
+    "opts": [
+      "Organizational aspirations and rules/principles for members",
+      "Salary levels and promotion rules",
+      "Client lists and supplier contracts",
+      "Technical standards and licensing fees"
+    ],
+    "a": "Organizational aspirations and rules/principles for members"
+  },
+  {
+    "q": "Which is a benefit of a professional code of ethics?",
+    "type": "mc",
+    "opts": [
+      "It replaces all government laws",
+      "It guarantees error-free work",
+      "It eliminates the need for experience",
+      "It provides a benchmark for evaluating conduct"
+    ],
+    "a": "It provides a benchmark for evaluating conduct"
+  },
+  {
+    "q": "Which statement about IT certification is most accurate?",
+    "type": "mc",
+    "opts": [
+      "Certification is always issued by government",
+      "Certification indicates skills or knowledge recognized by a certifying organization",
+      "Certification guarantees excellent job performance",
+      "Certification is a substitute for experience"
+    ],
+    "a": "Certification indicates skills or knowledge recognized by a certifying organization"
+  },
+  {
+    "q": "How do industry-association certifications generally differ from vendor certifications?",
+    "type": "mc",
+    "opts": [
+      "They never require renewal",
+      "They require no assessment",
+      "They often require experience and a broader perspective",
+      "They apply only to hardware products"
+    ],
+    "a": "They often require experience and a broader perspective"
+  },
+  {
+    "q": "A software engineer works internally for one organization without making final public-release decisions. Which concept may allow practice without a license?",
+    "type": "mc",
+    "opts": [
+      "Industrial exemption",
+      "Public-domain exception",
+      "Trade-secret waiver",
+      "Fair-use clause"
+    ],
+    "a": "Industrial exemption"
+  },
+  {
+    "q": "A professional fails to act as a reasonable, careful person would under the same circumstances, causing harm. This is a breach of:",
+    "type": "mc",
+    "opts": [
+      "Vendor certification",
+      "Duty of care",
+      "Software licensing",
+      "Workplace communication"
+    ],
+    "a": "Duty of care"
+  },
+  {
+    "q": "Which employee action is an example of software piracy?",
+    "type": "mc",
+    "opts": [
+      "Reporting a software defect",
+      "Using licensed software at the office",
+      "Installing an approved security update",
+      "Copying workplace software for unauthorized use at home"
+    ],
+    "a": "Copying workplace software for unauthorized use at home"
+  },
+  {
+    "q": "Which item is an example of private employee data?",
+    "type": "mc",
+    "opts": [
+      "A published software manual",
+      "A company's public mailing address",
+      "An employee's health record",
+      "A publicly released product brochure"
+    ],
+    "a": "An employee's health record"
+  },
+  {
+    "q": "Which set correctly lists the five key elements of an effective acceptable use policy (AUP)?",
+    "type": "mc",
+    "opts": [
+      "Purpose, scope, policy, compliance, and sanctions",
+      "Planning, coding, testing, deployment, and maintenance",
+      "Hardware, software, passwords, vendors, and clients",
+      "Mission, budget, staffing, training, and audit"
+    ],
+    "a": "Purpose, scope, policy, compliance, and sanctions"
+  },
+  {
+    "q": "What is the primary role of a corporate firewall?",
+    "type": "mc",
+    "opts": [
+      "Certify employees' technical skills",
+      "Guarantee that confidential data can never be disclosed",
+      "Replace all acceptable-use policies",
+      "Serve as a first line of defense and limit network access according to policy"
+    ],
+    "a": "Serve as a first line of defense and limit network access according to policy"
+  }
+]

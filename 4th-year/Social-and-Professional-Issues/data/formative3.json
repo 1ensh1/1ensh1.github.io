@@ -1,0 +1,222 @@
+[
+  {
+    "q": "Which statement best defines intellectual property",
+    "type": "mc",
+    "opts": [
+      "Any physical equipment owned by an organization",
+      "Works of the mind that are created or owned by a person or group",
+      "Only inventions registered with the government",
+      "Information that must always be available to the public"
+    ],
+    "a": "Works of the mind that are created or owned by a person or group"
+  },
+  {
+    "q": "Which type of protection is most appropriate for an original novel",
+    "type": "mc",
+    "opts": [
+      "Copyright",
+      "Trade secret",
+      "Utility patent",
+      "Design patent"
+    ],
+    "a": "Copyright"
+  },
+  {
+    "q": "Which type of intellectual-property law primarily protects inventions?",
+    "type": "mc",
+    "opts": [
+      "Copyright law",
+      "Contract law",
+      "Patent law",
+      "Defamation law"
+    ],
+    "a": "Patent law"
+  },
+  {
+    "q": "When does copyright infringement generally occur",
+    "type": "mc",
+    "opts": [
+      "A reader purchases a lawful copy of a book",
+      "Someone copies a substantial and material part of a protected work without permission",
+      "Someone independently creates a similar idea",
+      "A creator registers an original work"
+    ],
+    "a": "Someone copies a substantial and material part of a protected work without permission"
+  },
+  {
+    "q": "Which exclusive right is granted to a copyright owner",
+    "type": "mc",
+    "opts": [
+      "The right to prevent all criticism of the work",
+      "The right to avoid all licensing requirements",
+      "The right to own every similar idea",
+      "The right to distribute, display, perform, reproduce, or create derivative works"
+    ],
+    "a": "The right to distribute, display, perform, reproduce, or create derivative works"
+  },
+  {
+    "q": "What was created by the PRO-IP Act of 2008?",
+    "type": "mc",
+    "opts": [
+      "The World Trade Organization",
+      "The first open-source software license",
+      "The Uniform Trade Secrets Act",
+      "The Intellectual Property Enforcement Coordinator position"
+    ],
+    "a": "The Intellectual Property Enforcement Coordinator position"
+  },
+  {
+    "q": "What is the focus of the Computer Hacking and Intellectual Property program?",
+    "type": "mc",
+    "opts": [
+      "Training federal prosecutors to address computer and intellectual-property crimes",
+      "Approving international trade agreements",
+      "Registering every software copyright",
+      "Developing open-source operating systems"
+    ],
+    "a": "Training federal prosecutors to address computer and intellectual-property crimes"
+  },
+  {
+    "q": "Why should an organization consult an expert before using intellectual property internationally?",
+    "type": "mc",
+    "opts": [
+      "International use automatically cancels copyright",
+      "All countries prohibit software exports",
+      "Copyright protection varies greatly among countries",
+      "Only governments may own intellectual property abroad"
+    ],
+    "a": "Copyright protection varies greatly among countries"
+  },
+  {
+    "q": "What is a primary goal of the World Intellectual Property Organization?",
+    "type": "mc",
+    "opts": [
+      "To require all software to be open source",
+      "To regulate Internet connection speeds",
+      "To stimulate innovation and creativity through intellectual property",
+      "To eliminate patents from international trade"
+    ],
+    "a": "To stimulate innovation and creativity through intellectual property"
+  },
+  {
+    "q": "Which DMCA provision can limit a website operator's copyright liability when users post content?",
+    "type": "mc",
+    "opts": [
+      "Maintenance fees",
+      "Safe-harbor provisions",
+      "Trade-secret waivers",
+      "Patent exclusions"
+    ],
+    "a": "Safe-harbor provisions"
+  },
+  {
+    "q": "A technician copies a computer program only as necessary to repair its owner's computer. Which DMCA section addresses this activity?",
+    "type": "mc",
+    "opts": [
+      "WIPO Performances and Phonograms Treaty",
+      "Vessel Hull Design Protection Act",
+      "Computer Maintenance Competition Assurance Act",
+      "Online Copyright Infringement Liability Limitation Act"
+    ],
+    "a": "Computer Maintenance Competition Assurance Act"
+  },
+  {
+    "q": "What does a utility patent generally protect?",
+    "type": "mc",
+    "opts": [
+      "Only the ornamental appearance of a manufactured article",
+      "A new and useful process, machine, manufacture, or composition of matter",
+      "Any unpublished business information",
+      "Every original written work"
+    ],
+    "a": "A new and useful process, machine, manufacture, or composition of matter"
+  },
+  {
+    "q": "What does a design patent protect?",
+    "type": "mc",
+    "opts": [
+      "A new, original, and ornamental design applied to an article of manufacture",
+      "A company's customer database",
+      "A confidential manufacturing formula",
+      "The source code of every software application"
+    ],
+    "a": "A new, original, and ornamental design applied to an article of manufacture"
+  },
+  {
+    "q": "Which characteristic is required for information to qualify as a trade secret?",
+    "type": "mc",
+    "opts": [
+      "It must be published in a patent application",
+      "It must be registered as a copyright",
+      "It must be kept confidential and provide business value",
+      "It must be widely known to the public"
+    ],
+    "a": "It must be kept confidential and provide business value"
+  },
+  {
+    "q": "A student copies paragraphs from a website into a paper without quotation marks or citation. This is:",
+    "type": "mc",
+    "opts": [
+      "Reverse engineering",
+      "Fair use",
+      "Competitive intelligence",
+      "Plagiarism"
+    ],
+    "a": "Plagiarism"
+  },
+  {
+    "q": "Which teaching practice can reduce the likelihood of student plagiarism?",
+    "type": "mc",
+    "opts": [
+      "Requiring portions of a major assignment throughout the term",
+      "Assigning every major paper at the end of the term",
+      "Avoiding instruction about proper citation",
+      "Prohibiting students from using all online databases"
+    ],
+    "a": "Requiring portions of a major assignment throughout the term"
+  },
+  {
+    "q": "What is reverse engineering?",
+    "type": "mc",
+    "opts": [
+      "Registering a trademark in another country",
+      "Publishing confidential source code",
+      "Destroying a product so competitors cannot use it",
+      "Taking something apart to understand, copy, or improve it"
+    ],
+    "a": "Taking something apart to understand, copy, or improve it"
+  },
+  {
+    "q": "Why might an organization use reverse engineering during a database migration?",
+    "type": "mc",
+    "opts": [
+      "To eliminate the need for testing",
+      "To prevent all employees from accessing the database",
+      "To recover an application's design and generate code for the new database platform",
+      "To convert proprietary information into a trademark"
+    ],
+    "a": "To recover an application's design and generate code for the new database platform"
+  },
+  {
+    "q": "Which statement best describes open-source software?",
+    "type": "mc",
+    "opts": [
+      "Its source code is available for use or modification under its applicable terms",
+      "It can never be used by commercial organizations",
+      "Its source code must remain secret",
+      "It always requires users to pay a per-device fee"
+    ],
+    "a": "Its source code is available for use or modification under its applicable terms"
+  },
+  {
+    "q": "A person registers a domain name matching a famous company and plans to sell it to that company for a large amount. This practice is:",
+    "type": "mc",
+    "opts": [
+      "Copyright registration",
+      "Reverse engineering",
+      "Cybersquatting",
+      "Competitive intelligence"
+    ],
+    "a": "Cybersquatting"
+  }
+]

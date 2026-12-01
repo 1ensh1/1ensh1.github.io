@@ -1,0 +1,552 @@
+[
+  {
+    "q": "What commonly causes hardware failure over time?",
+    "type": "mc",
+    "opts": [
+      "Insufficient documentation of software procedures",
+      "Changing interpretations of technical requirements",
+      "Miscommunication between developers and end users",
+      "Physical deterioration of hardware components"
+    ],
+    "a": "Physical deterioration of hardware components"
+  },
+  {
+    "q": "Which pattern commonly represents hardware reliability over its lifetime?",
+    "type": "mc",
+    "opts": [
+      "A circular pattern of repeated system upgrades",
+      "A bathtub-shaped pattern of changing failure rates",
+      "A straight-line pattern of constant software defects",
+      "A random pattern unrelated to operating conditions"
+    ],
+    "a": "A bathtub-shaped pattern of changing failure rates"
+  },
+  {
+    "q": "Which is one general way to measure reliability failures?",
+    "type": "mc",
+    "opts": [
+      "Recording the time interval between successive failures",
+      "Measuring the number of approved design requirements",
+      "Counting users who complete security awareness training",
+      "Comparing project costs with planned development budgets"
+    ],
+    "a": "Recording the time interval between successive failures"
+  },
+  {
+    "q": "When does place become a digital communication barrier?",
+    "type": "mc",
+    "opts": [
+      "People disagree because they hold different personal values",
+      "People cannot access media because of physical disabilities",
+      "People are contacted through channels they do not use",
+      "People interpret familiar words using different technical meanings"
+    ],
+    "a": "People are contacted through channels they do not use"
+  },
+  {
+    "q": "Why are emotional meanings often misunderstood in digital messages?",
+    "type": "mc",
+    "opts": [
+      "Digital messages frequently come from sources without credible evidence",
+      "Digital messages are usually delivered through inaccessible visual formats",
+      "Digital messages always contain unfamiliar technical words and symbols",
+      "Digital messages often lack tone and nonverbal communication cues"
+    ],
+    "a": "Digital messages often lack tone and nonverbal communication cues"
+  },
+  {
+    "q": "Which problem most directly illustrates an identity barrier?",
+    "type": "mc",
+    "opts": [
+      "A video lacks captions needed by hearing-impaired viewers",
+      "A technical word carries different meanings for two groups",
+      "A person's identity causes ideas to be misrepresented",
+      "A recipient ignores messages because of information overload"
+    ],
+    "a": "A person's identity causes ideas to be misrepresented"
+  },
+  {
+    "q": "Which situation is primarily a semantic communication barrier?",
+    "type": "mc",
+    "opts": [
+      "A remote employee lacks access to the selected communication channel",
+      "Two teams interpret the same technical term differently",
+      "A reader distrusts a message posted by an unknown author",
+      "A tired employee overlooks an important security announcement"
+    ],
+    "a": "Two teams interpret the same technical term differently"
+  },
+  {
+    "q": "What is the goal of addressing accessibility barriers?",
+    "type": "mc",
+    "opts": [
+      "Ensure people of all abilities can understand digital information",
+      "Ensure recipients trust both the message and messenger",
+      "Ensure every employee uses the same communication platform",
+      "Ensure every message contains formal technical terminology"
+    ],
+    "a": "Ensure people of all abilities can understand digital information"
+  },
+  {
+    "q": "Which situation best represents an attention barrier?",
+    "type": "mc",
+    "opts": [
+      "An unknown source causes readers to question the message",
+      "Information overload leaves a reader unable to focus",
+      "Different dialects cause readers to interpret words differently",
+      "Missing captions prevent viewers from understanding a video"
+    ],
+    "a": "Information overload leaves a reader unable to focus"
+  },
+  {
+    "q": "What creates a credibility barrier in digital communication?",
+    "type": "mc",
+    "opts": [
+      "Recipients distrust the message or its source",
+      "Recipients lack the technology required for access",
+      "Recipients use different meanings for familiar words",
+      "Recipients become distracted by competing information"
+    ],
+    "a": "Recipients distrust the message or its source"
+  },
+  {
+    "q": "Which action directly protects files from device failure?",
+    "type": "mc",
+    "opts": [
+      "Conducting peer review of professional research",
+      "Maintaining regular backups on separate storage",
+      "Limiting changes to approved project requirements",
+      "Using concise language in digital communication"
+    ],
+    "a": "Maintaining regular backups on separate storage"
+  },
+  {
+    "q": "What has become a more frequent source of safety-critical system failure?",
+    "type": "mc",
+    "opts": [
+      "Changes in professional education and certification standards",
+      "Shortages of external storage and cloud capacity",
+      "System design and end-user interaction problems",
+      "Physical deterioration of individual hardware components"
+    ],
+    "a": "System design and end-user interaction problems"
+  },
+  {
+    "q": "What characterizes solid software requirements?",
+    "type": "mc",
+    "opts": [
+      "They are flexible, informal, optional, and developer controlled",
+      "They are complete, testable, attainable, and agreed upon",
+      "They are inexpensive, rapid, automated, and customer controlled",
+      "They are brief, confidential, technical, and permanently fixed"
+    ],
+    "a": "They are complete, testable, attainable, and agreed upon"
+  },
+  {
+    "q": "What should a realistic software schedule include?",
+    "type": "mc",
+    "opts": [
+      "Time for marketing while postponing requirements and design",
+      "Time for deployment while eliminating inspections and reviews",
+      "Time for planning, testing, fixes, changes, and documentation",
+      "Time for coding while excluding retesting and documentation"
+    ],
+    "a": "Time for planning, testing, fixes, changes, and documentation"
+  },
+  {
+    "q": "Which testing practice supports safer software development?",
+    "type": "mc",
+    "opts": [
+      "Stop testing after the first successful execution of code",
+      "Begin testing early and retest after every correction",
+      "Delay testing until all components have entered production",
+      "Test only the features specifically requested by management"
+    ],
+    "a": "Begin testing early and retest after every correction"
+  },
+  {
+    "q": "How should a team respond to excessive requirement changes?",
+    "type": "mc",
+    "opts": [
+      "Reject communication with users after development work begins",
+      "Explain consequences and defend initial requirements when feasible",
+      "Accept every addition without revising schedule or project cost",
+      "Remove original requirements before evaluating requested additions"
+    ],
+    "a": "Explain consequences and defend initial requirements when feasible"
+  },
+  {
+    "q": "Which practice improves communication during software development?",
+    "type": "mc",
+    "opts": [
+      "Use walkthroughs, inspections, groupware, and tracking tools",
+      "Limit progress information to individual developers and managers",
+      "Avoid collaborative tools until the system reaches production",
+      "Replace documented changes with informal verbal agreements"
+    ],
+    "a": "Use walkthroughs, inspections, groupware, and tracking tools"
+  },
+  {
+    "q": "Why should users participate in system design and testing?",
+    "type": "mc",
+    "opts": [
+      "Their participation helps produce safe and useful systems",
+      "Their participation transfers all legal liability to end users",
+      "Their participation guarantees every requirement remains unchanged",
+      "Their participation eliminates the need for professional developers"
+    ],
+    "a": "Their participation helps produce safe and useful systems"
+  },
+  {
+    "q": "What should professionals disclose about software they develop?",
+    "type": "mc",
+    "opts": [
+      "Only its technical architecture and programming language",
+      "Its confidential source code and every internal document",
+      "Only its successful features and expected commercial benefits",
+      "Its capabilities, safety limitations, and significant risks"
+    ],
+    "a": "Its capabilities, safety limitations, and significant risks"
+  },
+  {
+    "q": "How does a professional's duty differ from a sales clerk's role?",
+    "type": "mc",
+    "opts": [
+      "A professional serves client needs and the public welfare",
+      "A professional satisfies every desire expressed by the customer",
+      "A professional avoids responsibilities beyond completing a sale",
+      "A professional promotes products without evaluating client needs"
+    ],
+    "a": "A professional serves client needs and the public welfare"
+  },
+  {
+    "q": "What is causal responsibility in the Therac-25 discussion?",
+    "type": "mc",
+    "opts": [
+      "Responsibility imposed through criminal or civil legal proceedings",
+      "Responsibility based on an individual's ethical blameworthiness",
+      "Responsibility attributed to an event's immediate cause",
+      "Responsibility assigned through a person's official organizational role"
+    ],
+    "a": "Responsibility attributed to an event's immediate cause"
+  },
+  {
+    "q": "What is role responsibility?",
+    "type": "mc",
+    "opts": [
+      "Responsibility shared by every member of the general public",
+      "Responsibility established through a civil damages judgment",
+      "Responsibility attached to an assigned task or function",
+      "Responsibility based solely on causing a physical event"
+    ],
+    "a": "Responsibility attached to an assigned task or function"
+  },
+  {
+    "q": "What does legal responsibility mean?",
+    "type": "mc",
+    "opts": [
+      "An individual performed the immediate action causing an event",
+      "An individual violated a personal value without legal consequences",
+      "An individual accepted a task within an organizational position",
+      "An individual or organization may face liability under law"
+    ],
+    "a": "An individual or organization may face liability under law"
+  },
+  {
+    "q": "What is collegiality among computing professionals?",
+    "type": "mc",
+    "opts": [
+      "Public education delivered through voluntary community service",
+      "Technical competence demonstrated through university qualifications",
+      "Contractual loyalty exchanged for salary and employment benefits",
+      "Professional respect demonstrated when colleagues interact"
+    ],
+    "a": "Professional respect demonstrated when colleagues interact"
+  },
+  {
+    "q": "What is the computing professional's highest public obligation?",
+    "type": "mc",
+    "opts": [
+      "Satisfy every preference expressed by individual software users",
+      "Complete every project within its original estimated budget",
+      "Maximize the employer's profit and competitive position",
+      "Protect the public's safety, health, and welfare"
+    ],
+    "a": "Protect the public's safety, health, and welfare"
+  },
+  {
+    "q": "How does the module define software quality?",
+    "type": "mc",
+    "opts": [
+      "The number of features included in each release",
+      "The speed developers use to complete assigned tasks",
+      "The degree software meets the needs of its users",
+      "The amount of code produced during each sprint"
+    ],
+    "a": "The degree software meets the needs of its users"
+  },
+  {
+    "q": "What is a software defect?",
+    "type": "mc",
+    "opts": [
+      "An error that may prevent meeting user needs",
+      "A procedure used to evaluate completed source code",
+      "A request that changes an approved system requirement",
+      "A delay caused by an unrealistic project schedule"
+    ],
+    "a": "An error that may prevent meeting user needs"
+  },
+  {
+    "q": "What is the objective of software quality management?",
+    "type": "mc",
+    "opts": [
+      "Deliver reliable systems that satisfy user requirements",
+      "Transfer product liability from suppliers to software users",
+      "Increase feature quantity regardless of operational reliability",
+      "Reduce testing effort after development work is completed"
+    ],
+    "a": "Deliver reliable systems that satisfy user requirements"
+  },
+  {
+    "q": "What does software product liability concern?",
+    "type": "mc",
+    "opts": [
+      "Responsibility for registering copyrights on original software products",
+      "Responsibility for training users on purchased software products",
+      "Responsibility for delays caused by approved project changes",
+      "Responsibility for injuries caused by defective software products"
+    ],
+    "a": "Responsibility for injuries caused by defective software products"
+  },
+  {
+    "q": "What does strict liability mean?",
+    "type": "mc",
+    "opts": [
+      "Responsibility applies only after deliberate misconduct is proven",
+      "Responsibility applies only when a written warranty exists",
+      "Responsibility applies regardless of negligence or harmful intent",
+      "Responsibility applies only to licensed software professionals"
+    ],
+    "a": "Responsibility applies regardless of negligence or harmful intent"
+  },
+  {
+    "q": "Which behavior is legal negligence?",
+    "type": "mc",
+    "opts": [
+      "Failing to satisfy every preference expressed by a customer",
+      "Failing to eliminate all possible defects before testing",
+      "Failing to act as a reasonable person would act",
+      "Failing to provide free upgrades after product delivery"
+    ],
+    "a": "Failing to act as a reasonable person would act"
+  },
+  {
+    "q": "What does a product warranty assure buyers or lessees?",
+    "type": "mc",
+    "opts": [
+      "The product contains no undiscovered software defects",
+      "The product meets stated standards of quality",
+      "The product supplier accepts unlimited financial responsibility",
+      "The product will satisfy every specialized business use"
+    ],
+    "a": "The product meets stated standards of quality"
+  },
+  {
+    "q": "When may a buyer sue for breach of warranty?",
+    "type": "mc",
+    "opts": [
+      "The product performs according to its documented specifications",
+      "The product requires installation on supported hardware",
+      "The product receives scheduled maintenance from its supplier",
+      "The product fails to meet its warranty terms"
+    ],
+    "a": "The product fails to meet its warranty terms"
+  },
+  {
+    "q": "What does a software development methodology define?",
+    "type": "mc",
+    "opts": [
+      "Product prices and licensing terms for prospective buyers",
+      "Development activities and responsibility for completing them",
+      "Employment qualifications and salaries for project personnel",
+      "Legal penalties and remedies for defective software products"
+    ],
+    "a": "Development activities and responsibility for completing them"
+  },
+  {
+    "q": "How does the waterfall model organize development?",
+    "type": "mc",
+    "opts": [
+      "Independent activities completed without formal stage transitions",
+      "Random tasks selected according to individual developer preference",
+      "Short iterations responding continuously to emerging requirements",
+      "Sequential stages requiring approval before the next stage"
+    ],
+    "a": "Sequential stages requiring approval before the next stage"
+  },
+  {
+    "q": "How does agile development organize work?",
+    "type": "mc",
+    "opts": [
+      "Long sequential stages completed before user feedback",
+      "Fixed annual releases based on unchanging requirements",
+      "Independent units developed without team communication",
+      "Short iterative sprints delivering and adapting quickly"
+    ],
+    "a": "Short iterative sprints delivering and adapting quickly"
+  },
+  {
+    "q": "What is quality assurance in software development?",
+    "type": "mc",
+    "opts": [
+      "Methods designed to guarantee reliable product operation",
+      "Financial estimates used to establish development budgets",
+      "Legal claims based on negligence and product warranty",
+      "Marketing activities used to communicate software benefits"
+    ],
+    "a": "Methods designed to guarantee reliable product operation"
+  },
+  {
+    "q": "What happens during dynamic software testing?",
+    "type": "mc",
+    "opts": [
+      "Test data are entered and results compared with expectations",
+      "Source code is examined without executing the program",
+      "Trained users independently evaluate the final system",
+      "Completed subsystems are combined into one entire system"
+    ],
+    "a": "Test data are entered and results compared with expectations"
+  },
+  {
+    "q": "How does black-box testing view a software unit?",
+    "type": "mc",
+    "opts": [
+      "Integrated subsystems operating as a complete business system",
+      "Expected inputs and outputs with hidden internal workings",
+      "Visible internal logic without defined external behavior",
+      "Static source code evaluated by automated analysis tools"
+    ],
+    "a": "Expected inputs and outputs with hidden internal workings"
+  },
+  {
+    "q": "What is static testing?",
+    "type": "mc",
+    "opts": [
+      "Users execute the completed system under realistic conditions",
+      "Developers combine tested units into an integrated subsystem",
+      "Analyzers examine new source code without executing it",
+      "Testers enter sample inputs and compare generated outputs"
+    ],
+    "a": "Analyzers examine new source code without executing it"
+  },
+  {
+    "q": "When does integration testing occur?",
+    "type": "mc",
+    "opts": [
+      "Before unit testing when individual programs remain incomplete",
+      "After acceptance testing when users approve final deployment",
+      "Before requirements analysis when project goals remain undefined",
+      "After unit testing when units form an integrated subsystem"
+    ],
+    "a": "After unit testing when units form an integrated subsystem"
+  },
+  {
+    "q": "Who performs user acceptance testing?",
+    "type": "mc",
+    "opts": [
+      "External auditors checking quality-management documentation",
+      "Programmers examining individual units before integration",
+      "Trained end users independently evaluating expected operation",
+      "Static analyzers searching source code for defects"
+    ],
+    "a": "Trained end users independently evaluating expected operation"
+  },
+  {
+    "q": "What defines a safety-critical system?",
+    "type": "mc",
+    "opts": [
+      "Its failure may increase development costs slightly",
+      "Its failure may cause human injury or death",
+      "Its failure may require optional user retraining",
+      "Its failure may delay a routine administrative report"
+    ],
+    "a": "Its failure may cause human injury or death"
+  },
+  {
+    "q": "What is the safety engineer's central responsibility?",
+    "type": "mc",
+    "opts": [
+      "Transfer every identified project risk through insurance",
+      "Maintain a hazard log without changing system design",
+      "Approve marketing claims about product reliability and performance",
+      "Influence system design so the final system operates safely"
+    ],
+    "a": "Influence system design so the final system operates safely"
+  },
+  {
+    "q": "Which three elements are used to quantify risk?",
+    "type": "mc",
+    "opts": [
+      "Risk event, event probability, and business impact",
+      "System speed, data capacity, and user satisfaction",
+      "Legal claim, product warranty, and supplier intent",
+      "Project cost, development schedule, and team size"
+    ],
+    "a": "Risk event, event probability, and business impact"
+  },
+  {
+    "q": "When is risk acceptance appropriate?",
+    "type": "mc",
+    "opts": [
+      "The vulnerability can be eliminated at minimal project cost",
+      "Insurance can transfer the financial impact to another party",
+      "Redundant components can prevent interruption after failure",
+      "Avoidance costs exceed the potential loss from the risk"
+    ],
+    "a": "Avoidance costs exceed the potential loss from the risk"
+  },
+  {
+    "q": "What does risk mitigation accomplish?",
+    "type": "mc",
+    "opts": [
+      "Reduces the likelihood or impact of a risk",
+      "Eliminates the vulnerability producing the entire risk",
+      "Accepts the risk without additional organizational action",
+      "Transfers the risk's financial consequences through insurance"
+    ],
+    "a": "Reduces the likelihood or impact of a risk"
+  },
+  {
+    "q": "What does redundancy provide?",
+    "type": "mc",
+    "opts": [
+      "Formal acceptance of risks below an approved threshold",
+      "Complete elimination of vulnerabilities causing identified risks",
+      "Insurance coverage transferring liability to another organization",
+      "Interchangeable components that maintain function after failures"
+    ],
+    "a": "Interchangeable components that maintain function after failures"
+  },
+  {
+    "q": "What must an organization demonstrate for ISO 9001 certification?",
+    "type": "mc",
+    "opts": [
+      "All software products operate without any remaining defects",
+      "Written procedures are followed and verified by an auditor",
+      "Every development project uses an agile methodology",
+      "All business risks are transferred through liability insurance"
+    ],
+    "a": "Written procedures are followed and verified by an auditor"
+  },
+  {
+    "q": "What does failure mode and effects analysis evaluate?",
+    "type": "mc",
+    "opts": [
+      "How auditors verify compliance with written procedures",
+      "How warranties limit supplier liability after product failure",
+      "How users respond to iterations during agile development",
+      "How systems may fail and the consequences of those failures"
+    ],
+    "a": "How systems may fail and the consequences of those failures"
+  }
+]

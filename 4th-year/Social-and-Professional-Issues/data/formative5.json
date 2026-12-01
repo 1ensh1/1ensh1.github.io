@@ -1,0 +1,222 @@
+[
+  {
+    "q": "Which statement best describes cybersecurity?",
+    "type": "mc",
+    "opts": [
+      "Procedures that make organizational information available to every Internet user",
+      "Methods that replace security policies with unrestricted employee access",
+      "Technologies and processes that protect systems, networks, and data from attacks",
+      "Programs that prevent organizations from connecting devices to networks"
+    ],
+    "a": "Technologies and processes that protect systems, networks, and data from attacks"
+  },
+  {
+    "q": "A criminal uses a computer to commit credit-card fraud. How is the computer classified?",
+    "type": "mc",
+    "opts": [
+      "The computer functions primarily as the criminal weapon",
+      "The computer functions primarily as the intended target",
+      "The computer functions primarily as an authentication token",
+      "The computer functions primarily as a security dashboard"
+    ],
+    "a": "The computer functions primarily as the criminal weapon"
+  },
+  {
+    "q": "What is an exploit?",
+    "type": "mc",
+    "opts": [
+      "An attack that takes advantage of a specific system vulnerability",
+      "A report that summarizes an organization's security performance",
+      "A backup that restores information after a serious disaster",
+      "A policy that defines acceptable behavior for system users"
+    ],
+    "a": "An attack that takes advantage of a specific system vulnerability"
+  },
+  {
+    "q": "Which malicious program blocks access to data until the victim satisfies an attacker’s demand?",
+    "type": "mc",
+    "opts": [
+      "Ransomware that demands payment or another action from victims",
+      "A rootkit that secretly provides administrator-level system access",
+      "A worm that duplicates itself inside active computer memory",
+      "A virus that attaches itself to another executable program"
+    ],
+    "a": "Ransomware that demands payment or another action from victims"
+  },
+  {
+    "q": "Which characteristic distinguishes a computer worm?",
+    "type": "mc",
+    "opts": [
+      "It encrypts files and demands payment for their recovery",
+      "It duplicates itself while residing in active computer memory",
+      "It hides malicious instructions inside a seemingly harmless application",
+      "It records user credentials through a fraudulent voice message"
+    ],
+    "a": "It duplicates itself while residing in active computer memory"
+  },
+  {
+    "q": "What is a Trojan horse?",
+    "type": "mc",
+    "opts": [
+      "A coordinated attack that floods a website with requests",
+      "A harmless-looking program containing concealed malicious computer code",
+      "A fraudulent text message requesting confidential personal information",
+      "A self-replicating program residing within active computer memory"
+    ],
+    "a": "A harmless-looking program containing concealed malicious computer code"
+  },
+  {
+    "q": "How does a distributed denial-of-service attack disrupt a target?",
+    "type": "mc",
+    "opts": [
+      "It persuades employees to reveal data through telephone calls",
+      "It copies protected files to an authorized backup server",
+      "It floods the target using requests from compromised computers",
+      "It secretly changes passwords stored in the target database"
+    ],
+    "a": "It floods the target using requests from compromised computers"
+  },
+  {
+    "q": "Which behavior is characteristic of an advanced persistent threat?",
+    "type": "mc",
+    "opts": [
+      "The program immediately displays a demand for a ransom payment",
+      "The intruder remains undetected while stealing data over an extended period",
+      "The attacker sends one advertisement to a large mailing list",
+      "The user accidentally installs an approved operating-system security patch"
+    ],
+    "a": "The intruder remains undetected while stealing data over an extended period"
+  },
+  {
+    "q": "A fraudulent text message asks an employee to reveal account credentials. What attack is this?",
+    "type": "mc",
+    "opts": [
+      "Spear phishing conducted through an organizational email message",
+      "Smishing conducted through a deceptive mobile text message",
+      "Vishing conducted through a deceptive recorded voice message",
+      "Cyberespionage conducted through persistent network-based malicious software"
+    ],
+    "a": "Smishing conducted through a deceptive mobile text message"
+  },
+  {
+    "q": "Which security control protects information at rest, in use, and in motion?",
+    "type": "mc",
+    "opts": [
+      "Data Loss Prevention based on information classification and monitoring",
+      "Network routing based on forwarding packets between connected networks",
+      "Incident containment based on disconnecting dangerously compromised critical systems",
+      "Security auditing based on reviewing compliance with organizational policies"
+    ],
+    "a": "Data Loss Prevention based on information classification and monitoring"
+  },
+  {
+    "q": "What is the primary purpose of Identity and Access Management?",
+    "type": "mc",
+    "opts": [
+      "Publish access records so external users can inspect them",
+      "Scramble every network packet with one permanent encryption key",
+      "Limit and track employee access through authentication and authorization",
+      "Replace employee accounts with a single shared administrator account"
+    ],
+    "a": "Limit and track employee access through authentication and authorization"
+  },
+  {
+    "q": "Which CIA-triad principle ensures that only authorized individuals can access sensitive information",
+    "type": "mc",
+    "opts": [
+      "Confidentiality restricts information access to properly authorized individuals",
+      "Accountability removes the need to record individual system activities",
+      "Availability prevents information access during normal business operations",
+      "Integrity permits information changes by every authenticated system user"
+    ],
+    "a": "Confidentiality restricts information access to properly authorized individuals"
+  },
+  {
+    "q": "Which CIA-triad principle protects the accuracy and trustworthiness of data?",
+    "type": "mc",
+    "opts": [
+      "Integrity ensures that only authorized users can change data",
+      "Availability ensures that users can access data when needed",
+      "Confidentiality ensures that authorized users can view sensitive data",
+      "Anonymity ensures that system activities cannot identify individual users"
+    ],
+    "a": "Integrity ensures that only authorized users can change data"
+  },
+  {
+    "q": "Which CIA-triad principle ensures that information remains accessible during disaster recovery?",
+    "type": "mc",
+    "opts": [
+      "Authentication verifies identity before granting access to protected resources",
+      "Integrity prevents unauthorized individuals from changing stored organizational information",
+      "Availability keeps necessary systems and information accessible when required",
+      "Confidentiality limits sensitive information to individuals with appropriate authority"
+    ],
+    "a": "Availability keeps necessary systems and information accessible when required"
+  },
+  {
+    "q": "What is the main goal of a cybersecurity risk assessment?",
+    "type": "mc",
+    "opts": [
+      "Identify investments that address the most likely and serious threats",
+      "Provide unrestricted system access to every organizational employee",
+      "Replace all security controls with a single insurance policy",
+      "Guarantee that the organization will never experience a cyberattack"
+    ],
+    "a": "Identify investments that address the most likely and serious threats"
+  },
+  {
+    "q": "What should a security policy define",
+    "type": "mc",
+    "opts": [
+      "Personal preferences for employees using privately owned computing devices",
+      "Detailed commands for configuring every device and software application",
+      "Marketing goals, customer prices, sales targets, and advertising plans",
+      "Security requirements, expected behavior, controls, responsibilities, and sanctions"
+    ],
+    "a": "Security requirements, expected behavior, controls, responsibilities, and sanctions"
+  },
+  {
+    "q": "What is the primary purpose of a security audit",
+    "type": "mc",
+    "opts": [
+      "Evaluate whether security policies exist and are being followed",
+      "Replace documented disaster-recovery procedures with informal verbal instructions",
+      "Allow every employee to obtain unrestricted administrator-level system access",
+      "Develop promotional materials describing an organization's technology products"
+    ],
+    "a": "Evaluate whether security policies exist and are being followed"
+  },
+  {
+    "q": "How do symmetric and asymmetric encryption differ?",
+    "type": "mc",
+    "opts": [
+      "Symmetric uses one shared key; asymmetric uses different encryption and decryption keys",
+      "Symmetric requires biometrics; asymmetric requires only a username and password",
+      "Symmetric uses no keys; asymmetric uses one key for every operation",
+      "Symmetric protects networks; asymmetric protects only printed organizational documents"
+    ],
+    "a": "Symmetric uses one shared key; asymmetric uses different encryption and decryption keys"
+  },
+  {
+    "q": "Which login process is an example of two-factor authentication?",
+    "type": "mc",
+    "opts": [
+      "Answering two knowledge questions without providing another credential type",
+      "Entering the same password twice on one login screen",
+      "Using two different usernames with one shared account password",
+      "Providing a password and a fingerprint before receiving access"
+    ],
+    "a": "Providing a password and a fingerprint before receiving access"
+  },
+  {
+    "q": "What should occur before malware is eradicated from a compromised system?",
+    "type": "mc",
+    "opts": [
+      "Delete all activity logs and immediately replace every storage device",
+      "Collect criminal evidence and verify that clean backups are current",
+      "Notify every external party before confirming that an incident occurred",
+      "Reconnect isolated systems before determining how the attacker gained access"
+    ],
+    "a": "Collect criminal evidence and verify that clean backups are current"
+  }
+]

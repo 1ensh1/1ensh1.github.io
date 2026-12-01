@@ -1,0 +1,332 @@
+[
+  {
+    "q": "Which description best defines intellectual property?",
+    "type": "mc",
+    "opts": [
+      "Original works of the mind owned by creators",
+      "Physical equipment purchased by an organization",
+      "Public information collected from government records",
+      "Personal data stored inside company databases"
+    ],
+    "a": "Original works of the mind owned by creators"
+  },
+  {
+    "q": "Which law primarily protects original books, films, art, and music?",
+    "type": "mc",
+    "opts": [
+      "Copyright law governing original authored works",
+      "Trade-secret law governing confidential business information",
+      "Patent law governing useful technical inventions",
+      "Trademark law governing commercial source identifiers"
+    ],
+    "a": "Copyright law governing original authored works"
+  },
+  {
+    "q": "When does copyright infringement generally occur?",
+    "type": "mc",
+    "opts": [
+      "Someone summarizes public facts using original wording",
+      "Someone cites a short quotation with proper attribution",
+      "Someone copies substantial protected material without permission",
+      "Someone purchases an authorized copy from its owner"
+    ],
+    "a": "Someone copies substantial protected material without permission"
+  },
+  {
+    "q": "What did the PRO-IP Act of 2008 create?",
+    "type": "mc",
+    "opts": [
+      "A licensing board for intellectual property attorneys",
+      "A federal Intellectual Property Enforcement Coordinator position",
+      "A uniform copyright term for every country",
+      "A worldwide patent office for software developers"
+    ],
+    "a": "A federal Intellectual Property Enforcement Coordinator position"
+  },
+  {
+    "q": "What is the main function of the WTO described in the module?",
+    "type": "mc",
+    "opts": [
+      "Investigating plagiarism within educational institutions",
+      "Administering rules supporting international commercial trade",
+      "Issuing patents for globally distributed inventions",
+      "Registering copyrights for individual software developers"
+    ],
+    "a": "Administering rules supporting international commercial trade"
+  },
+  {
+    "q": "Which organization promotes intellectual property to stimulate innovation and creativity?",
+    "type": "mc",
+    "opts": [
+      "Department of Education supervising academic institutions",
+      "Business Software Alliance representing technology manufacturers",
+      "Federal Trade Commission regulating commercial competition",
+      "World Intellectual Property Organization of the United Nations"
+    ],
+    "a": "World Intellectual Property Organization of the United Nations"
+  },
+  {
+    "q": "Which DMCA provision offers qualifying website operators a safe harbor?",
+    "type": "mc",
+    "opts": [
+      "Title V protecting original vessel-hull designs",
+      "Title II limiting online infringement liability",
+      "Title III permitting computer maintenance copies",
+      "Title I implementing international copyright treaties"
+    ],
+    "a": "Title II limiting online infringement liability"
+  },
+  {
+    "q": "What is reverse engineering?",
+    "type": "mc",
+    "opts": [
+      "Collecting competitor information through illegal surveillance",
+      "Publishing confidential code under an open license",
+      "Taking something apart to understand or improve it",
+      "Protecting source code through copyright registration"
+    ],
+    "a": "Taking something apart to understand or improve it"
+  },
+  {
+    "q": "Information privacy combines which two forms of privacy?",
+    "type": "mc",
+    "opts": [
+      "Communications privacy and personal data privacy",
+      "Medical privacy and government surveillance privacy",
+      "Workplace privacy and consumer market privacy",
+      "Financial privacy and educational record privacy"
+    ],
+    "a": "Communications privacy and personal data privacy"
+  },
+  {
+    "q": "Which GLBA rule requires a documented data-security plan?",
+    "type": "mc",
+    "opts": [
+      "Modernization Rule combining financial service industries",
+      "Pretexting Rule preventing impersonation and phishing",
+      "Safeguards Rule protecting clients' personal data",
+      "Financial Privacy Rule governing information disclosure"
+    ],
+    "a": "Safeguards Rule protecting clients' personal data"
+  },
+  {
+    "q": "Which GLBA rule addresses impersonation used to obtain personal information?",
+    "type": "mc",
+    "opts": [
+      "Disclosure Rule requiring annual consumer notifications",
+      "Pretexting Rule addressing unauthorized information access",
+      "Financial Privacy Rule controlling information collection",
+      "Safeguards Rule requiring documented security planning"
+    ],
+    "a": "Pretexting Rule addressing unauthorized information access"
+  },
+  {
+    "q": "What does CALEA require telecommunications companies to provide?",
+    "type": "mc",
+    "opts": [
+      "Automatic encryption preventing all government investigations",
+      "Public databases containing every customer's communication history",
+      "Court-authorized technical tools for lawful electronic interception",
+      "Annual credit reports listing customer telephone activity"
+    ],
+    "a": "Court-authorized technical tools for lawful electronic interception"
+  },
+  {
+    "q": "Which activity is an example of cyberloafing?",
+    "type": "mc",
+    "opts": [
+      "Attending required security training through the Internet",
+      "Reviewing company email during assigned working hours",
+      "Researching suppliers for an approved purchasing project",
+      "Shopping online during work for personal purposes"
+    ],
+    "a": "Shopping online during work for personal purposes"
+  },
+  {
+    "q": "What does cybersecurity protect against?",
+    "type": "mc",
+    "opts": [
+      "Normal network traffic and approved user activity",
+      "Authorized maintenance and scheduled software updates",
+      "Documented recovery procedures and security audits",
+      "Unauthorized access and Internet-delivered attacks"
+    ],
+    "a": "Unauthorized access and Internet-delivered attacks"
+  },
+  {
+    "q": "When is a computer categorized as a cybercrime target?",
+    "type": "mc",
+    "opts": [
+      "Users employ it to commit financial fraud",
+      "Employees use it for approved business communication",
+      "Attackers directly hack or disrupt the computer",
+      "Administrators use it to monitor network performance"
+    ],
+    "a": "Attackers directly hack or disrupt the computer"
+  },
+  {
+    "q": "What is an exploit?",
+    "type": "mc",
+    "opts": [
+      "An audit checking compliance with security requirements",
+      "An attack taking advantage of a system vulnerability",
+      "A policy allowing employees to use personal devices",
+      "A patch eliminating a discovered software weakness"
+    ],
+    "a": "An attack taking advantage of a system vulnerability"
+  },
+  {
+    "q": "Which threat blocks data access until demands are met?",
+    "type": "mc",
+    "opts": [
+      "A worm repeatedly copying itself through active memory",
+      "A rootkit granting hidden administrator-level system access",
+      "A virus causing unexpected and undesirable system behavior",
+      "Ransomware demanding payment or another concession"
+    ],
+    "a": "Ransomware demanding payment or another concession"
+  },
+  {
+    "q": "Which malware resides in active memory and duplicates itself?",
+    "type": "mc",
+    "opts": [
+      "A virus disguised inside another executable program",
+      "A worm that automatically creates additional copies",
+      "A Trojan horse hiding malicious code in software",
+      "A rootkit secretly granting administrator-level privileges"
+    ],
+    "a": "A worm that automatically creates additional copies"
+  },
+  {
+    "q": "Which threat appears harmless while concealing malicious code?",
+    "type": "mc",
+    "opts": [
+      "A Trojan horse hiding a malicious internal payload",
+      "A phishing email requesting confidential personal information",
+      "A blended threat combining several malicious techniques",
+      "An advanced threat remaining undetected inside a network"
+    ],
+    "a": "A Trojan horse hiding a malicious internal payload"
+  },
+  {
+    "q": "How does a distributed denial-of-service attack operate?",
+    "type": "mc",
+    "opts": [
+      "Compromised computers flood a target with many requests",
+      "One attacker encrypts a victim's files for ransom",
+      "A hidden program grants unauthorized administrator-level access",
+      "A fraudulent email requests personal account information"
+    ],
+    "a": "Compromised computers flood a target with many requests"
+  },
+  {
+    "q": "What distinguishes an advanced persistent threat?",
+    "type": "mc",
+    "opts": [
+      "A virus immediately damages files after user execution",
+      "An intruder remains undetected while stealing data over time",
+      "A spam campaign sends advertisements to many recipients",
+      "A password attack ends after one unsuccessful attempt"
+    ],
+    "a": "An intruder remains undetected while stealing data over time"
+  },
+  {
+    "q": "Which phishing variation uses text messages?",
+    "type": "mc",
+    "opts": [
+      "General phishing using deceptive electronic mail",
+      "Vishing using fraudulent recorded voice messages",
+      "Smishing using fraudulent mobile text messages",
+      "Spear phishing targeting one organization's employees"
+    ],
+    "a": "Smishing using fraudulent mobile text messages"
+  },
+  {
+    "q": "Which security control monitors classified data at rest, in use, and in motion?",
+    "type": "mc",
+    "opts": [
+      "Network security controlling incoming and outgoing connections",
+      "Cloud security protecting hosted services and applications",
+      "Data loss prevention tracking sensitive information",
+      "Identity management limiting and tracking employee access"
+    ],
+    "a": "Data loss prevention tracking sensitive information"
+  },
+  {
+    "q": "What does integrity ensure within the CIA triad?",
+    "type": "mc",
+    "opts": [
+      "Protected data remains available whenever users need it",
+      "Only authorized people can change protected data",
+      "Only authorized people can initially view protected data",
+      "Protected systems automatically recover after every incident"
+    ],
+    "a": "Only authorized people can change protected data"
+  },
+  {
+    "q": "What is the goal of a security risk assessment?",
+    "type": "mc",
+    "opts": [
+      "Guarantee that no future security incident can occur",
+      "Replace security policies with technical configuration instructions",
+      "Measure employee productivity through continuous workplace monitoring",
+      "Prioritize resources against likely and serious threats"
+    ],
+    "a": "Prioritize resources against likely and serious threats"
+  },
+  {
+    "q": "What does a disaster recovery plan document?",
+    "type": "mc",
+    "opts": [
+      "Methods for evaluating compliance with password policies",
+      "Indicators displayed on an organization's security dashboard",
+      "Processes for restoring systems and information after disaster",
+      "Rules defining acceptable employee Internet and email use"
+    ],
+    "a": "Processes for restoring systems and information after disaster"
+  },
+  {
+    "q": "How does a security policy differ from a procedure?",
+    "type": "mc",
+    "opts": [
+      "A policy explains implementation; procedures state broad requirements",
+      "A policy handles disasters; procedures evaluate financial records",
+      "A policy detects attacks; procedures encrypt stored information",
+      "A policy states requirements; procedures explain implementation details"
+    ],
+    "a": "A policy states requirements; procedures explain implementation details"
+  },
+  {
+    "q": "What is the primary role of an intrusion detection system?",
+    "type": "mc",
+    "opts": [
+      "Monitor activity and notify personnel about suspected attacks",
+      "Assign application roles after users successfully authenticate",
+      "Block every connection before examining network packet contents",
+      "Encrypt messages using separate public and private keys"
+    ],
+    "a": "Monitor activity and notify personnel about suspected attacks"
+  },
+  {
+    "q": "Which pair represents two different authentication-factor categories?",
+    "type": "mc",
+    "opts": [
+      "A password and a fingerprint scan",
+      "A password and a personal identification number",
+      "A security card and a hardware token",
+      "A fingerprint scan and a retina scan"
+    ],
+    "a": "A password and a fingerprint scan"
+  },
+  {
+    "q": "What must occur before eradication after a cyberattack?",
+    "type": "mc",
+    "opts": [
+      "Notify every employee and disconnect every device",
+      "Replace all policies and cancel scheduled audits",
+      "Delete activity logs and restart affected systems",
+      "Collect evidence and verify clean, current backups"
+    ],
+    "a": "Collect evidence and verify clean, current backups"
+  }
+]

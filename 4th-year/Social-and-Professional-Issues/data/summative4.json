@@ -1,0 +1,552 @@
+[
+  {
+    "q": "How is labor productivity measured?",
+    "type": "mc",
+    "opts": [
+      "Workers employed compared with products placed in inventory",
+      "Output produced compared with labor hours used",
+      "Technology installed compared with projects successfully completed",
+      "Revenue earned compared with capital equipment purchased"
+    ],
+    "a": "Output produced compared with labor hours used"
+  },
+  {
+    "q": "How can organizations use IT investment to improve productivity?",
+    "type": "mc",
+    "opts": [
+      "Implement innovations in products, processes, and services",
+      "Eliminate regulations governing employment and business activity",
+      "Measure only tangible savings from technology investments",
+      "Replace every employee with automated computing equipment"
+    ],
+    "a": "Implement innovations in products, processes, and services"
+  },
+  {
+    "q": "Why can the business cycle affect national productivity growth?",
+    "type": "mc",
+    "opts": [
+      "Outsourcing always raises productivity during every economic period",
+      "Technology investment stops whenever economic activity expands",
+      "Regulations completely determine the output of service industries",
+      "Growth rates differ during economic expansion and contraction"
+    ],
+    "a": "Growth rates differ during economic expansion and contraction"
+  },
+  {
+    "q": "Why is service-sector productivity sometimes difficult to measure?",
+    "type": "mc",
+    "opts": [
+      "The business cycle does not influence service-based companies",
+      "The real output of many services is difficult to quantify",
+      "Service workers do not use information technology or automation",
+      "Service organizations produce only physical goods for consumers"
+    ],
+    "a": "The real output of many services is difficult to quantify"
+  },
+  {
+    "q": "Which is an intangible benefit of an IT investment?",
+    "type": "mc",
+    "opts": [
+      "Reduced employee headcount and direct labor costs",
+      "Lower equipment prices and measurable energy savings",
+      "Improved service quality and operational reliability",
+      "Fewer working hours and smaller payroll expenses"
+    ],
+    "a": "Improved service quality and operational reliability"
+  },
+  {
+    "q": "What type of work can computers and robots often perform well?",
+    "type": "mc",
+    "opts": [
+      "Creative leadership requiring complex social understanding",
+      "Routine physical activities requiring speed and consistency",
+      "Ethical judgments requiring personal values and empathy",
+      "Strategic decisions requiring complete organizational responsibility"
+    ],
+    "a": "Routine physical activities requiring speed and consistency"
+  },
+  {
+    "q": "What does an artificial intelligence system include?",
+    "type": "mc",
+    "opts": [
+      "Robots, sensors, factories, markets, products, and customers",
+      "Programs, passwords, networks, audits, contracts, and licenses",
+      "People, procedures, hardware, software, data, and knowledge",
+      "Doctors, patients, hospitals, records, medicines, and laboratories"
+    ],
+    "a": "People, procedures, hardware, software, data, and knowledge"
+  },
+  {
+    "q": "What distinguishes machine learning from ordinary fixed programming?",
+    "type": "mc",
+    "opts": [
+      "Robots manufacture devices without relying on computer software",
+      "Machines reproduce human language without using stored information",
+      "Programs follow instructions without adapting from previous outcomes",
+      "Programs improve task performance through accumulated experience"
+    ],
+    "a": "Programs improve task performance through accumulated experience"
+  },
+  {
+    "q": "What does natural language processing enable computers to do?",
+    "type": "mc",
+    "opts": [
+      "Manufacture mechanical devices for industrial production environments",
+      "Measure patient vital signs through remote monitoring equipment",
+      "Understand, analyze, manipulate, or generate human language",
+      "Exchange clinical records among separate healthcare organizations"
+    ],
+    "a": "Understand, analyze, manipulate, or generate human language"
+  },
+  {
+    "q": "What is an electronic medical record?",
+    "type": "mc",
+    "opts": [
+      "Patient information presented automatically for clinical decisions",
+      "Patient information managed within one healthcare organization",
+      "Patient information exchanged among multiple healthcare organizations",
+      "Patient information personally maintained without clinical involvement"
+    ],
+    "a": "Patient information managed within one healthcare organization"
+  },
+  {
+    "q": "What does a health information exchange accomplish?",
+    "type": "mc",
+    "opts": [
+      "Provides patients with selected portions of their personal records",
+      "Shares patient-level electronic information between healthcare organizations",
+      "Stores one patient's records inside a single healthcare organization",
+      "Transmits physician orders directly to laboratories and pharmacies"
+    ],
+    "a": "Shares patient-level electronic information between healthcare organizations"
+  },
+  {
+    "q": "What is the purpose of clinical decision support?",
+    "type": "mc",
+    "opts": [
+      "Replace clinicians with autonomous diagnostic computer systems",
+      "Transmit incomplete medical orders for later staff clarification",
+      "Store patient records exclusively within one medical facility",
+      "Improve decisions using clinical knowledge and patient information"
+    ],
+    "a": "Improve decisions using clinical knowledge and patient information"
+  },
+  {
+    "q": "What problem does computerized provider order entry reduce?",
+    "type": "mc",
+    "opts": [
+      "Duplicate records exchanged between separate healthcare institutions",
+      "Delayed evaluation of stored images by medical specialists",
+      "Missing vital-sign measurements from patients monitored at home",
+      "Illegible or incomplete orders requiring staff clarification"
+    ],
+    "a": "Illegible or incomplete orders requiring staff clarification"
+  },
+  {
+    "q": "What distinguishes store-and-forward telemedicine?",
+    "type": "mc",
+    "opts": [
+      "Patient information is collected and evaluated later by specialists",
+      "Vital signs are measured continuously and sent to providers",
+      "Clinical orders are transmitted instantly to pharmacies and laboratories",
+      "Patients and providers interact simultaneously through video conferencing"
+    ],
+    "a": "Patient information is collected and evaluated later by specialists"
+  },
+  {
+    "q": "What occurs during remote health monitoring?",
+    "type": "mc",
+    "opts": [
+      "Physicians enter treatment orders directly into hospital systems",
+      "Organizations exchange complete patient records through shared networks",
+      "Specialists review stored medical images during later consultations",
+      "Vital signs are measured regularly and transmitted to providers"
+    ],
+    "a": "Vital signs are measured regularly and transmitted to providers"
+  },
+  {
+    "q": "What is social media?",
+    "type": "mc",
+    "opts": [
+      "Government networks distributing official public information",
+      "Private databases storing confidential organizational documents",
+      "Web-based tools enabling interaction and content sharing",
+      "Automated systems replacing routine workplace communication tasks"
+    ],
+    "a": "Web-based tools enabling interaction and content sharing"
+  },
+  {
+    "q": "Which feature is commonly associated with social media platforms?",
+    "type": "mc",
+    "opts": [
+      "Payroll records, employee benefits, contracts, and tax forms",
+      "Clinical orders, patient records, prescriptions, and laboratory results",
+      "Encrypted storage, access controls, firewalls, and audit logs",
+      "User profiles, followers, news feeds, comments, and reviews"
+    ],
+    "a": "User profiles, followers, news feeds, comments, and reviews"
+  },
+  {
+    "q": "How do social networking platforms reduce communication barriers?",
+    "type": "mc",
+    "opts": [
+      "They prevent disagreement among members of online communities",
+      "They remove all language differences between international users",
+      "They connect users across time, distance, and cultures",
+      "They guarantee every online message is accurate and trustworthy"
+    ],
+    "a": "They connect users across time, distance, and cultures"
+  },
+  {
+    "q": "How can businesses use social media?",
+    "type": "mc",
+    "opts": [
+      "Replace all employees with artificial intelligence and robotics",
+      "Eliminate customer complaints by disabling public comments",
+      "Advertise, evaluate candidates, and sell products or services",
+      "Avoid collecting feedback about products and promotional activities"
+    ],
+    "a": "Advertise, evaluate candidates, and sell products or services"
+  },
+  {
+    "q": "What is a primary objective of social media marketing?",
+    "type": "mc",
+    "opts": [
+      "Collect private applicant information without legal limitations",
+      "Eliminate every negative customer review from social platforms",
+      "Replace company websites with personal employee profile pages",
+      "Raise brand awareness and direct traffic toward sales"
+    ],
+    "a": "Raise brand awareness and direct traffic toward sales"
+  },
+  {
+    "q": "What does organic social media marketing involve?",
+    "type": "mc",
+    "opts": [
+      "Encouraging users to forward promotional messages to others",
+      "Building communities through posts and customer interaction",
+      "Paying third parties to broadcast sponsored advertising messages",
+      "Receiving exposure through reviews, mentions, and recommendations"
+    ],
+    "a": "Building communities through posts and customer interaction"
+  },
+  {
+    "q": "What does paid social media marketing require?",
+    "type": "mc",
+    "opts": [
+      "Paying for advertisements or sponsored messages to users",
+      "Encouraging individuals to share messages through personal networks",
+      "Receiving unsolicited press coverage and positive online reviews",
+      "Responding directly to customer comments without advertising costs"
+    ],
+    "a": "Paying for advertisements or sponsored messages to users"
+  },
+  {
+    "q": "Which example represents earned media?",
+    "type": "mc",
+    "opts": [
+      "Discount coupons delivered through a paid advertising campaign",
+      "Company posts published through an official profile page",
+      "Sponsored advertisements purchased on a networking platform",
+      "Positive reviews, press mentions, shares, and recommendations"
+    ],
+    "a": "Positive reviews, press mentions, shares, and recommendations"
+  },
+  {
+    "q": "What is viral marketing?",
+    "type": "mc",
+    "opts": [
+      "Purchasing advertisements displayed to selected platform users",
+      "Researching job candidates through public social profiles",
+      "Encouraging individuals to pass a marketing message onward",
+      "Building an online community through regular company posts"
+    ],
+    "a": "Encouraging individuals to pass a marketing message onward"
+  },
+  {
+    "q": "Why should job candidates review their social media presence?",
+    "type": "mc",
+    "opts": [
+      "Employers automatically reject candidates without social profiles",
+      "Employers use social media only to advertise vacant positions",
+      "Employers may form negative impressions from online content",
+      "Employers cannot legally view any publicly available profile information"
+    ],
+    "a": "Employers may form negative impressions from online content"
+  },
+  {
+    "q": "How can social media improve customer service?",
+    "type": "mc",
+    "opts": [
+      "Companies can monitor concerns and respond through online channels",
+      "Companies can prevent customers from discussing product problems",
+      "Companies can guarantee every issue receives an immediate solution",
+      "Companies can replace product documentation with promotional advertising"
+    ],
+    "a": "Companies can monitor concerns and respond through online channels"
+  },
+  {
+    "q": "What do social shopping platforms combine?",
+    "type": "mc",
+    "opts": [
+      "Software development activities and technical project management",
+      "Online shopping activities and social networking interaction",
+      "Medical consultation activities and remote patient monitoring",
+      "Employee recruitment activities and professional certification services"
+    ],
+    "a": "Online shopping activities and social networking interaction"
+  },
+  {
+    "q": "What is cyber harassment?",
+    "type": "mc",
+    "opts": [
+      "Persistent pursuit causing fear through long-term intrusive conduct",
+      "Any electronic mistreatment producing physical or mental harm",
+      "Unauthorized advertising delivered repeatedly through commercial email",
+      "Offensive electronic behavior causing substantial emotional distress"
+    ],
+    "a": "Offensive electronic behavior causing substantial emotional distress"
+  },
+  {
+    "q": "What distinguishes cyberstalking from other cyber abuse?",
+    "type": "mc",
+    "opts": [
+      "It involves advertising messages sent without a recipient's permission",
+      "It involves persistent intrusive pursuit causing fear and distress",
+      "It involves one insulting message posted during an online disagreement",
+      "It involves negative product reviews published by dissatisfied customers"
+    ],
+    "a": "It involves persistent intrusive pursuit causing fear and distress"
+  },
+  {
+    "q": "Which password practice helps prevent social media abuse?",
+    "type": "mc",
+    "opts": [
+      "Keep default passwords until the platform requires a change",
+      "Use a strong unique password for every separate account",
+      "Use one memorable password across all important online accounts",
+      "Share account passwords with trusted friends for emergency access"
+    ],
+    "a": "Use a strong unique password for every separate account"
+  },
+  {
+    "q": "Which posting practice best protects personal safety?",
+    "type": "mc",
+    "opts": [
+      "Avoid publishing current locations and identifying home landmarks",
+      "Complete online surveys requesting detailed personal information",
+      "Accept friend requests from strangers who share common interests",
+      "Enable live location updates whenever using a mobile device"
+    ],
+    "a": "Avoid publishing current locations and identifying home landmarks"
+  },
+  {
+    "q": "What should a cyberstalking victim do?",
+    "type": "mc",
+    "opts": [
+      "Delete every abusive message before informing appropriate authorities",
+      "Document abusive contacts and preserve available physical evidence",
+      "Continue posting location updates to demonstrate normal activity",
+      "Meet the suspected stalker privately to resolve the disagreement"
+    ],
+    "a": "Document abusive contacts and preserve available physical evidence"
+  },
+  {
+    "q": "What may platforms do with material violating their policies?",
+    "type": "mc",
+    "opts": [
+      "Delete the content and terminate the responsible user account",
+      "Require government approval before removing any posted material",
+      "Transfer ownership of the content to another platform member",
+      "Publish the user's private messages as evidence of misconduct"
+    ],
+    "a": "Delete the content and terminate the responsible user account"
+  },
+  {
+    "q": "What defines contingent work?",
+    "type": "mc",
+    "opts": [
+      "Employment without an explicit or implicit long-term contract",
+      "Employment requiring a specialized temporary immigration visa",
+      "Employment guaranteeing permanent work and continuing company benefits",
+      "Employment performed exclusively through a foreign outsourcing provider"
+    ],
+    "a": "Employment without an explicit or implicit long-term contract"
+  },
+  {
+    "q": "When is a firm likely to use contingent IT workers?",
+    "type": "mc",
+    "opts": [
+      "Every project requires permanent internal organizational knowledge",
+      "Technical staffing needs fluctuate significantly over time",
+      "Every worker must receive extensive organization-specific training",
+      "Technical staffing needs remain stable for many years"
+    ],
+    "a": "Technical staffing needs fluctuate significantly over time"
+  },
+  {
+    "q": "What happens during employee leasing?",
+    "type": "mc",
+    "opts": [
+      "Workers become independent contractors without any employing organization",
+      "Employees perform short projects through an online digital marketplace",
+      "Foreign workers receive temporary visas for specialty occupations",
+      "Another firm manages transferred workers and human-resource activities"
+    ],
+    "a": "Another firm manages transferred workers and human-resource activities"
+  },
+  {
+    "q": "How does a professional employer organization differ from basic leasing?",
+    "type": "mc",
+    "opts": [
+      "It hires foreign contractors exclusively for offshore development",
+      "It connects individual gig workers with short-term marketplace projects",
+      "It permanently replaces the client as the workers' only employer",
+      "It co-employs client workers and assumes human-resource functions"
+    ],
+    "a": "It co-employs client workers and assumes human-resource functions"
+  },
+  {
+    "q": "What is a gig in the modern labor market?",
+    "type": "mc",
+    "opts": [
+      "A permanent position with regular wages and benefits",
+      "A long-term contract with an offshore service provider",
+      "A temporary visa issued for specialty occupations",
+      "A short-term project or task performed on demand"
+    ],
+    "a": "A short-term project or task performed on demand"
+  },
+  {
+    "q": "What is an independent contractor?",
+    "type": "mc",
+    "opts": [
+      "A leased employee permanently transferred to another organization",
+      "A foreign employee working under an H-1B specialty visa",
+      "A person providing services under agreed contractual terms",
+      "A permanent employee receiving full organizational benefits"
+    ],
+    "a": "A person providing services under agreed contractual terms"
+  },
+  {
+    "q": "What is one advantage of using contingent workers?",
+    "type": "mc",
+    "opts": [
+      "Workers always develop strong loyalty toward the client organization",
+      "Staffing levels can adjust quickly to changing business needs",
+      "Companies permanently retain knowledge gained during every project",
+      "Organizations eliminate all risks of worker misclassification lawsuits"
+    ],
+    "a": "Staffing levels can adjust quickly to changing business needs"
+  },
+  {
+    "q": "What is one disadvantage of using contingent workers?",
+    "type": "mc",
+    "opts": [
+      "Low organizational commitment can contribute to high turnover",
+      "Temporary workers cannot possess specialized technical knowledge",
+      "Organizations must always provide full benefits and retirement contributions",
+      "Companies cannot release workers after temporary projects are completed"
+    ],
+    "a": "Low organizational commitment can contribute to high turnover"
+  },
+  {
+    "q": "When are contingent workers especially appropriate?",
+    "type": "mc",
+    "opts": [
+      "The work involves strategies central to future competitive success",
+      "A permanent function requires deep confidential company knowledge",
+      "The organization wants to develop long-term internal employee capability",
+      "A temporary project needs specialized skills unlikely to recur"
+    ],
+    "a": "A temporary project needs specialized skills unlikely to recur"
+  },
+  {
+    "q": "What is an H-1B visa?",
+    "type": "mc",
+    "opts": [
+      "A temporary work visa for qualified specialty occupations",
+      "A short-term contract issued through an online staffing marketplace",
+      "A permanent residency permit for every foreign technology worker",
+      "A business license allowing firms to provide offshore services"
+    ],
+    "a": "A temporary work visa for qualified specialty occupations"
+  },
+  {
+    "q": "How long may an individual continuously work as an H-1B employee?",
+    "type": "mc",
+    "opts": [
+      "A maximum continuous period of ten years",
+      "A maximum continuous period of four years",
+      "A maximum continuous period of six years",
+      "A maximum continuous period of eight years"
+    ],
+    "a": "A maximum continuous period of six years"
+  },
+  {
+    "q": "What is outsourcing?",
+    "type": "mc",
+    "opts": [
+      "A temporary immigration program for specialty occupation workers",
+      "A short-term task completed through an individual digital marketplace",
+      "A long-term arrangement purchasing specialized external services",
+      "A workforce transfer limited to payroll and employee benefits"
+    ],
+    "a": "A long-term arrangement purchasing specialized external services"
+  },
+  {
+    "q": "What distinguishes offshore outsourcing?",
+    "type": "mc",
+    "opts": [
+      "Service-provider employees perform the work in another country",
+      "Independent contractors perform temporary work inside the company",
+      "Visa holders perform specialty work at a domestic company site",
+      "Leased employees receive payroll services from another organization"
+    ],
+    "a": "Service-provider employees perform the work in another country"
+  },
+  {
+    "q": "Which resource supports successful offshore outsourcing?",
+    "type": "mc",
+    "opts": [
+      "Minimal supervision and an intentionally undersized project workforce",
+      "Managers unable to speak the employer's primary language",
+      "Reliable communications and strong on-site project management",
+      "Obsolete communication systems with limited network reliability"
+    ],
+    "a": "Reliable communications and strong on-site project management"
+  },
+  {
+    "q": "What is whistle-blowing?",
+    "type": "mc",
+    "opts": [
+      "Complaining publicly about ordinary disagreements with company management",
+      "Reporting harmless mistakes without first evaluating their significance",
+      "Sharing confidential business strategies with a competing organization",
+      "Drawing attention to negligent, illegal, or dangerous organizational conduct"
+    ],
+    "a": "Drawing attention to negligent, illegal, or dangerous organizational conduct"
+  },
+  {
+    "q": "What should a potential whistle-blower do first?",
+    "type": "mc",
+    "opts": [
+      "Resign before considering internal reporting or escalation options",
+      "Assess seriousness and begin documenting the situation",
+      "Destroy internal evidence to avoid violating company confidentiality",
+      "Immediately publish every allegation through social media channels"
+    ],
+    "a": "Assess seriousness and begin documenting the situation"
+  },
+  {
+    "q": "What are the three major goals of green computing?",
+    "type": "mc",
+    "opts": [
+      "Reduce hazards, lower power costs, and support safe disposal",
+      "Replace all computers, printers, and mobile devices annually",
+      "Eliminate recycling, maximize energy use, and reduce maintenance",
+      "Increase equipment purchases, shorten life cycles, and expand storage"
+    ],
+    "a": "Reduce hazards, lower power costs, and support safe disposal"
+  }
+]

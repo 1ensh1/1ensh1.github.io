@@ -1,0 +1,222 @@
+[
+  {
+    "q": "Which combination of rights is protected by the First Amendment?",
+    "type": "mc",
+    "opts": [
+      "Privacy, anonymity, and encryption",
+      "Religion, expression, and peaceful assembly",
+      "Education, health care, and Internet access",
+      "Employment, housing, and transportation"
+    ],
+    "a": "Religion, expression, and peaceful assembly"
+  },
+  {
+    "q": "Which feature makes the Internet a powerful medium for worldwide communication?",
+    "type": "mc",
+    "opts": [
+      "Users must reveal their legal identity before posting",
+      "It offers broad accessibility, open discussion, and anonymity",
+      "Every online statement is verified before publication",
+      "Communication is limited to government-approved users"
+    ],
+    "a": "It offers broad accessibility, open discussion, and anonymity"
+  },
+  {
+    "q": "Which type of speech may be prohibited because it strongly violates prevailing standards of morality or decency?",
+    "type": "mc",
+    "opts": [
+      "Product feedback",
+      "Technical documentation",
+      "Political criticism",
+      "Obscene speech"
+    ],
+    "a": "Obscene speech"
+  },
+  {
+    "q": "What is defamation?",
+    "type": "mc",
+    "opts": [
+      "A communication that unjustly harms a person's reputation",
+      "The restriction of access to selected websites",
+      "The lawful criticism of a public policy",
+      "A method of hiding a user's online identity"
+    ],
+    "a": "A communication that unjustly harms a person's reputation"
+  },
+  {
+    "q": "Which term refers to defamation expressed through temporary or spoken statements? Ask",
+    "type": "mc",
+    "opts": [
+      "Doxing",
+      "Libel",
+      "Censorship",
+      "Slander"
+    ],
+    "a": "Slander"
+  },
+  {
+    "q": "Which situation is the clearest example of libel?",
+    "type": "mc",
+    "opts": [
+      "A website publishes a defamatory article about an individual",
+      "An organization blocks an objectionable website",
+      "A user anonymously criticizes a software feature",
+      "A speaker makes a defamatory remark during a private conversation"
+    ],
+    "a": "A website publishes a defamatory article about an individual"
+  },
+  {
+    "q": "What was a primary purpose of the Communications Decency Act (CDA)?",
+    "type": "mc",
+    "opts": [
+      "To require legal names on social media",
+      "To prohibit all anonymous Internet use",
+      "To regulate software licensing agreements",
+      "To protect children from online pornography"
+    ],
+    "a": "To protect children from online pornography"
+  },
+  {
+    "q": "What is the primary function of an Internet filter?",
+    "type": "mc",
+    "opts": [
+      "Prevent all users from publishing opinions",
+      "Block access to websites containing inappropriate or offensive material",
+      "Convert private messages into public posts",
+      "Verify the identity of every website visitor"
+    ],
+    "a": "Block access to websites containing inappropriate or offensive material"
+  },
+  {
+    "q": "Which action is an example of Internet censorship?",
+    "type": "mc",
+    "opts": [
+      "Encrypting confidential business records",
+      "Installing security updates on a server",
+      "Restricting search engines from accepting certain keywords",
+      "Allowing users to choose their own passwords"
+    ],
+    "a": "Restricting search engines from accepting certain keywords"
+  },
+  {
+    "q": "An Internet service provider is pressured to show users only modified versions of certain webpages. What issue does this illustrate?",
+    "type": "mc",
+    "opts": [
+      "Trade-secret protection",
+      "Software piracy",
+      "Professional certification",
+      "Internet censorship"
+    ],
+    "a": "Internet censorship"
+  },
+  {
+    "q": "What is a strategic lawsuit against public participation (SLAPP) commonly intended to do?",
+    "type": "mc",
+    "opts": [
+      "Protect anonymous users from identification",
+      "Help citizens obtain government records",
+      "Challenge or discourage public opposition on matters of public interest",
+      "Require Internet providers to improve connection speeds"
+    ],
+    "a": "Challenge or discourage public opposition on matters of public interest"
+  },
+  {
+    "q": "Which statement best describes anonymous expression",
+    "type": "mc",
+    "opts": [
+      "Publishing opinions without revealing one's identity",
+      "Blocking access to a controversial website",
+      "Posting only information approved by an employer",
+      "Copying a message without the author's permission"
+    ],
+    "a": "Publishing opinions without revealing one's identity"
+  },
+  {
+    "q": "Why can online anonymity be especially important in countries that restrict free speech?",
+    "type": "mc",
+    "opts": [
+      "It can allow people to express views while reducing the risk of identification",
+      "It automatically removes offensive material",
+      "It prevents governments from regulating Internet service providers",
+      "It guarantees that every online claim is accurate"
+    ],
+    "a": "It can allow people to express views while reducing the risk of identification"
+  },
+  {
+    "q": "Which action is an example of doxing?",
+    "type": "mc",
+    "opts": [
+      "Using a pseudonym to publish an opinion",
+      "Correcting false information in a news article",
+      "Researching and publicly exposing someone's private personal information",
+      "Filtering inappropriate websites on a school network"
+    ],
+    "a": "Researching and publicly exposing someone's private personal information"
+  },
+  {
+    "q": "When is a John Doe lawsuit most appropriate?",
+    "type": "mc",
+    "opts": [
+      "When the defendant's identity is temporarily unknown because of anonymous or pseudonymous communication",
+      "When a company knows the defendant's full legal identity",
+      "When an employee requests permission to use social media",
+      "When a website publishes an accurate product review"
+    ],
+    "a": "When the defendant's identity is temporarily unknown because of anonymous or pseudonymous communication"
+  },
+  {
+    "q": "Why might a business monitor public online discussions about itself?",
+    "type": "mc",
+    "opts": [
+      "To eliminate all negative opinions",
+      "To replace its information-security controls",
+      "To guarantee that employees never use pseudonyms",
+      "To identify reputational harm or unauthorized disclosure of confidential information"
+    ],
+    "a": "To identify reputational harm or unauthorized disclosure of confidential information"
+  },
+  {
+    "q": "Which online message creates the clearest risk of prosecution as hate-motivated conduct?",
+    "type": "mc",
+    "opts": [
+      "A negative but factual product review",
+      "A public threat of hate-motivated violence against a specific person",
+      "A request to correct a website error",
+      "A respectful disagreement about public policy"
+    ],
+    "a": "A public threat of hate-motivated violence against a specific person"
+  },
+  {
+    "q": "Which situation best illustrates sexting?",
+    "type": "mc",
+    "opts": [
+      "Posting an anonymous restaurant review",
+      "Sending a sexually explicit image through a mobile phone",
+      "Blocking adult websites with a filter",
+      "Sending a software license through email"
+    ],
+    "a": "Sending a sexually explicit image through a mobile phone"
+  },
+  {
+    "q": "What is a major concern about pornography on the Internet?",
+    "type": "mc",
+    "opts": [
+      "Internet filters cannot block any websites",
+      "Children may be exposed to sexually explicit material",
+      "Adults cannot legally access any online content",
+      "All adult-oriented content is classified as defamation"
+    ],
+    "a": "Children may be exposed to sexually explicit material"
+  },
+  {
+    "q": "Which online channels can be used to distribute fake news?",
+    "type": "mc",
+    "opts": [
+      "Only printed newspapers",
+      "Only private email servers",
+      "Blogs, fake-news websites, and social media",
+      "Only government information portals"
+    ],
+    "a": "Blogs, fake-news websites, and social media"
+  }
+]
